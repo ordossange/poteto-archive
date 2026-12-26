@@ -1,0 +1,58 @@
+[
+  { "keys": ["super+v"], "command": "paste_and_indent" },
+  { "keys": ["super+shift+v"], "command": "paste" },
+  { "keys": ["super+shift+'"], "command": "change_quotes" },
+  { "keys": ["super+shift+a"], "command": "align_tab",
+    "args" : {"live_preview" : true}
+  },
+  { "keys": ["super+shift+="], "command": "align_tab",
+      "args" : {"user_input" : "=/f"}
+  },
+  { "keys": ["super+shift+;"], "command": "align_tab",
+      "args" : {"user_input" : ":/f"}
+  },
+  { "keys": ["`"], "command": "insert_snippet", "args": {"contents": "`$0`"}, "context":
+      [
+          { "key": "setting.auto_match_enabled", "operator": "equal", "operand": true },
+          { "key": "selection_empty", "operator": "equal", "operand": true, "match_all": true },
+          { "key": "following_text", "operator": "regex_contains", "operand": "^(?:\t| |\\)|]|;|\\}|$)", "match_all": true }
+      ]
+  },
+  { "keys": ["`"], "command": "insert_snippet", "args": {"contents": "`${0:$SELECTION}`"}, "context":
+      [
+          { "key": "setting.auto_match_enabled", "operator": "equal", "operand": true },
+          { "key": "selection_empty", "operator": "equal", "operand": false, "match_all": true }
+      ]
+  },
+  { "keys": ["`"], "command": "move", "args": {"by": "characters", "forward": true}, "context":
+      [
+          { "key": "setting.auto_match_enabled", "operator": "equal", "operand": true },
+          { "key": "selection_empty", "operator": "equal", "operand": true, "match_all": true },
+          { "key": "following_text", "operator": "regex_contains", "operand": "^`", "match_all": true }
+      ]
+  },
+  { "keys": ["backspace"], "command": "run_macro_file", "args": {"file": "Packages/Default/Delete Left Right.sublime-macro"}, "context":
+      [
+          { "key": "setting.auto_match_enabled", "operator": "equal", "operand": true },
+          { "key": "selection_empty", "operator": "equal", "operand": true, "match_all": true },
+          { "key": "preceding_text", "operator": "regex_contains", "operand": "`$", "match_all": true },
+          { "key": "following_text", "operator": "regex_contains", "operand": "^`", "match_all": true }
+      ]
+  },
+  {
+    "keys": ["f1"], "command": "dired", "args": {
+      "immediate": true,
+      "single_pane": true,
+      "other_group": "left",
+      "project": true
+    }
+  },
+  {
+    "keys": ["enter"],
+    "command": "dired_select", "args": {"and_close": true},
+    "context": [
+      { "key": "selector", "operator": "equal", "operand": "text.dired" },
+      { "key": "setting.dired_rename_mode", "operand": false }
+    ]
+  }
+]

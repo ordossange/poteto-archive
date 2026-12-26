@@ -1,0 +1,6269 @@
+{
+  "last_sync": "2026-12-26 09:35:49 +08:00",
+  "upstream_user": {
+    "login": "poteto",
+    "name": "lauren",
+    "bio": "▼・ᴥ・▼ Software Engineer @xai-org & @react compiler core team",
+    "company": "@xai-org",
+    "blog": "",
+    "twitter_username": "poteto",
+    "public_repos": 86,
+    "public_gists": 230,
+    "followers": 29426,
+    "created_at": "2012-01-30T07:35:52Z",
+    "updated_at": "2026-12-23T15:04:42Z",
+    "html_url": "https://github.com/poteto"
+  },
+  "repos": {
+    "plugins": {
+      "name": "plugins",
+      "fork": true,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12",
+      "pushed_at": "2026-10-27T04:19:57Z",
+      "updated_at": "2026-12-26T00:08:38Z",
+      "size_kb": 10912,
+      "stars": 746,
+      "language": "TypeScript",
+      "license": null,
+      "description": "Cursor plugin specification and official plugins",
+      "html_url": "https://github.com/poteto/plugins",
+      "homepage": "",
+      "created_at": "2026-05-04T19:02:24Z"
+    },
+    "hiring-without-whiteboards": {
+      "name": "hiring-without-whiteboards",
+      "fork": false,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "cb5d12350508114f6660914fef485fccd71fad0e",
+      "pushed_at": "2026-12-22T02:31:51Z",
+      "updated_at": "2026-12-25T23:55:08Z",
+      "size_kb": 3734,
+      "stars": 54583,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "⭐️  Companies that don't have a broken hiring process",
+      "html_url": "https://github.com/poteto/hiring-without-whiteboards",
+      "homepage": "",
+      "created_at": "2017-03-15T05:09:01Z"
+    },
+    "how": {
+      "name": "how",
+      "fork": false,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "b1ef42969ea7a2bb50aa26c2480274828a0385e7",
+      "pushed_at": "2026-04-14T22:14:28Z",
+      "updated_at": "2026-12-25T23:43:14Z",
+      "size_kb": 11,
+      "stars": 1255,
+      "language": null,
+      "license": "MIT",
+      "description": "skill for explaining architecture",
+      "html_url": "https://github.com/poteto/how",
+      "homepage": "",
+      "created_at": "2026-04-14T19:37:58Z"
+    },
+    "oxc": {
+      "name": "oxc",
+      "fork": true,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "3036525a26225767d83cd036c76201ee6c19aec1",
+      "pushed_at": "2026-12-20T17:53:55Z",
+      "updated_at": "2026-12-25T22:18:44Z",
+      "size_kb": 216729,
+      "stars": 14,
+      "language": "Rust",
+      "license": "MIT",
+      "description": "⚓ A collection of high-performance JavaScript tools.",
+      "html_url": "https://github.com/poteto/oxc",
+      "homepage": "https://oxc.rs",
+      "created_at": "2026-12-17T06:07:15Z"
+    },
+    "brainmaxxing": {
+      "name": "brainmaxxing",
+      "fork": false,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "ec4d8e43dee639d6f5d94aed3ca16af7b298ecfc",
+      "pushed_at": "2026-02-27T19:47:29Z",
+      "updated_at": "2026-12-25T21:15:48Z",
+      "size_kb": 126,
+      "stars": 580,
+      "language": "Python",
+      "license": "MIT",
+      "description": "stupid simple persistent memory and skill improvement",
+      "html_url": "https://github.com/poteto/brainmaxxing",
+      "homepage": "",
+      "created_at": "2026-02-27T06:34:07Z"
+    },
+    "noodle": {
+      "name": "noodle",
+      "fork": false,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "82d2921c52370f23f29086de81ccfb600939c037",
+      "pushed_at": "2026-03-19T07:46:39Z",
+      "updated_at": "2026-12-25T21:14:43Z",
+      "size_kb": 13308,
+      "stars": 1100,
+      "language": "Go",
+      "license": "MIT",
+      "description": "Orchestrate agents using skills",
+      "html_url": "https://github.com/poteto/noodle",
+      "homepage": "https://poteto.github.io/noodle/",
+      "created_at": "2026-02-22T03:30:41Z"
+    },
+    "poteto": {
+      "name": "poteto",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "fb3a6a0cb9ed4043bd1486557fb8356a4fa138ce",
+      "pushed_at": "2020-08-06T01:31:01Z",
+      "updated_at": "2026-12-25T20:03:59Z",
+      "size_kb": 5383,
+      "stars": 164,
+      "language": null,
+      "license": null,
+      "description": "",
+      "html_url": "https://github.com/poteto/poteto",
+      "homepage": "",
+      "created_at": "2020-07-09T18:24:00Z"
+    },
+    "verification-skill-example": {
+      "name": "verification-skill-example",
+      "fork": false,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "d5abe70d0d8c671672b6cef4069363f26c488feb",
+      "pushed_at": "2026-07-30T20:07:51Z",
+      "updated_at": "2026-12-25T14:35:14Z",
+      "size_kb": 29,
+      "stars": 352,
+      "language": null,
+      "license": null,
+      "description": "Example: project-local verification skill + large-app feature map (fictional Atlas / Harbor Labs)",
+      "html_url": "https://github.com/poteto/verification-skill-example",
+      "homepage": "",
+      "created_at": "2026-07-30T20:07:47Z"
+    },
+    "poteto.github.io": {
+      "name": "poteto.github.io",
+      "fork": false,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "609270f5ea67b41fcc2232d302fc7ee2c4705fd0",
+      "pushed_at": "2026-09-19T22:03:40Z",
+      "updated_at": "2026-12-25T08:51:14Z",
+      "size_kb": 3412,
+      "stars": 19,
+      "language": null,
+      "license": null,
+      "description": "",
+      "html_url": "https://github.com/poteto/poteto.github.io",
+      "homepage": "",
+      "created_at": "2026-03-01T22:33:51Z"
+    },
+    "styleguides": {
+      "name": "styleguides",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "1428f156e80b0db8d732bd34b65aa681530053d4",
+      "pushed_at": "2016-05-13T18:38:46Z",
+      "updated_at": "2026-12-25T04:09:39Z",
+      "size_kb": 300,
+      "stars": 2,
+      "language": null,
+      "license": null,
+      "description": "Styleguides for DockYard",
+      "html_url": "https://github.com/poteto/styleguides",
+      "homepage": "",
+      "created_at": "2015-04-20T21:44:24Z"
+    },
+    "webamp": {
+      "name": "webamp",
+      "fork": true,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "e045235817004a1ed7b56887f054c354682a77dd",
+      "pushed_at": "2020-04-23T20:58:07Z",
+      "updated_at": "2026-12-25T04:08:37Z",
+      "size_kb": 65332,
+      "stars": 3,
+      "language": null,
+      "license": "MIT",
+      "description": "Winamp 2 reimplemented for the browser",
+      "html_url": "https://github.com/poteto/webamp",
+      "homepage": "https://webamp.org",
+      "created_at": "2020-04-23T20:51:15Z"
+    },
+    "stylex": {
+      "name": "stylex",
+      "fork": true,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "b571285d6fd7eabf33a7372151c9345b26f96bf7",
+      "pushed_at": "2026-06-09T19:16:16Z",
+      "updated_at": "2026-12-23T18:01:54Z",
+      "size_kb": 12373,
+      "stars": 19,
+      "language": null,
+      "license": "MIT",
+      "description": "StyleX is the styling system for ambitious user interfaces.",
+      "html_url": "https://github.com/poteto/stylex",
+      "homepage": "https://stylexjs.com",
+      "created_at": "2026-06-08T22:40:04Z"
+    },
+    "rustconf-2020": {
+      "name": "rustconf-2020",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "f1f4fbf72a3b01e919c796d785ff7c14d4c26d91",
+      "pushed_at": "2020-08-31T17:38:18Z",
+      "updated_at": "2026-12-23T13:11:21Z",
+      "size_kb": 28,
+      "stars": 357,
+      "language": null,
+      "license": "MIT",
+      "description": "An aggregation of links that summarize RustConf 2020. Pull requests welcome!",
+      "html_url": "https://github.com/poteto/rustconf-2020",
+      "homepage": "",
+      "created_at": "2020-08-20T16:37:19Z"
+    },
+    "react": {
+      "name": "react",
+      "fork": true,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "8b0da1c6e4c225ea674e96b7790c4b538542e71a",
+      "pushed_at": "2026-09-22T17:27:03Z",
+      "updated_at": "2026-12-22T19:36:01Z",
+      "size_kb": 136885,
+      "stars": 20,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "The library for web and native user interfaces.",
+      "html_url": "https://github.com/poteto/react",
+      "homepage": "https://react.dev",
+      "created_at": "2025-08-07T20:15:30Z"
+    },
+    "boba-js": {
+      "name": "boba-js",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "a39209ddc7cfa2c3e6c579864ea63c5568f0d1c8",
+      "pushed_at": "2023-03-04T05:22:38Z",
+      "updated_at": "2026-12-22T07:52:38Z",
+      "size_kb": 1624,
+      "stars": 38,
+      "language": "TypeScript",
+      "license": "MIT",
+      "description": "Toy programming language. Now being reimplemented in Rust: https://github.com/poteto/monkers",
+      "html_url": "https://github.com/poteto/boba-js",
+      "homepage": "",
+      "created_at": "2019-12-08T08:06:19Z"
+    },
+    "vite": {
+      "name": "vite",
+      "fork": true,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "3a92bc79b306a01b8aaf37f80b2239eaf6e488e7",
+      "pushed_at": "2025-10-08T23:25:12Z",
+      "updated_at": "2026-12-22T07:50:28Z",
+      "size_kb": 53883,
+      "stars": 10,
+      "language": "TypeScript",
+      "license": "MIT",
+      "description": "Next generation frontend tooling. It's fast!",
+      "html_url": "https://github.com/poteto/vite",
+      "homepage": "http://vite.dev",
+      "created_at": "2025-08-26T19:42:38Z"
+    },
+    "-_-": {
+      "name": "-_-",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "66a8825f65d37009614119112a422ebf55af4b58",
+      "pushed_at": "2026-09-05T21:27:32Z",
+      "updated_at": "2026-12-21T21:10:31Z",
+      "size_kb": 0,
+      "stars": 31,
+      "language": null,
+      "license": null,
+      "description": ":shit:",
+      "html_url": "https://github.com/poteto/-_-",
+      "homepage": "",
+      "created_at": "2015-08-28T17:00:08Z"
+    },
+    "hww-api": {
+      "name": "hww-api",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "0dab2af6766f810d617751bfb24aed51c116fcda",
+      "pushed_at": "2017-03-21T04:48:48Z",
+      "updated_at": "2026-12-19T13:27:44Z",
+      "size_kb": 283,
+      "stars": 21,
+      "language": "JavaScript",
+      "license": null,
+      "description": "Small API to process additions to https://github.com/poteto/hiring-without-whiteboards and push them into an Airtable",
+      "html_url": "https://github.com/poteto/hww-api",
+      "homepage": "",
+      "created_at": "2017-03-17T05:28:14Z"
+    },
+    "ember-hypersearch": {
+      "name": "ember-hypersearch",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "80672ecf1666a725ba654e0cbf0bce0e489e27d7",
+      "pushed_at": "2018-10-23T06:27:09Z",
+      "updated_at": "2026-12-17T09:12:22Z",
+      "size_kb": 38,
+      "stars": 58,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Hyperspeed real-time search with caching",
+      "html_url": "https://github.com/poteto/ember-hypersearch",
+      "homepage": "",
+      "created_at": "2015-09-04T13:25:32Z"
+    },
+    "relay": {
+      "name": "relay",
+      "fork": true,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "b4f1949105faeddd7af841d7b1549ec7570e7e8f",
+      "pushed_at": "2021-07-06T15:52:34Z",
+      "updated_at": "2026-12-17T09:11:26Z",
+      "size_kb": 775173,
+      "stars": 7,
+      "language": null,
+      "license": "MIT",
+      "description": "Relay is a JavaScript framework for building data-driven React applications.",
+      "html_url": "https://github.com/poteto/relay",
+      "homepage": "https://relay.dev",
+      "created_at": "2021-07-07T14:49:24Z"
+    },
+    "elixirconf-2016": {
+      "name": "elixirconf-2016",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "85b91858d9b809e39abf6197636a9564f7986c11",
+      "pushed_at": "2017-04-05T20:58:33Z",
+      "updated_at": "2026-12-17T02:01:02Z",
+      "size_kb": 56,
+      "stars": 568,
+      "language": null,
+      "license": null,
+      "description": "ElixirConf 2016 summary",
+      "html_url": "https://github.com/poteto/elixirconf-2016",
+      "homepage": "",
+      "created_at": "2016-09-01T13:17:32Z"
+    },
+    "ember-pipeline": {
+      "name": "ember-pipeline",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "e7f4c7b012466423ee8313e5e2b050a3ae5a2ca3",
+      "pushed_at": "2018-01-12T01:01:35Z",
+      "updated_at": "2026-12-17T02:00:56Z",
+      "size_kb": 102,
+      "stars": 20,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Railway oriented programming in Ember",
+      "html_url": "https://github.com/poteto/ember-pipeline",
+      "homepage": "http://bit.ly/ember-pipeline-demo",
+      "created_at": "2017-04-14T03:22:06Z"
+    },
+    "ember-test-component": {
+      "name": "ember-test-component",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "c460b8e3da24ca0f4761def2c0b498e7402526dc",
+      "pushed_at": "2018-10-13T18:04:03Z",
+      "updated_at": "2026-12-17T02:00:55Z",
+      "size_kb": 20,
+      "stars": 23,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Test helper for using dependency injected components",
+      "html_url": "https://github.com/poteto/ember-test-component",
+      "homepage": "https://emberway.io/component-dependency-injection-in-ember-js-a46a39a5d30a#.6do6b9t6o",
+      "created_at": "2016-08-28T22:13:34Z"
+    },
+    "advent-of-code-2018": {
+      "name": "advent-of-code-2018",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "331bc7758a18a09f079f7ddfe1ac6ed479d4f193",
+      "pushed_at": "2018-12-05T08:31:14Z",
+      "updated_at": "2026-12-17T02:00:54Z",
+      "size_kb": 12,
+      "stars": 23,
+      "language": "Rust",
+      "license": "MIT",
+      "description": "Learning rust from scratch",
+      "html_url": "https://github.com/poteto/advent-of-code-2018",
+      "homepage": "",
+      "created_at": "2018-12-02T06:56:55Z"
+    },
+    "peedy": {
+      "name": "peedy",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "df9d5ee7fcbceb30b5939b36224a257249a180ea",
+      "pushed_at": "2017-05-29T18:44:17Z",
+      "updated_at": "2026-12-17T02:00:52Z",
+      "size_kb": 9488,
+      "stars": 36,
+      "language": "Elixir",
+      "license": "NOASSERTION",
+      "description": "PDF watermarking microservice written in Elixir. For educational purposes only - not meant for production",
+      "html_url": "https://github.com/poteto/peedy",
+      "homepage": "",
+      "created_at": "2017-05-07T06:16:36Z"
+    },
+    "ember-lazy-video": {
+      "name": "ember-lazy-video",
+      "fork": false,
+      "private": false,
+      "default_branch": "develop",
+      "head_sha": "bba3753995acc833184d039e4a8d2a07dab3b9dc",
+      "pushed_at": "2018-04-02T03:37:33Z",
+      "updated_at": "2026-12-17T02:00:51Z",
+      "size_kb": 72,
+      "stars": 46,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Lazy load videos in an Ember app",
+      "html_url": "https://github.com/poteto/ember-lazy-video",
+      "homepage": "http://emberjs.jsbin.com/qaribi",
+      "created_at": "2014-12-14T02:58:32Z"
+    },
+    "ember-workshop": {
+      "name": "ember-workshop",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "d837819c6db2082b0e467affadb020d7a80d3cac",
+      "pushed_at": "2017-05-08T17:13:12Z",
+      "updated_at": "2026-12-17T02:00:50Z",
+      "size_kb": 21,
+      "stars": 46,
+      "language": null,
+      "license": null,
+      "description": "This is a workshop designed for intermediate developers who have worked on at least one large Ember app. The goal is to teach functional programming basics and to be able to use these ideas in your app.",
+      "html_url": "https://github.com/poteto/ember-workshop",
+      "homepage": "",
+      "created_at": "2016-11-29T05:45:10Z"
+    },
+    "reverse_proxy": {
+      "name": "reverse_proxy",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "337ff2e8b36cdc6bf3440edbbed81eb396e2bde3",
+      "pushed_at": "2017-06-05T17:03:15Z",
+      "updated_at": "2026-12-17T02:00:49Z",
+      "size_kb": 83,
+      "stars": 54,
+      "language": "JavaScript",
+      "license": null,
+      "description": "Terraform demo - incrementally replace your API with Phoenix",
+      "html_url": "https://github.com/poteto/reverse_proxy",
+      "homepage": "https://github.com/poteto/terraform",
+      "created_at": "2016-08-07T00:53:21Z"
+    },
+    "emberconf-2017": {
+      "name": "emberconf-2017",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "fa4acf446bd2b8153a9cdd4056f01a43690d1a22",
+      "pushed_at": "2017-04-20T00:13:14Z",
+      "updated_at": "2026-12-17T02:00:45Z",
+      "size_kb": 52,
+      "stars": 101,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "A collection of links that summarize EmberConf 2017",
+      "html_url": "https://github.com/poteto/emberconf-2017",
+      "homepage": "http://emberconf.com/",
+      "created_at": "2017-03-27T05:33:02Z"
+    },
+    "ember-macaroni": {
+      "name": "ember-macaroni",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "fd63b854a8b7f97cc6f5ed11d37fabec2b83021f",
+      "pushed_at": "2018-06-11T21:08:16Z",
+      "updated_at": "2026-12-17T02:00:44Z",
+      "size_kb": 94,
+      "stars": 102,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Keep your app code DRY and copypasta free with computed property macaronis (macros)",
+      "html_url": "https://github.com/poteto/ember-macaroni",
+      "homepage": "",
+      "created_at": "2015-09-28T18:08:05Z"
+    },
+    "elixirconf-2017": {
+      "name": "elixirconf-2017",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "08cae385a4e63bbab2c06ad66477b81e2d84aa38",
+      "pushed_at": "2018-09-17T03:25:12Z",
+      "updated_at": "2026-12-17T02:00:43Z",
+      "size_kb": 9308,
+      "stars": 113,
+      "language": null,
+      "license": "MIT",
+      "description": "ElixirConf 2017 summary",
+      "html_url": "https://github.com/poteto/elixirconf-2017",
+      "homepage": "",
+      "created_at": "2017-09-07T16:10:34Z"
+    },
+    "component-best-practices": {
+      "name": "component-best-practices",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "883318b85c234cb277364f255dc61519c0338fee",
+      "pushed_at": "2017-03-01T16:54:29Z",
+      "updated_at": "2026-12-17T02:00:42Z",
+      "size_kb": 319,
+      "stars": 131,
+      "language": "HTML",
+      "license": "MIT",
+      "description": "Code samples for Component Best Practices talk",
+      "html_url": "https://github.com/poteto/component-best-practices",
+      "homepage": "https://poteto.github.io/component-best-practices/",
+      "created_at": "2015-11-26T18:38:32Z"
+    },
+    "emberconf-2015": {
+      "name": "emberconf-2015",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "5cfd5a144c372424e21ae7969e13ec7735f68673",
+      "pushed_at": "2015-03-23T03:15:05Z",
+      "updated_at": "2026-12-17T02:00:38Z",
+      "size_kb": 320,
+      "stars": 247,
+      "language": null,
+      "license": null,
+      "description": "A collection of links that cover what happened during EmberConf 2015",
+      "html_url": "https://github.com/poteto/emberconf-2015",
+      "homepage": "",
+      "created_at": "2015-03-04T19:01:21Z"
+    },
+    "emberconf-2016": {
+      "name": "emberconf-2016",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "c641532ca9f7de5fa8c666abf8eec7e2e41c3f8b",
+      "pushed_at": "2016-04-22T05:04:48Z",
+      "updated_at": "2026-12-17T02:00:38Z",
+      "size_kb": 42,
+      "stars": 271,
+      "language": null,
+      "license": null,
+      "description": "A collection of links that cover what happened during EmberConf 2016",
+      "html_url": "https://github.com/poteto/emberconf-2016",
+      "homepage": "",
+      "created_at": "2016-03-29T16:57:41Z"
+    },
+    "vscode-tinacious-contrast": {
+      "name": "vscode-tinacious-contrast",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "3c1c91e49a98c56d3cd2e7b9a012930fb15f5f64",
+      "pushed_at": "2020-04-26T21:52:42Z",
+      "updated_at": "2026-12-17T02:00:20Z",
+      "size_kb": 1871,
+      "stars": 7,
+      "language": null,
+      "license": "MIT",
+      "description": "A high contrast version of Tinacious Design Syntax, a theme for VS Code",
+      "html_url": "https://github.com/poteto/vscode-tinacious-contrast",
+      "homepage": "https://github.com/tinacious/vscode-tinacious-design-syntax",
+      "created_at": "2016-12-07T18:10:25Z"
+    },
+    "terraform": {
+      "name": "terraform",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "c8ed27698bcf1b151193633b0079f8e25d49cecc",
+      "pushed_at": "2021-02-25T18:19:19Z",
+      "updated_at": "2026-12-17T02:00:08Z",
+      "size_kb": 20,
+      "stars": 429,
+      "language": "Elixir",
+      "license": "MIT",
+      "description": "A simple plug for incrementally transforming an API into Phoenix. Check out the blog post:",
+      "html_url": "https://github.com/poteto/terraform",
+      "homepage": "https://www.no.lol/2016-08-12-rise-from-the-ashes-incremental-apis-with-phoenix/",
+      "created_at": "2016-08-08T00:20:50Z"
+    },
+    "ember-crumbly": {
+      "name": "ember-crumbly",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "34f348a5cc06012f1ea032604aac79d5081dbd2d",
+      "pushed_at": "2021-11-08T22:33:20Z",
+      "updated_at": "2026-12-17T02:00:00Z",
+      "size_kb": 314,
+      "stars": 172,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Declarative breadcrumb navigation for Ember apps",
+      "html_url": "https://github.com/poteto/ember-crumbly",
+      "homepage": "",
+      "created_at": "2015-05-21T23:33:41Z"
+    },
+    "ember-deep-set": {
+      "name": "ember-deep-set",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "294529a2eb486166b6b26cebf3a4d0865889b2d4",
+      "pushed_at": "2021-12-05T23:41:55Z",
+      "updated_at": "2026-12-17T01:59:48Z",
+      "size_kb": 600,
+      "stars": 35,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Deeply set values on an Ember Object or POJO",
+      "html_url": "https://github.com/poteto/ember-deep-set",
+      "homepage": "",
+      "created_at": "2017-03-09T00:02:27Z"
+    },
+    "bitburner-scripts": {
+      "name": "bitburner-scripts",
+      "fork": false,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "583d791ef81b89b4aa04a3a361a08f3aeef593b6",
+      "pushed_at": "2022-01-27T04:59:18Z",
+      "updated_at": "2026-12-17T01:59:45Z",
+      "size_kb": 720,
+      "stars": 10,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Personal scripts for bitburner",
+      "html_url": "https://github.com/poteto/bitburner-scripts",
+      "homepage": "",
+      "created_at": "2021-12-20T17:33:33Z"
+    },
+    "Guildsite": {
+      "name": "Guildsite",
+      "fork": true,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "c7e77d39064ca17051661dcf928a6bf9fc12b1b4",
+      "pushed_at": "2022-06-25T21:30:10Z",
+      "updated_at": "2026-12-17T01:59:42Z",
+      "size_kb": 1156,
+      "stars": 6,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Django Python Guild Website",
+      "html_url": "https://github.com/poteto/Guildsite",
+      "homepage": "",
+      "created_at": "2022-06-06T23:30:08Z"
+    },
+    "reactjs.org": {
+      "name": "reactjs.org",
+      "fork": true,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "ee7705675d2304c53c174b9fb316e2fbde1e9fb3",
+      "pushed_at": "2022-07-05T15:02:22Z",
+      "updated_at": "2026-12-17T01:59:39Z",
+      "size_kb": 127780,
+      "stars": 5,
+      "language": "TypeScript",
+      "license": "CC-BY-4.0",
+      "description": "The React documentation website",
+      "html_url": "https://github.com/poteto/reactjs.org",
+      "homepage": "https://reactjs.org/",
+      "created_at": "2022-06-14T19:53:14Z"
+    },
+    "deadcrabs": {
+      "name": "deadcrabs",
+      "fork": false,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "2b1103d25c571dfe1edaaff68f12360f378227a9",
+      "pushed_at": "2022-07-27T17:58:56Z",
+      "updated_at": "2026-12-17T01:59:37Z",
+      "size_kb": 24,
+      "stars": 4,
+      "language": "JavaScript",
+      "license": null,
+      "description": "",
+      "html_url": "https://github.com/poteto/deadcrabs",
+      "homepage": "",
+      "created_at": "2022-07-27T17:49:28Z"
+    },
+    "monkers": {
+      "name": "monkers",
+      "fork": false,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "5414c8968de12bf734651eb51a8114a259fa7f06",
+      "pushed_at": "2023-05-24T12:41:42Z",
+      "updated_at": "2026-12-17T01:59:30Z",
+      "size_kb": 188,
+      "stars": 53,
+      "language": "Rust",
+      "license": "MIT",
+      "description": "Bytecode compiler and VM for the Monkeylang language, written in Rust",
+      "html_url": "https://github.com/poteto/monkers",
+      "homepage": "",
+      "created_at": "2020-03-17T05:16:43Z"
+    },
+    "repro-32440": {
+      "name": "repro-32440",
+      "fork": false,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "e49f65756aeade8ec2a81563a69bb9533c8140b6",
+      "pushed_at": "2025-02-21T17:59:05Z",
+      "updated_at": "2026-12-17T01:59:26Z",
+      "size_kb": 420,
+      "stars": 6,
+      "language": "TypeScript",
+      "license": null,
+      "description": "Repro for https://github.com/facebook/react/issues/32440",
+      "html_url": "https://github.com/poteto/repro-32440",
+      "homepage": "",
+      "created_at": "2025-02-21T17:01:49Z"
+    },
+    "react-compiler-styled-jsx": {
+      "name": "react-compiler-styled-jsx",
+      "fork": false,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "59823742864c6a087cf689fa5ee3db06c8bc0bdb",
+      "pushed_at": "2025-07-29T20:27:42Z",
+      "updated_at": "2026-12-17T01:59:25Z",
+      "size_kb": 121,
+      "stars": 6,
+      "language": "TypeScript",
+      "license": null,
+      "description": "",
+      "html_url": "https://github.com/poteto/react-compiler-styled-jsx",
+      "homepage": "",
+      "created_at": "2025-07-29T20:26:56Z"
+    },
+    "vite-plugin-react": {
+      "name": "vite-plugin-react",
+      "fork": true,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "508bed6625d899fd5123b5495fe81166f2e9fa2f",
+      "pushed_at": "2025-08-29T17:56:07Z",
+      "updated_at": "2026-12-17T01:59:23Z",
+      "size_kb": 9265,
+      "stars": 3,
+      "language": null,
+      "license": "MIT",
+      "description": "The all-in-one Vite plugin for React projects.",
+      "html_url": "https://github.com/poteto/vite-plugin-react",
+      "homepage": "",
+      "created_at": "2025-08-29T17:33:19Z"
+    },
+    "homebrew-tap": {
+      "name": "homebrew-tap",
+      "fork": false,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "11080753c9125b9bb0cbfb79a80b0d4a948bbfc6",
+      "pushed_at": "2026-03-03T23:37:22Z",
+      "updated_at": "2026-12-17T01:59:17Z",
+      "size_kb": 7,
+      "stars": 3,
+      "language": "Ruby",
+      "license": null,
+      "description": "",
+      "html_url": "https://github.com/poteto/homebrew-tap",
+      "homepage": "",
+      "created_at": "2026-03-02T22:04:47Z"
+    },
+    "benny-avatars": {
+      "name": "benny-avatars",
+      "fork": false,
+      "private": false,
+      "default_branch": "main",
+      "head_sha": "9895fc9d850d03ec27b55602e5f3aa4f5b2fff4a",
+      "pushed_at": "2026-08-04T00:53:35Z",
+      "updated_at": "2026-12-17T01:59:11Z",
+      "size_kb": 2192,
+      "stars": 6,
+      "language": null,
+      "license": null,
+      "description": "Public mirror of the Benny avatar PNGs used by the orchestrate skill Slack bot in anysphere/everysphere.",
+      "html_url": "https://github.com/poteto/benny-avatars",
+      "homepage": "",
+      "created_at": "2026-05-01T06:21:58Z"
+    },
+    "react-test": {
+      "name": "react-test",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "30599343c1a1e5b1915c483610bc6e3b3765547f",
+      "pushed_at": "2014-12-03T01:05:20Z",
+      "updated_at": "2026-11-19T03:36:59Z",
+      "size_kb": 1776,
+      "stars": 2,
+      "language": "JavaScript",
+      "license": null,
+      "description": "",
+      "html_url": "https://github.com/poteto/react-test",
+      "homepage": "",
+      "created_at": "2014-12-03T00:21:06Z"
+    },
+    "validated-proxy": {
+      "name": "validated-proxy",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "d4afca2aae0efd9a2c2d32b45bfe3dd05e3e36b7",
+      "pushed_at": "2019-02-03T21:31:24Z",
+      "updated_at": "2026-09-30T12:31:19Z",
+      "size_kb": 434,
+      "stars": 11,
+      "language": "TypeScript",
+      "license": "MIT",
+      "description": "Typesafe, validated ES2015 proxies",
+      "html_url": "https://github.com/poteto/validated-proxy",
+      "homepage": "https://poteto.github.io/validated-proxy/",
+      "created_at": "2017-12-13T06:40:05Z"
+    },
+    "ember-ja-query": {
+      "name": "ember-ja-query",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "3c3fe96e581f2f385b4599816f465b2e1d92fb96",
+      "pushed_at": "2016-09-20T18:42:05Z",
+      "updated_at": "2026-08-21T13:58:42Z",
+      "size_kb": 21,
+      "stars": 4,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "JSON API response query interface",
+      "html_url": "https://github.com/poteto/ember-ja-query",
+      "homepage": "",
+      "created_at": "2016-09-20T02:52:57Z"
+    },
+    "react-native": {
+      "name": "react-native",
+      "fork": true,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "fb04237b18e1467889c865f3feb75ec85e807dd8",
+      "pushed_at": "2020-04-16T21:57:13Z",
+      "updated_at": "2026-06-09T17:59:40Z",
+      "size_kb": 508289,
+      "stars": 1,
+      "language": null,
+      "license": "MIT",
+      "description": "A framework for building native apps with React.",
+      "html_url": "https://github.com/poteto/react-native",
+      "homepage": "https://reactnative.dev",
+      "created_at": "2020-04-16T19:42:03Z"
+    },
+    "octopress-relatedposts": {
+      "name": "octopress-relatedposts",
+      "fork": true,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "b0cb4d7de30b4c155a625040f75b2c6527abc116",
+      "pushed_at": "2012-09-04T20:12:04Z",
+      "updated_at": "2026-05-28T03:30:54Z",
+      "size_kb": 98,
+      "stars": 1,
+      "language": null,
+      "license": null,
+      "description": "Latent Semantic Indexing for Octopress",
+      "html_url": "https://github.com/poteto/octopress-relatedposts",
+      "homepage": "",
+      "created_at": "2012-09-04T19:07:10Z"
+    },
+    "jquery-datatables-rails": {
+      "name": "jquery-datatables-rails",
+      "fork": true,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "99cf49c1b787242cf4898828f3ec0780d81a9843",
+      "pushed_at": "2014-04-17T03:48:37Z",
+      "updated_at": "2026-05-28T03:30:53Z",
+      "size_kb": 823,
+      "stars": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "jquery-datatables gem for rails",
+      "html_url": "https://github.com/poteto/jquery-datatables-rails",
+      "homepage": "",
+      "created_at": "2014-04-17T03:45:38Z"
+    },
+    "erlguten": {
+      "name": "erlguten",
+      "fork": true,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "6460744541a3a7a4154ae23d692d2a65e9b349ab",
+      "pushed_at": "2014-06-20T12:48:36Z",
+      "updated_at": "2026-05-28T03:30:52Z",
+      "size_kb": 21743,
+      "stars": 2,
+      "language": "Erlang",
+      "license": "NOASSERTION",
+      "description": "A hack of well-known Joe Armstrong's PDF library with support for UTF-8 and Latin2 that works even on pre-R16B Erlangs!",
+      "html_url": "https://github.com/poteto/erlguten",
+      "homepage": "",
+      "created_at": "2016-09-17T00:50:27Z"
+    },
+    "select2-rails": {
+      "name": "select2-rails",
+      "fork": true,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "4aba42c5cd54a7a5748b1881134e724b9cdc3ab2",
+      "pushed_at": "2014-06-19T01:34:47Z",
+      "updated_at": "2026-05-28T03:30:52Z",
+      "size_kb": 518,
+      "stars": 1,
+      "language": "JavaScript",
+      "license": null,
+      "description": "Integrate Select2 javascript library with Rails asset pipeline ",
+      "html_url": "https://github.com/poteto/select2-rails",
+      "homepage": "https://github.com/argerim/select2-rails",
+      "created_at": "2014-06-18T06:37:17Z"
+    },
+    "flushed": {
+      "name": "flushed",
+      "fork": false,
+      "private": false,
+      "default_branch": "develop",
+      "head_sha": "35db0da67cbc57043b7221209781b7b66f835356",
+      "pushed_at": "2014-08-02T09:54:16Z",
+      "updated_at": "2026-05-28T03:30:51Z",
+      "size_kb": 948,
+      "stars": 3,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "flushed-app",
+      "html_url": "https://github.com/poteto/flushed",
+      "homepage": "http://www.flushed.co",
+      "created_at": "2014-05-16T23:22:23Z"
+    },
+    "react-typeahead": {
+      "name": "react-typeahead",
+      "fork": true,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "4feb9389fc19475e4e55323b8c2659a4aa85eb58",
+      "pushed_at": "2015-02-05T07:41:21Z",
+      "updated_at": "2026-05-28T03:30:49Z",
+      "size_kb": 2273,
+      "stars": 1,
+      "language": "JavaScript",
+      "license": "ISC",
+      "description": "Pure react-based typeahead and typeahead-tokenizer",
+      "html_url": "https://github.com/poteto/react-typeahead",
+      "homepage": "",
+      "created_at": "2015-02-10T05:24:45Z"
+    },
+    "steamcircle": {
+      "name": "steamcircle",
+      "fork": false,
+      "private": false,
+      "default_branch": "develop",
+      "head_sha": "6e60a7c372279a1b955ff879ff27cf5d04257c02",
+      "pushed_at": "2014-12-28T11:45:53Z",
+      "updated_at": "2026-05-28T03:30:48Z",
+      "size_kb": 664,
+      "stars": 2,
+      "language": "JavaScript",
+      "license": null,
+      "description": "Expand your gaming circle",
+      "html_url": "https://github.com/poteto/steamcircle",
+      "homepage": "http://www.steamcircle.com",
+      "created_at": "2014-12-05T08:33:43Z"
+    },
+    "jest": {
+      "name": "jest",
+      "fork": true,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "c2f566ec9ebb3ff3e0c08364371842a45f8d4a11",
+      "pushed_at": "2014-12-11T23:36:04Z",
+      "updated_at": "2026-05-28T03:30:47Z",
+      "size_kb": 592,
+      "stars": 1,
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "description": "Painless JavaScript Unit Testing built on top of the Jasmine test framework.",
+      "html_url": "https://github.com/poteto/jest",
+      "homepage": "http://facebook.github.io/jest/",
+      "created_at": "2014-12-11T23:27:40Z"
+    },
+    "react-dropdown": {
+      "name": "react-dropdown",
+      "fork": true,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "42b710b5da20b5e3fe6210d44ab73c75652ed800",
+      "pushed_at": "2015-03-24T00:33:25Z",
+      "updated_at": "2026-05-28T03:30:46Z",
+      "size_kb": 963,
+      "stars": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "A dead simple dropdown component for React",
+      "html_url": "https://github.com/poteto/react-dropdown",
+      "homepage": "http://fraserxu.me/react-dropdown/",
+      "created_at": "2015-03-23T23:59:31Z"
+    },
+    "react-waypoint": {
+      "name": "react-waypoint",
+      "fork": true,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "eee861d3ad4dc387e52b1ec81ee58ad26ccd9315",
+      "pushed_at": "2015-03-24T00:34:10Z",
+      "updated_at": "2026-05-28T03:30:45Z",
+      "size_kb": 268,
+      "stars": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "A React component to execute a function whenever you scroll to an element.",
+      "html_url": "https://github.com/poteto/react-waypoint",
+      "homepage": "http://brigade.github.io/react-waypoint/",
+      "created_at": "2015-03-23T23:27:45Z"
+    },
+    "react-fittext": {
+      "name": "react-fittext",
+      "fork": true,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "e64d12bffd7f4ca770f26ec9e019858d2445897e",
+      "pushed_at": "2015-03-24T00:37:34Z",
+      "updated_at": "2026-05-28T03:30:44Z",
+      "size_kb": 425,
+      "stars": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "React Plugin to fit text on the screen",
+      "html_url": "https://github.com/poteto/react-fittext",
+      "homepage": "http://softwarepsychonaut.com/react-fittext",
+      "created_at": "2015-03-23T23:57:27Z"
+    },
+    "ember-crumbly-demo": {
+      "name": "ember-crumbly-demo",
+      "fork": false,
+      "private": false,
+      "default_branch": "develop",
+      "head_sha": "e03bb982f6a7213a9981a5d29adf2c5bf77f8a97",
+      "pushed_at": "2015-06-01T21:33:24Z",
+      "updated_at": "2026-05-28T03:30:43Z",
+      "size_kb": 132,
+      "stars": 2,
+      "language": "JavaScript",
+      "license": null,
+      "description": "demo app for ember-crumbly",
+      "html_url": "https://github.com/poteto/ember-crumbly-demo",
+      "homepage": "http://development.ember-crumbly-demo.divshot.io",
+      "created_at": "2015-06-01T18:30:05Z"
+    },
+    "ember-gsg": {
+      "name": "ember-gsg",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "",
+      "pushed_at": "2015-07-21T22:05:57Z",
+      "updated_at": "2026-05-28T03:30:42Z",
+      "size_kb": 0,
+      "stars": 2,
+      "language": null,
+      "license": null,
+      "description": "",
+      "html_url": "https://github.com/poteto/ember-gsg",
+      "homepage": "",
+      "created_at": "2015-07-21T22:05:56Z"
+    },
+    "e4e-2015": {
+      "name": "e4e-2015",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "1fe695f4700bf8d4d2117f5ab49bdfd56b7d95bb",
+      "pushed_at": "2015-09-18T19:52:21Z",
+      "updated_at": "2026-05-28T03:30:40Z",
+      "size_kb": 124,
+      "stars": 2,
+      "language": null,
+      "license": null,
+      "description": "Notes from the engineers4engineers conference",
+      "html_url": "https://github.com/poteto/e4e-2015",
+      "homepage": "http://www.engineers4engineers.org/",
+      "created_at": "2015-09-18T13:20:58Z"
+    },
+    "ember-in-viewport-demo": {
+      "name": "ember-in-viewport-demo",
+      "fork": false,
+      "private": false,
+      "default_branch": "develop",
+      "head_sha": "4412f1070954b2894b43c98b42a5def2eedb2dae",
+      "pushed_at": "2015-10-13T15:46:13Z",
+      "updated_at": "2026-05-28T03:30:39Z",
+      "size_kb": 188,
+      "stars": 2,
+      "language": "CSS",
+      "license": null,
+      "description": "Demo app for ember-in-viewport",
+      "html_url": "https://github.com/poteto/ember-in-viewport-demo",
+      "homepage": "http://development.ember-in-viewport-demo.divshot.io/",
+      "created_at": "2015-04-16T19:31:56Z"
+    },
+    "number1.pizza": {
+      "name": "number1.pizza",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "0960354f6b32459b8751294de4a9ec1e40ad030f",
+      "pushed_at": "2018-03-14T03:32:17Z",
+      "updated_at": "2026-03-07T14:53:20Z",
+      "size_kb": 3237,
+      "stars": 3,
+      "language": "TypeScript",
+      "license": null,
+      "description": "",
+      "html_url": "https://github.com/poteto/number1.pizza",
+      "homepage": "http://number1.pizza",
+      "created_at": "2018-03-13T07:47:23Z"
+    },
+    "ember-api-feature-flags": {
+      "name": "ember-api-feature-flags",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "113f519111611e5bf5aafeba93e17f28f182a0a1",
+      "pushed_at": "2018-04-03T20:14:48Z",
+      "updated_at": "2025-10-12T16:47:37Z",
+      "size_kb": 123,
+      "stars": 12,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "API based, read-only feature flags for Ember",
+      "html_url": "https://github.com/poteto/ember-api-feature-flags",
+      "homepage": "",
+      "created_at": "2017-03-22T07:37:23Z"
+    },
+    "syntax": {
+      "name": "syntax",
+      "fork": true,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "74ec926fa3ca2575638593df370d1be164cdecf0",
+      "pushed_at": "2018-10-08T19:02:23Z",
+      "updated_at": "2024-10-23T09:09:19Z",
+      "size_kb": 709,
+      "stars": 2,
+      "language": null,
+      "license": "MIT",
+      "description": "A VSCode dark theme inspired by Framer’s popular code editor.",
+      "html_url": "https://github.com/poteto/syntax",
+      "homepage": "",
+      "created_at": "2020-12-25T20:02:51Z"
+    },
+    "rustic": {
+      "name": "rustic",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "5fdcff6ec821f386c86bde8b0697b6d696f64f34",
+      "pushed_at": "2019-04-22T05:51:12Z",
+      "updated_at": "2024-10-23T09:09:15Z",
+      "size_kb": 16,
+      "stars": 4,
+      "language": "Rust",
+      "license": "MIT",
+      "description": "",
+      "html_url": "https://github.com/poteto/rustic",
+      "homepage": "",
+      "created_at": "2019-04-22T05:32:48Z"
+    },
+    "birthday-puzzle": {
+      "name": "birthday-puzzle",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "ed10e6b1e4ddea66005df78f85297e03fa7b07b7",
+      "pushed_at": "2014-11-30T06:00:36Z",
+      "updated_at": "2024-06-12T16:54:20Z",
+      "size_kb": 192,
+      "stars": 1,
+      "language": "JavaScript",
+      "license": null,
+      "description": "Stupid little puzzle for my bf's birthday dinner location",
+      "html_url": "https://github.com/poteto/birthday-puzzle",
+      "homepage": "http://www.happybirthdayeamon.com",
+      "created_at": "2014-11-18T00:06:46Z"
+    },
+    "ember-redux-experiment": {
+      "name": "ember-redux-experiment",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "83b959c18c3efaddc7d6f317cd07e1620248c392",
+      "pushed_at": "2016-02-15T21:39:58Z",
+      "updated_at": "2024-06-12T16:12:16Z",
+      "size_kb": 7,
+      "stars": 1,
+      "language": "JavaScript",
+      "license": null,
+      "description": "",
+      "html_url": "https://github.com/poteto/ember-redux-experiment",
+      "homepage": "",
+      "created_at": "2016-02-15T21:39:34Z"
+    },
+    "remark-lint-hiring-without-whiteboards-links": {
+      "name": "remark-lint-hiring-without-whiteboards-links",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "5148f4c6fef6e03c48f19e533a40ba2482fca38d",
+      "pushed_at": "2017-03-23T22:56:24Z",
+      "updated_at": "2024-06-12T16:11:47Z",
+      "size_kb": 36,
+      "stars": 1,
+      "language": "JavaScript",
+      "license": null,
+      "description": "",
+      "html_url": "https://github.com/poteto/remark-lint-hiring-without-whiteboards-links",
+      "homepage": "",
+      "created_at": "2017-03-23T22:09:10Z"
+    },
+    "ember-toggle-helper": {
+      "name": "ember-toggle-helper",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "1745543bda4d55ec9a63216a43d4772363e94af5",
+      "pushed_at": "2016-02-24T02:28:01Z",
+      "updated_at": "2023-01-28T08:06:34Z",
+      "size_kb": 15,
+      "stars": 16,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Dead simple toggle helper",
+      "html_url": "https://github.com/poteto/ember-toggle-helper",
+      "homepage": "https://ember-twiddle.com/a385e0bf774b812b6668",
+      "created_at": "2016-02-10T15:22:38Z"
+    },
+    "orion_takehome": {
+      "name": "orion_takehome",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "2b1f2f9fe0a51bc4d648285d03c01a1f6bbbea16",
+      "pushed_at": "2017-07-28T01:26:51Z",
+      "updated_at": "2023-01-28T08:06:34Z",
+      "size_kb": 14,
+      "stars": 2,
+      "language": "JavaScript",
+      "license": null,
+      "description": "",
+      "html_url": "https://github.com/poteto/orion_takehome",
+      "homepage": "https://orion-takehome.herokuapp.com/",
+      "created_at": "2017-07-28T01:23:29Z"
+    },
+    "elixir-portal-test": {
+      "name": "elixir-portal-test",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "465fb2296718b7c7db64d75009d2526ed1bb13ec",
+      "pushed_at": "2014-11-25T09:17:11Z",
+      "updated_at": "2022-08-26T09:45:01Z",
+      "size_kb": 116,
+      "stars": 1,
+      "language": "Elixir",
+      "license": null,
+      "description": "",
+      "html_url": "https://github.com/poteto/elixir-portal-test",
+      "homepage": "",
+      "created_at": "2014-11-25T08:51:43Z"
+    },
+    "emberfire": {
+      "name": "emberfire",
+      "fork": true,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "9ed75d661106543f6f2dc61ba9a1d61a1ad56ae1",
+      "pushed_at": "2014-12-05T10:04:57Z",
+      "updated_at": "2020-12-15T14:25:36Z",
+      "size_kb": 1730,
+      "stars": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Official Ember Data adapter for Firebase",
+      "html_url": "https://github.com/poteto/emberfire",
+      "homepage": "",
+      "created_at": "2014-12-05T10:03:50Z"
+    },
+    "jsonapi-deserializable": {
+      "name": "jsonapi-deserializable",
+      "fork": true,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "9a8cd7a2f0b3fc446e6972a1b6b306c4b62366fc",
+      "pushed_at": "2017-12-14T17:58:29Z",
+      "updated_at": "2019-04-03T18:44:48Z",
+      "size_kb": 33,
+      "stars": 1,
+      "language": "Ruby",
+      "license": null,
+      "description": "Conveniently deserialize JSON API payloads into custom hashes.",
+      "html_url": "https://github.com/poteto/jsonapi-deserializable",
+      "homepage": "http://jsonapi-rb.org",
+      "created_at": "2017-02-03T01:43:07Z"
+    },
+    "react-googlemaps": {
+      "name": "react-googlemaps",
+      "fork": true,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "f2973807f2b769bd0df4f81ab4af4c87fea10c5c",
+      "pushed_at": "2014-09-15T00:20:47Z",
+      "updated_at": "2018-11-18T06:32:59Z",
+      "size_kb": 358,
+      "stars": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "A declarative React interface to Google Maps",
+      "html_url": "https://github.com/poteto/react-googlemaps",
+      "homepage": "",
+      "created_at": "2014-12-12T03:35:50Z"
+    },
+    "elixir-workshop-pragdave": {
+      "name": "elixir-workshop-pragdave",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "ce1ce0190760091b5de8cf99f8d989d2495c061e",
+      "pushed_at": "2017-03-25T22:56:35Z",
+      "updated_at": "2018-01-11T15:03:14Z",
+      "size_kb": 7691,
+      "stars": 6,
+      "language": "Elixir",
+      "license": null,
+      "description": "",
+      "html_url": "https://github.com/poteto/elixir-workshop-pragdave",
+      "homepage": "",
+      "created_at": "2017-03-25T17:26:19Z"
+    },
+    "jsonapi-parser": {
+      "name": "jsonapi-parser",
+      "fork": true,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "25a6ee1c040483ee2406037eb9fc65fd009c7572",
+      "pushed_at": "2017-12-14T17:58:05Z",
+      "updated_at": "2017-02-03T01:31:02Z",
+      "size_kb": 10,
+      "stars": 0,
+      "language": "Ruby",
+      "license": null,
+      "description": "Validate JSON API documents.",
+      "html_url": "https://github.com/poteto/jsonapi-parser",
+      "homepage": "http://jsonapi-rb.org",
+      "created_at": "2017-02-03T01:31:01Z"
+    },
+    "munson": {
+      "name": "munson",
+      "fork": true,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "e6393c33418f933d919f5fa4515ed2b657c6885e",
+      "pushed_at": "2016-08-24T19:58:50Z",
+      "updated_at": "2016-08-10T22:48:16Z",
+      "size_kb": 81,
+      "stars": 0,
+      "language": "Ruby",
+      "license": "MIT",
+      "description": "JSON API Spec client for Ruby",
+      "html_url": "https://github.com/poteto/munson",
+      "homepage": "",
+      "created_at": "2016-08-10T22:48:15Z"
+    },
+    "ember-gsg-reference": {
+      "name": "ember-gsg-reference",
+      "fork": false,
+      "private": false,
+      "default_branch": "develop",
+      "head_sha": "6d94ed731145511912232ccb9075cd936f720c9a",
+      "pushed_at": "2016-12-13T02:55:34Z",
+      "updated_at": "2015-07-21T22:07:02Z",
+      "size_kb": 103,
+      "stars": 3,
+      "language": "CSS",
+      "license": null,
+      "description": "Getting started with Ember.js",
+      "html_url": "https://github.com/poteto/ember-gsg-reference",
+      "homepage": "",
+      "created_at": "2015-01-20T10:16:43Z"
+    },
+    "go-test": {
+      "name": "go-test",
+      "fork": false,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "ca15e3f3bf7d561ff5874832df8c97f21e92fac7",
+      "pushed_at": "2014-11-24T11:56:49Z",
+      "updated_at": "2014-11-24T11:56:49Z",
+      "size_kb": 5432,
+      "stars": 0,
+      "language": "Go",
+      "license": null,
+      "description": "experiments with go-lang",
+      "html_url": "https://github.com/poteto/go-test",
+      "homepage": "",
+      "created_at": "2014-11-24T11:07:57Z"
+    },
+    "highcharts-rails": {
+      "name": "highcharts-rails",
+      "fork": true,
+      "private": false,
+      "default_branch": "master",
+      "head_sha": "53fe59842089f7a6712476c886e89b426b5f0724",
+      "pushed_at": "2014-09-25T07:55:35Z",
+      "updated_at": "2014-09-25T11:27:15Z",
+      "size_kb": 1474,
+      "stars": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "description": "Simple gem to include Highcharts in a Rails 3.1 (or above) app",
+      "html_url": "https://github.com/poteto/highcharts-rails",
+      "homepage": "",
+      "created_at": "2014-09-25T07:36:07Z"
+    }
+  },
+  "gists": {
+    "1b7dcd9356a29073bea1654a752c6bbb": {
+      "id": "1b7dcd9356a29073bea1654a752c6bbb",
+      "updated_at": "2026-05-08T02:25:40Z",
+      "created_at": "2026-05-08T02:25:36Z",
+      "description": "PR #113294 expanded",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/1b7dcd9356a29073bea1654a752c6bbb",
+      "files": [
+        {
+          "filename": "expanded.png",
+          "size": 232906,
+          "language": null,
+          "truncated": false
+        },
+        {
+          "filename": "gist-placeholder.png",
+          "size": 11,
+          "language": null,
+          "truncated": false
+        }
+      ]
+    },
+    "f14d459725865aac98d203c8d17ca622": {
+      "id": "f14d459725865aac98d203c8d17ca622",
+      "updated_at": "2026-05-08T02:25:35Z",
+      "created_at": "2026-05-08T02:25:32Z",
+      "description": "PR #113294 collapsed",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/f14d459725865aac98d203c8d17ca622",
+      "files": [
+        {
+          "filename": "collapsed.png",
+          "size": 206502,
+          "language": null,
+          "truncated": false
+        },
+        {
+          "filename": "gist-placeholder.png",
+          "size": 11,
+          "language": null,
+          "truncated": false
+        }
+      ]
+    },
+    "04bc66610f82563041eebe555e4a049e": {
+      "id": "04bc66610f82563041eebe555e4a049e",
+      "updated_at": "2026-05-08T02:25:31Z",
+      "created_at": "2026-05-08T02:25:28Z",
+      "description": "PR #112792 playground",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/04bc66610f82563041eebe555e4a049e",
+      "files": [
+        {
+          "filename": "gist-placeholder.png",
+          "size": 11,
+          "language": null,
+          "truncated": false
+        },
+        {
+          "filename": "playground-still-works.png",
+          "size": 172348,
+          "language": null,
+          "truncated": false
+        }
+      ]
+    },
+    "dc1661cbbfa69f9411ceed98a31a78fd": {
+      "id": "dc1661cbbfa69f9411ceed98a31a78fd",
+      "updated_at": "2026-05-08T02:25:27Z",
+      "created_at": "2026-05-08T02:25:24Z",
+      "description": "PR #112792 killswitch",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/dc1661cbbfa69f9411ceed98a31a78fd",
+      "files": [
+        {
+          "filename": "gist-placeholder.png",
+          "size": 11,
+          "language": null,
+          "truncated": false
+        },
+        {
+          "filename": "killswitch.png",
+          "size": 460247,
+          "language": null,
+          "truncated": false
+        }
+      ]
+    },
+    "d8e7a1f8b4333af1bf38d73e31e525ca": {
+      "id": "d8e7a1f8b4333af1bf38d73e31e525ca",
+      "updated_at": "2026-05-08T02:25:23Z",
+      "created_at": "2026-05-08T02:25:19Z",
+      "description": "PR #112792 streaming",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/d8e7a1f8b4333af1bf38d73e31e525ca",
+      "files": [
+        {
+          "filename": "gist-placeholder.png",
+          "size": 11,
+          "language": null,
+          "truncated": false
+        },
+        {
+          "filename": "streaming.png",
+          "size": 467182,
+          "language": null,
+          "truncated": false
+        }
+      ]
+    },
+    "87d5474276c3038b1b8da1d1c06bd6b4": {
+      "id": "87d5474276c3038b1b8da1d1c06bd6b4",
+      "updated_at": "2026-05-08T02:25:14Z",
+      "created_at": "2026-05-08T02:25:11Z",
+      "description": "PR #112792 static",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/87d5474276c3038b1b8da1d1c06bd6b4",
+      "files": [
+        {
+          "filename": "gist-placeholder.png",
+          "size": 11,
+          "language": null,
+          "truncated": false
+        },
+        {
+          "filename": "static.png",
+          "size": 347389,
+          "language": null,
+          "truncated": false
+        }
+      ]
+    },
+    "2cb1549ee4c9a70b959835982e547874": {
+      "id": "2cb1549ee4c9a70b959835982e547874",
+      "updated_at": "2026-05-08T02:25:04Z",
+      "created_at": "2026-05-08T02:25:04Z",
+      "description": "PR #112792 static",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/2cb1549ee4c9a70b959835982e547874",
+      "files": [
+        {
+          "filename": "gist-placeholder.png",
+          "size": 11,
+          "language": null,
+          "truncated": false
+        }
+      ]
+    },
+    "9bf9619e99e01bd9d7e044aaf7d131ce": {
+      "id": "9bf9619e99e01bd9d7e044aaf7d131ce",
+      "updated_at": "2026-05-08T02:25:00Z",
+      "created_at": "2026-05-08T02:24:59Z",
+      "description": "test",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/9bf9619e99e01bd9d7e044aaf7d131ce",
+      "files": [
+        {
+          "filename": "gist-placeholder.png",
+          "size": 11,
+          "language": null,
+          "truncated": false
+        }
+      ]
+    },
+    "6e8347df9b7b3a9674d4acf641f733d6": {
+      "id": "6e8347df9b7b3a9674d4acf641f733d6",
+      "updated_at": "2026-05-08T02:05:00Z",
+      "created_at": "2026-05-08T02:04:57Z",
+      "description": "transport error after",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/6e8347df9b7b3a9674d4acf641f733d6",
+      "files": [
+        {
+          "filename": "transport-error-after.png",
+          "size": 830515,
+          "language": null,
+          "truncated": false
+        }
+      ]
+    },
+    "a4d3a89bed6e81118508ca036f65136b": {
+      "id": "a4d3a89bed6e81118508ca036f65136b",
+      "updated_at": "2026-05-08T01:57:42Z",
+      "created_at": "2026-05-08T01:57:24Z",
+      "description": "transport error before",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/a4d3a89bed6e81118508ca036f65136b",
+      "files": [
+        {
+          "filename": "transport-error-before.png",
+          "size": 78049,
+          "language": null,
+          "truncated": false
+        }
+      ]
+    },
+    "ae975a18e5b5a6d854d1f03bc10498af": {
+      "id": "ae975a18e5b5a6d854d1f03bc10498af",
+      "updated_at": "2026-05-08T00:55:02Z",
+      "created_at": "2026-05-08T00:54:46Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/ae975a18e5b5a6d854d1f03bc10498af",
+      "files": [
+        {
+          "filename": "stream-load-error-after.png",
+          "size": 447519,
+          "language": null,
+          "truncated": false
+        }
+      ]
+    },
+    "98e8193e960e5b435a726353cffb6a14": {
+      "id": "98e8193e960e5b435a726353cffb6a14",
+      "updated_at": "2026-05-08T00:55:01Z",
+      "created_at": "2026-05-08T00:54:45Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/98e8193e960e5b435a726353cffb6a14",
+      "files": [
+        {
+          "filename": "stream-load-error-before.png",
+          "size": 215430,
+          "language": null,
+          "truncated": false
+        }
+      ]
+    },
+    "cf159a89714e90b355acd6e4c42a909a": {
+      "id": "cf159a89714e90b355acd6e4c42a909a",
+      "updated_at": "2021-09-03T20:52:51Z",
+      "created_at": "2021-09-03T20:48:53Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/cf159a89714e90b355acd6e4c42a909a",
+      "files": [
+        {
+          "filename": "sample-discord-coc.md",
+          "size": 3836,
+          "language": "Markdown",
+          "truncated": false
+        }
+      ]
+    },
+    "8e109b10ac0997b8c5749f5cce4dcf1b": {
+      "id": "8e109b10ac0997b8c5749f5cce4dcf1b",
+      "updated_at": "2026-11-13T00:28:18Z",
+      "created_at": "2019-03-07T02:31:58Z",
+      "description": "Looking for a speaker for your upcoming tech conference? I'm an engineering leader and software engineer at Netflix and have done >15 talks at small to large conferences. I'm interested in speaking about TypeScript, JavaScript, React, GraphQL, Elixir/Phoenix, Microservices, Engineering leadership and/or management",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/8e109b10ac0997b8c5749f5cce4dcf1b",
+      "files": [
+        {
+          "filename": "lauren-tan-speaking.md",
+          "size": 1324,
+          "language": "Markdown",
+          "truncated": false
+        }
+      ]
+    },
+    "f3186ef2409446b90b7993643693332e": {
+      "id": "f3186ef2409446b90b7993643693332e",
+      "updated_at": "2019-02-24T05:40:13Z",
+      "created_at": "2019-02-24T05:40:13Z",
+      "description": "WIP: Create busy placeholders in GCal",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/f3186ef2409446b90b7993643693332e",
+      "files": [
+        {
+          "filename": "mark-empty-as-busy.js",
+          "size": 929,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "20f1a19bad7740ec6f47f90b873d2795": {
+      "id": "20f1a19bad7740ec6f47f90b873d2795",
+      "updated_at": "2019-02-18T23:28:23Z",
+      "created_at": "2019-02-18T23:24:51Z",
+      "description": "Quick and dirty script to generate some random dates. Copy/paste into your console, it will copy those dates into your clipboard.",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/20f1a19bad7740ec6f47f90b873d2795",
+      "files": [
+        {
+          "filename": "generate-random-dates.js",
+          "size": 333,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "3d5667542e87e80c7249227cf301f73c": {
+      "id": "3d5667542e87e80c7249227cf301f73c",
+      "updated_at": "2018-03-30T00:20:43Z",
+      "created_at": "2018-03-29T22:05:23Z",
+      "description": "Treat a Google Sheet like a JSON API",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/3d5667542e87e80c7249227cf301f73c",
+      "files": [
+        {
+          "filename": "gas_sheet_as_json.js",
+          "size": 2473,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "0d1cb865f187edd38d9350caed5a6a38": {
+      "id": "0d1cb865f187edd38d9350caed5a6a38",
+      "updated_at": "2019-09-11T17:49:27Z",
+      "created_at": "2018-02-17T04:40:46Z",
+      "description": "Delete everyone from your Facebook group! Thanks for the dark UX, FB",
+      "public": true,
+      "comments": 3,
+      "html_url": "https://gist.github.com/poteto/0d1cb865f187edd38d9350caed5a6a38",
+      "files": [
+        {
+          "filename": "FBGroupMemberRemover.js",
+          "size": 2043,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "44e1aac8ed7ad53cd45c7419c655e77d": {
+      "id": "44e1aac8ed7ad53cd45c7419c655e77d",
+      "updated_at": "2017-12-27T09:08:10Z",
+      "created_at": "2017-12-13T06:19:05Z",
+      "description": "changeset es6 proxy",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/44e1aac8ed7ad53cd45c7419c655e77d",
+      "files": [
+        {
+          "filename": "controllers.application.js",
+          "size": 634,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "lib.changeset.js",
+          "size": 572,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "lib.validation-result.js",
+          "size": 255,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "lib.validator-lookup.js",
+          "size": 130,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application.hbs",
+          "size": 12,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 382,
+          "language": "JSON",
+          "truncated": false
+        },
+        {
+          "filename": "validators.presence.js",
+          "size": 206,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "f88640bab62390311605981b267484c7": {
+      "id": "f88640bab62390311605981b267484c7",
+      "updated_at": "2017-10-11T21:22:54Z",
+      "created_at": "2017-10-11T21:22:53Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/f88640bab62390311605981b267484c7",
+      "files": [
+        {
+          "filename": "skeleton-5.js",
+          "size": 367,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "e82c8591f7859b2eaa70cb1206fc33f4": {
+      "id": "e82c8591f7859b2eaa70cb1206fc33f4",
+      "updated_at": "2017-10-11T18:17:35Z",
+      "created_at": "2017-10-11T18:17:16Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/e82c8591f7859b2eaa70cb1206fc33f4",
+      "files": [
+        {
+          "filename": "skeleton-4.hbs",
+          "size": 197,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "5a569c0406b2edb6b2d5730e74559018": {
+      "id": "5a569c0406b2edb6b2d5730e74559018",
+      "updated_at": "2017-10-11T18:13:02Z",
+      "created_at": "2017-10-11T18:13:01Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/5a569c0406b2edb6b2d5730e74559018",
+      "files": [
+        {
+          "filename": "skeleton-3.hbs",
+          "size": 66,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "12acf37d7d76ee0530018cc4a471805f": {
+      "id": "12acf37d7d76ee0530018cc4a471805f",
+      "updated_at": "2017-10-11T18:09:54Z",
+      "created_at": "2017-10-11T18:08:56Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/12acf37d7d76ee0530018cc4a471805f",
+      "files": [
+        {
+          "filename": "skeleton-2.js",
+          "size": 538,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "b7489a0682f38df1f2d4a7aefe1eb9c4": {
+      "id": "b7489a0682f38df1f2d4a7aefe1eb9c4",
+      "updated_at": "2018-08-22T17:07:59Z",
+      "created_at": "2017-10-11T17:47:26Z",
+      "description": "route loading jank",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/b7489a0682f38df1f2d4a7aefe1eb9c4",
+      "files": [
+        {
+          "filename": "controllers.application.js",
+          "size": 122,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "routes.application.js",
+          "size": 283,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application-loading.hbs",
+          "size": 22,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application.hbs",
+          "size": 216,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 382,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "73218af3d76a8447fd413af6f6bd039f": {
+      "id": "73218af3d76a8447fd413af6f6bd039f",
+      "updated_at": "2017-10-11T17:37:39Z",
+      "created_at": "2017-10-11T17:37:39Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/73218af3d76a8447fd413af6f6bd039f",
+      "files": [
+        {
+          "filename": "skeleton-1.js",
+          "size": 174,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "c0f98a5b62287d4a88fa80be65d3ba0d": {
+      "id": "c0f98a5b62287d4a88fa80be65d3ba0d",
+      "updated_at": "2020-03-26T05:30:49Z",
+      "created_at": "2017-10-06T21:58:49Z",
+      "description": "data loader components",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/c0f98a5b62287d4a88fa80be65d3ba0d",
+      "files": [
+        {
+          "filename": "components.giphy-loader.js",
+          "size": 822,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "controllers.application.js",
+          "size": 367,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "lib.giphy-client.js",
+          "size": 412,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "styles.app.css",
+          "size": 781,
+          "language": "CSS",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application.hbs",
+          "size": 853,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.giphy-loader.hbs",
+          "size": 69,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 610,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "de8c4d4aaf2b2e30f6593b671967c5a6": {
+      "id": "de8c4d4aaf2b2e30f6593b671967c5a6",
+      "updated_at": "2017-10-06T01:38:13Z",
+      "created_at": "2017-10-06T01:38:13Z",
+      "description": "make-mixin",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/de8c4d4aaf2b2e30f6593b671967c5a6",
+      "files": [
+        {
+          "filename": "controllers.application.js",
+          "size": 238,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application.hbs",
+          "size": 74,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 382,
+          "language": "JSON",
+          "truncated": false
+        },
+        {
+          "filename": "utils.make-mixin.js",
+          "size": 171,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "7c93dd6bc5228773d86fda43ae678a1f": {
+      "id": "7c93dd6bc5228773d86fda43ae678a1f",
+      "updated_at": "2017-05-23T17:52:16Z",
+      "created_at": "2017-05-19T18:15:20Z",
+      "description": "debounced-input",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/7c93dd6bc5228773d86fda43ae678a1f",
+      "files": [
+        {
+          "filename": "components.debounced-input.js",
+          "size": 435,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "controllers.application.js",
+          "size": 256,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application.hbs",
+          "size": 199,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.debounced-input.hbs",
+          "size": 77,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 416,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "cae4cfdb9d47dc461630a43a1dfca48d": {
+      "id": "cae4cfdb9d47dc461630a43a1dfca48d",
+      "updated_at": "2017-06-29T16:03:09Z",
+      "created_at": "2017-04-14T00:33:51Z",
+      "description": "ember-pipeline demo",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/cae4cfdb9d47dc461630a43a1dfca48d",
+      "files": [
+        {
+          "filename": "controllers.application.js",
+          "size": 1472,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application.hbs",
+          "size": 402,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 507,
+          "language": "JSON",
+          "truncated": false
+        },
+        {
+          "filename": "utils.timeout.js",
+          "size": 169,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "611606709a33c405da755c56338487ce": {
+      "id": "611606709a33c405da755c56338487ce",
+      "updated_at": "2017-04-11T00:47:59Z",
+      "created_at": "2017-04-05T22:34:32Z",
+      "description": "atmentions",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/611606709a33c405da755c56338487ce",
+      "files": [
+        {
+          "filename": "components.comment-box.js",
+          "size": 1334,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "components.mention-atom.js",
+          "size": 110,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "components.mention-dropdown.js",
+          "size": 606,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "controllers.application.js",
+          "size": 489,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application.hbs",
+          "size": 406,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.comment-box.hbs",
+          "size": 104,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.mention-atom.hbs",
+          "size": 11,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.mention-dropdown.hbs",
+          "size": 193,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 417,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "93c638edfbea9b8bd948d881edb64d20": {
+      "id": "93c638edfbea9b8bd948d881edb64d20",
+      "updated_at": "2026-11-18T21:22:34Z",
+      "created_at": "2017-03-08T22:53:35Z",
+      "description": "deeply set an object",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/93c638edfbea9b8bd948d881edb64d20",
+      "files": [
+        {
+          "filename": "controllers.application.js",
+          "size": 510,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application.hbs",
+          "size": 215,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 380,
+          "language": "JSON",
+          "truncated": false
+        },
+        {
+          "filename": "utils.deeply-set.js",
+          "size": 436,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "c32e1e48b63da58d64225b861389b709": {
+      "id": "c32e1e48b63da58d64225b861389b709",
+      "updated_at": "2017-03-09T00:14:52Z",
+      "created_at": "2017-03-08T22:50:08Z",
+      "description": "Deeply set a value on any Object / Ember.Object, even if the deeply nested objects don't exist yet",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/c32e1e48b63da58d64225b861389b709",
+      "files": [
+        {
+          "filename": "readme.md",
+          "size": 51,
+          "language": "Markdown",
+          "truncated": false
+        }
+      ]
+    },
+    "47b2e58c6e82dc70e93f33b1a1b1514a": {
+      "id": "47b2e58c6e82dc70e93f33b1a1b1514a",
+      "updated_at": "2020-03-05T08:12:34Z",
+      "created_at": "2017-02-23T07:10:19Z",
+      "description": "Documentation-Driven Development (DDD)",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/47b2e58c6e82dc70e93f33b1a1b1514a",
+      "files": [
+        {
+          "filename": "ddd.md",
+          "size": 1505,
+          "language": "Markdown",
+          "truncated": false
+        }
+      ]
+    },
+    "2bd837e57440eaf52a30cc27db7d9e1f": {
+      "id": "2bd837e57440eaf52a30cc27db7d9e1f",
+      "updated_at": "2017-02-23T05:12:57Z",
+      "created_at": "2017-02-23T05:12:54Z",
+      "description": "How to mock components",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/2bd837e57440eaf52a30cc27db7d9e1f",
+      "files": [
+        {
+          "filename": "controllers.application.js",
+          "size": 100,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application.hbs",
+          "size": 42,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.my-component.hbs",
+          "size": 28,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "tests.acceptance.my-acceptance-test.js",
+          "size": 478,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "tests.helpers.destroy-app.js",
+          "size": 117,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "tests.helpers.module-for-acceptance.js",
+          "size": 617,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "tests.helpers.resolver.js",
+          "size": 255,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "tests.helpers.start-app.js",
+          "size": 559,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "tests.test-helper.js",
+          "size": 112,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 378,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "803ff1f8cbd5e43d25f04779eb7d27bf": {
+      "id": "803ff1f8cbd5e43d25f04779eb7d27bf",
+      "updated_at": "2016-12-12T23:11:50Z",
+      "created_at": "2016-12-12T23:11:50Z",
+      "description": "component DI",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/803ff1f8cbd5e43d25f04779eb7d27bf",
+      "files": [
+        {
+          "filename": "controllers.application.js",
+          "size": 100,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application.hbs",
+          "size": 121,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.yielded-link-to.hbs",
+          "size": 25,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 376,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "d36f08acbc9ee97c58fc3e3ecc1ac020": {
+      "id": "d36f08acbc9ee97c58fc3e3ecc1ac020",
+      "updated_at": "2016-12-07T03:42:14Z",
+      "created_at": "2016-12-07T03:42:14Z",
+      "description": "zach",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/d36f08acbc9ee97c58fc3e3ecc1ac020",
+      "files": [
+        {
+          "filename": "components.environment-modal.js",
+          "size": 72,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "controllers.application.js",
+          "size": 100,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application.hbs",
+          "size": 306,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.environment-modal.hbs",
+          "size": 132,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.modal-body.hbs",
+          "size": 10,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.modal-header.hbs",
+          "size": 44,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 376,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "ad7133a47b104f77cc484e647b98b861": {
+      "id": "ad7133a47b104f77cc484e647b98b861",
+      "updated_at": "2016-11-29T05:36:33Z",
+      "created_at": "2016-11-29T05:36:33Z",
+      "description": "currying",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/ad7133a47b104f77cc484e647b98b861",
+      "files": [
+        {
+          "filename": "controllers.application.js",
+          "size": 226,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application.hbs",
+          "size": 184,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.foo-bar.hbs",
+          "size": 298,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 376,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "ebcb5ec7c6eb6b2127ea03b9f2f4696d": {
+      "id": "ebcb5ec7c6eb6b2127ea03b9f2f4696d",
+      "updated_at": "2016-09-23T01:23:01Z",
+      "created_at": "2016-09-22T22:12:17Z",
+      "description": "each-in contextual components",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/ebcb5ec7c6eb6b2127ea03b9f2f4696d",
+      "files": [
+        {
+          "filename": "controllers.application.js",
+          "size": 100,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application.hbs",
+          "size": 601,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.x-bar.hbs",
+          "size": 3,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.x-baz.hbs",
+          "size": 3,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.x-foo.hbs",
+          "size": 3,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.x-pluggable-each.hbs",
+          "size": 86,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.x-pluggable-no-each.hbs",
+          "size": 56,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.x-pluggable-string.hbs",
+          "size": 96,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 376,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "e5068020fea38f3594acf1e15cee89fb": {
+      "id": "e5068020fea38f3594acf1e15cee89fb",
+      "updated_at": "2018-04-20T16:52:00Z",
+      "created_at": "2016-08-14T02:55:54Z",
+      "description": "Flatten deeply nested Map in Elixir",
+      "public": true,
+      "comments": 1,
+      "html_url": "https://gist.github.com/poteto/e5068020fea38f3594acf1e15cee89fb",
+      "files": [
+        {
+          "filename": "flatten_nested_json.ex",
+          "size": 518,
+          "language": "Elixir",
+          "truncated": false
+        }
+      ]
+    },
+    "91bc9a5b455d2be0a958a6991fb3af82": {
+      "id": "91bc9a5b455d2be0a958a6991fb3af82",
+      "updated_at": "2024-02-08T14:18:17Z",
+      "created_at": "2016-08-12T04:54:11Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/91bc9a5b455d2be0a958a6991fb3af82",
+      "files": [
+        {
+          "filename": "terra4.ex",
+          "size": 689,
+          "language": "Elixir",
+          "truncated": false
+        }
+      ]
+    },
+    "8eecc8b9e84f4e0c804864c4a71f60e9": {
+      "id": "8eecc8b9e84f4e0c804864c4a71f60e9",
+      "updated_at": "2024-02-08T14:22:18Z",
+      "created_at": "2016-08-12T04:29:09Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/8eecc8b9e84f4e0c804864c4a71f60e9",
+      "files": [
+        {
+          "filename": "terra3.ex",
+          "size": 548,
+          "language": "Elixir",
+          "truncated": false
+        }
+      ]
+    },
+    "f621130779803c8d443bcb3d24e268e2": {
+      "id": "f621130779803c8d443bcb3d24e268e2",
+      "updated_at": "2016-08-12T04:28:48Z",
+      "created_at": "2016-08-12T04:21:10Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/f621130779803c8d443bcb3d24e268e2",
+      "files": [
+        {
+          "filename": "terra2.ex",
+          "size": 600,
+          "language": "Elixir",
+          "truncated": false
+        }
+      ]
+    },
+    "39e19ca0edf3e361da22beeffefac442": {
+      "id": "39e19ca0edf3e361da22beeffefac442",
+      "updated_at": "2016-08-12T04:29:50Z",
+      "created_at": "2016-08-12T04:13:54Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/39e19ca0edf3e361da22beeffefac442",
+      "files": [
+        {
+          "filename": "terra1.ex",
+          "size": 113,
+          "language": "Elixir",
+          "truncated": false
+        }
+      ]
+    },
+    "623efb0def87c97855787a1ea05b9513": {
+      "id": "623efb0def87c97855787a1ea05b9513",
+      "updated_at": "2016-08-12T03:47:19Z",
+      "created_at": "2016-08-12T03:33:02Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/623efb0def87c97855787a1ea05b9513",
+      "files": [
+        {
+          "filename": "siege.txt",
+          "size": 1009,
+          "language": "Text",
+          "truncated": false
+        }
+      ]
+    },
+    "717d4c5f774d0b2822e853d67ef7c3a9": {
+      "id": "717d4c5f774d0b2822e853d67ef7c3a9",
+      "updated_at": "2016-07-09T21:32:11Z",
+      "created_at": "2016-07-09T21:32:11Z",
+      "description": "helpers should be pure",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/717d4c5f774d0b2822e853d67ef7c3a9",
+      "files": [
+        {
+          "filename": "controllers.application.js",
+          "size": 126,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "helpers.sort.js",
+          "size": 304,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application.hbs",
+          "size": 111,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 346,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "e31a6415a4e3134770d6875d110da30a": {
+      "id": "e31a6415a4e3134770d6875d110da30a",
+      "updated_at": "2016-07-06T01:02:39Z",
+      "created_at": "2016-07-06T01:02:39Z",
+      "description": "New Twiddle",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/e31a6415a4e3134770d6875d110da30a",
+      "files": [
+        {
+          "filename": "controllers.application.js",
+          "size": 122,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "routes.application.js",
+          "size": 98,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application.hbs",
+          "size": 257,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 381,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "cf68d2a460efd11d0f686a737f43c853": {
+      "id": "cf68d2a460efd11d0f686a737f43c853",
+      "updated_at": "2016-07-05T07:51:31Z",
+      "created_at": "2016-07-05T07:51:31Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/cf68d2a460efd11d0f686a737f43c853",
+      "files": [
+        {
+          "filename": "gistfile1.txt",
+          "size": 4905,
+          "language": "Text",
+          "truncated": false
+        }
+      ]
+    },
+    "9ff369f3e9801bff588e91d7008372df": {
+      "id": "9ff369f3e9801bff588e91d7008372df",
+      "updated_at": "2016-07-05T09:52:41Z",
+      "created_at": "2016-07-05T01:32:02Z",
+      "description": "Importing CSS into your Ember Twiddle is pretty simple – just import it as a dependency and give it a unique key. That's it!",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/9ff369f3e9801bff588e91d7008372df",
+      "files": [
+        {
+          "filename": "twiddle.json",
+          "size": 270,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "e5eaa7bee6ed76257f5a62e618c315e8": {
+      "id": "e5eaa7bee6ed76257f5a62e618c315e8",
+      "updated_at": "2025-03-12T04:27:55Z",
+      "created_at": "2016-07-01T12:36:52Z",
+      "description": "ember-changeset-validations demo",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/e5eaa7bee6ed76257f5a62e618c315e8",
+      "files": [
+        {
+          "filename": "controllers.application.js",
+          "size": 911,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "models.user.js",
+          "size": 329,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "routes.application.js",
+          "size": 207,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application.hbs",
+          "size": 320,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.edit-user.hbs",
+          "size": 1191,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.marketing-copy.hbs",
+          "size": 909,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.validated-field.hbs",
+          "size": 492,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 558,
+          "language": "JSON",
+          "truncated": false
+        },
+        {
+          "filename": "validations.adult.js",
+          "size": 249,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "validations.child.js",
+          "size": 248,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "validations.user.js",
+          "size": 460,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "validators.uniqueness.js",
+          "size": 350,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "f15fe83d2bde526343823b8b8c3d2216": {
+      "id": "f15fe83d2bde526343823b8b8c3d2216",
+      "updated_at": "2016-06-28T13:20:29Z",
+      "created_at": "2016-06-28T13:20:29Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/f15fe83d2bde526343823b8b8c3d2216",
+      "files": [
+        {
+          "filename": "di-11.js",
+          "size": 452,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "3dc98b1de07c3606a811b684fe7e7dea": {
+      "id": "3dc98b1de07c3606a811b684fe7e7dea",
+      "updated_at": "2016-06-28T13:20:02Z",
+      "created_at": "2016-06-28T13:20:02Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/3dc98b1de07c3606a811b684fe7e7dea",
+      "files": [
+        {
+          "filename": "di-10.js",
+          "size": 427,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "2ede16af403fdf4d71b27c448cc8d51c": {
+      "id": "2ede16af403fdf4d71b27c448cc8d51c",
+      "updated_at": "2016-07-06T05:02:45Z",
+      "created_at": "2016-06-28T13:19:39Z",
+      "description": "",
+      "public": true,
+      "comments": 1,
+      "html_url": "https://gist.github.com/poteto/2ede16af403fdf4d71b27c448cc8d51c",
+      "files": [
+        {
+          "filename": "di-9.js",
+          "size": 653,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "25ded7ac6fc776e4db9dd5952fafb862": {
+      "id": "25ded7ac6fc776e4db9dd5952fafb862",
+      "updated_at": "2016-06-28T13:19:19Z",
+      "created_at": "2016-06-28T13:19:19Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/25ded7ac6fc776e4db9dd5952fafb862",
+      "files": [
+        {
+          "filename": "di-8.hbs",
+          "size": 268,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "461420f42853486a923aeed36607f850": {
+      "id": "461420f42853486a923aeed36607f850",
+      "updated_at": "2016-06-28T13:18:58Z",
+      "created_at": "2016-06-28T13:18:58Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/461420f42853486a923aeed36607f850",
+      "files": [
+        {
+          "filename": "di-7.hbs",
+          "size": 234,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "3b171d82bfcff31af676fe23ee39298f": {
+      "id": "3b171d82bfcff31af676fe23ee39298f",
+      "updated_at": "2016-06-28T13:18:24Z",
+      "created_at": "2016-06-28T13:18:24Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/3b171d82bfcff31af676fe23ee39298f",
+      "files": [
+        {
+          "filename": "di-6.js",
+          "size": 184,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "69727c257c275a2de529eab6d6dc8d83": {
+      "id": "69727c257c275a2de529eab6d6dc8d83",
+      "updated_at": "2016-06-28T13:17:49Z",
+      "created_at": "2016-06-28T13:17:49Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/69727c257c275a2de529eab6d6dc8d83",
+      "files": [
+        {
+          "filename": "di-5.hbs",
+          "size": 262,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "9b0c13c5bd53567d78589f27c0cf4ace": {
+      "id": "9b0c13c5bd53567d78589f27c0cf4ace",
+      "updated_at": "2016-06-28T13:17:30Z",
+      "created_at": "2016-06-28T13:17:30Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/9b0c13c5bd53567d78589f27c0cf4ace",
+      "files": [
+        {
+          "filename": "di-4.hbs",
+          "size": 71,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "377e51192f79cf77a7e1e76f436e1950": {
+      "id": "377e51192f79cf77a7e1e76f436e1950",
+      "updated_at": "2016-06-28T13:16:59Z",
+      "created_at": "2016-06-28T13:16:59Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/377e51192f79cf77a7e1e76f436e1950",
+      "files": [
+        {
+          "filename": "di-3.js",
+          "size": 166,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "748a1251e7145d279bf92abd9ed57650": {
+      "id": "748a1251e7145d279bf92abd9ed57650",
+      "updated_at": "2016-06-28T13:16:34Z",
+      "created_at": "2016-06-28T13:16:34Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/748a1251e7145d279bf92abd9ed57650",
+      "files": [
+        {
+          "filename": "di-2.js",
+          "size": 226,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "ba0433eebae0665ddab57a2026b2c3e9": {
+      "id": "ba0433eebae0665ddab57a2026b2c3e9",
+      "updated_at": "2016-06-28T13:16:13Z",
+      "created_at": "2016-06-28T13:16:12Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/ba0433eebae0665ddab57a2026b2c3e9",
+      "files": [
+        {
+          "filename": "di-1.js",
+          "size": 179,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "3d16531231b6767cb32d1448d2a81ef0": {
+      "id": "3d16531231b6767cb32d1448d2a81ef0",
+      "updated_at": "2016-06-21T01:26:01Z",
+      "created_at": "2016-06-21T01:26:00Z",
+      "description": "New Twiddle",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/3d16531231b6767cb32d1448d2a81ef0",
+      "files": [
+        {
+          "filename": "controllers.application.js",
+          "size": 100,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application.hbs",
+          "size": 147,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.components.hello-world.hbs",
+          "size": 29,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 329,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "475d403ef880430eccfa8a85fb5aa273": {
+      "id": "475d403ef880430eccfa8a85fb5aa273",
+      "updated_at": "2016-06-17T23:28:04Z",
+      "created_at": "2016-06-17T23:28:03Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/475d403ef880430eccfa8a85fb5aa273",
+      "files": [
+        {
+          "filename": "changeset-13.js",
+          "size": 323,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "cd31a94c3e9380e63df91f9a8cdc7958": {
+      "id": "cd31a94c3e9380e63df91f9a8cdc7958",
+      "updated_at": "2016-06-17T23:27:36Z",
+      "created_at": "2016-06-17T23:27:35Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/cd31a94c3e9380e63df91f9a8cdc7958",
+      "files": [
+        {
+          "filename": "changeset-12.js",
+          "size": 210,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "810b36c14f0e1948791041c61fa18c4f": {
+      "id": "810b36c14f0e1948791041c61fa18c4f",
+      "updated_at": "2016-06-17T23:26:41Z",
+      "created_at": "2016-06-17T23:26:41Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/810b36c14f0e1948791041c61fa18c4f",
+      "files": [
+        {
+          "filename": "changeset-11.js",
+          "size": 227,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "8d2e70b1833cd4b9ac83cf4cb185a05c": {
+      "id": "8d2e70b1833cd4b9ac83cf4cb185a05c",
+      "updated_at": "2016-06-19T01:43:55Z",
+      "created_at": "2016-06-17T23:26:17Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/8d2e70b1833cd4b9ac83cf4cb185a05c",
+      "files": [
+        {
+          "filename": "changeset-10.js",
+          "size": 679,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "4cff779316ec781a951fd09f254e3540": {
+      "id": "4cff779316ec781a951fd09f254e3540",
+      "updated_at": "2016-06-17T23:25:46Z",
+      "created_at": "2016-06-17T23:25:46Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/4cff779316ec781a951fd09f254e3540",
+      "files": [
+        {
+          "filename": "changeset-9.hbs",
+          "size": 159,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "c6089a9ace2d8faca3b2fe0487a39c1d": {
+      "id": "c6089a9ace2d8faca3b2fe0487a39c1d",
+      "updated_at": "2016-06-17T23:25:30Z",
+      "created_at": "2016-06-17T23:25:30Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/c6089a9ace2d8faca3b2fe0487a39c1d",
+      "files": [
+        {
+          "filename": "changeset-8.hbs",
+          "size": 62,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "978648d1d99f66884c451fd6fbdf5e73": {
+      "id": "978648d1d99f66884c451fd6fbdf5e73",
+      "updated_at": "2016-06-17T23:24:35Z",
+      "created_at": "2016-06-17T23:24:35Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/978648d1d99f66884c451fd6fbdf5e73",
+      "files": [
+        {
+          "filename": "changeset-7.js",
+          "size": 350,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "9c3bfc5e86ddb7e375a79de8a287f2c6": {
+      "id": "9c3bfc5e86ddb7e375a79de8a287f2c6",
+      "updated_at": "2016-06-19T01:40:31Z",
+      "created_at": "2016-06-17T23:24:13Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/9c3bfc5e86ddb7e375a79de8a287f2c6",
+      "files": [
+        {
+          "filename": "changeset-6.js",
+          "size": 128,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "d665d3dcfab9e9f59befc52858172cba": {
+      "id": "d665d3dcfab9e9f59befc52858172cba",
+      "updated_at": "2016-06-17T23:23:47Z",
+      "created_at": "2016-06-17T23:23:47Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/d665d3dcfab9e9f59befc52858172cba",
+      "files": [
+        {
+          "filename": "changeset-5.js",
+          "size": 575,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "8917301045930bf0aa287ed95a812af3": {
+      "id": "8917301045930bf0aa287ed95a812af3",
+      "updated_at": "2016-06-17T23:23:25Z",
+      "created_at": "2016-06-17T23:23:25Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/8917301045930bf0aa287ed95a812af3",
+      "files": [
+        {
+          "filename": "changeset-4.js",
+          "size": 302,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "bbb048cc376b86087d5c1a070859eac6": {
+      "id": "bbb048cc376b86087d5c1a070859eac6",
+      "updated_at": "2016-06-17T23:23:00Z",
+      "created_at": "2016-06-17T23:23:00Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/bbb048cc376b86087d5c1a070859eac6",
+      "files": [
+        {
+          "filename": "changeset-3.js",
+          "size": 371,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "b21ce3c15e0aece1c241efe4297d98ad": {
+      "id": "b21ce3c15e0aece1c241efe4297d98ad",
+      "updated_at": "2016-06-17T23:22:17Z",
+      "created_at": "2016-06-17T23:22:17Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/b21ce3c15e0aece1c241efe4297d98ad",
+      "files": [
+        {
+          "filename": "changeset-2.js",
+          "size": 196,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "b163125c384ae06506a1f402302c7f39": {
+      "id": "b163125c384ae06506a1f402302c7f39",
+      "updated_at": "2016-06-17T23:21:53Z",
+      "created_at": "2016-06-17T23:21:53Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/b163125c384ae06506a1f402302c7f39",
+      "files": [
+        {
+          "filename": "changeset-1.js",
+          "size": 244,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "b022b7a3a59ba087bc34f11673d1b6d0": {
+      "id": "b022b7a3a59ba087bc34f11673d1b6d0",
+      "updated_at": "2016-06-14T22:33:49Z",
+      "created_at": "2016-06-14T22:33:49Z",
+      "description": "freeze-it",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/b022b7a3a59ba087bc34f11673d1b6d0",
+      "files": [
+        {
+          "filename": "controllers.application.js",
+          "size": 382,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application.hbs",
+          "size": 111,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 329,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "928fa0f66c7a96da2901f1aa4dcd5970": {
+      "id": "928fa0f66c7a96da2901f1aa4dcd5970",
+      "updated_at": "2016-06-14T22:24:15Z",
+      "created_at": "2016-06-14T22:10:08Z",
+      "description": "derp",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/928fa0f66c7a96da2901f1aa4dcd5970",
+      "files": [
+        {
+          "filename": "controllers.application.js",
+          "size": 242,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application.hbs",
+          "size": 111,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 329,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "b4e4db63691565601ecf178e7453ce94": {
+      "id": "b4e4db63691565601ecf178e7453ce94",
+      "updated_at": "2016-05-13T20:24:48Z",
+      "created_at": "2016-05-13T19:52:00Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/b4e4db63691565601ecf178e7453ce94",
+      "files": [
+        {
+          "filename": "client.ex",
+          "size": 2595,
+          "language": "Elixir",
+          "truncated": false
+        },
+        {
+          "filename": "dwolla.ex",
+          "size": 479,
+          "language": "Elixir",
+          "truncated": false
+        },
+        {
+          "filename": "service.ex",
+          "size": 386,
+          "language": "Elixir",
+          "truncated": false
+        }
+      ]
+    },
+    "1e12485c386ca30f7ee719128d30522c": {
+      "id": "1e12485c386ca30f7ee719128d30522c",
+      "updated_at": "2016-04-21T17:24:22Z",
+      "created_at": "2016-04-21T17:15:40Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/1e12485c386ca30f7ee719128d30522c",
+      "files": [
+        {
+          "filename": "composable-7.hbs",
+          "size": 252,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "a2b36bc8b21e8967b03dd6f1b2203a0f": {
+      "id": "a2b36bc8b21e8967b03dd6f1b2203a0f",
+      "updated_at": "2016-04-21T17:15:22Z",
+      "created_at": "2016-04-21T17:15:21Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/a2b36bc8b21e8967b03dd6f1b2203a0f",
+      "files": [
+        {
+          "filename": "composable-6.js",
+          "size": 258,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "ce9b4cf84b129250ef76ca0d23a307c4": {
+      "id": "ce9b4cf84b129250ef76ca0d23a307c4",
+      "updated_at": "2016-04-21T17:14:47Z",
+      "created_at": "2016-04-21T17:14:47Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/ce9b4cf84b129250ef76ca0d23a307c4",
+      "files": [
+        {
+          "filename": "composable-5.hbs",
+          "size": 132,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "f219e29e836b4e35eaacd956812faa03": {
+      "id": "f219e29e836b4e35eaacd956812faa03",
+      "updated_at": "2016-04-21T17:14:07Z",
+      "created_at": "2016-04-21T17:14:06Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/f219e29e836b4e35eaacd956812faa03",
+      "files": [
+        {
+          "filename": "composable-4.hbs",
+          "size": 64,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "8d336de4894dfad752e8dfae1352a5b6": {
+      "id": "8d336de4894dfad752e8dfae1352a5b6",
+      "updated_at": "2016-04-21T17:13:24Z",
+      "created_at": "2016-04-21T17:13:24Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/8d336de4894dfad752e8dfae1352a5b6",
+      "files": [
+        {
+          "filename": "composable-3.ex",
+          "size": 38,
+          "language": "Elixir",
+          "truncated": false
+        }
+      ]
+    },
+    "0cc935e75d92d28b8a8e49c37514d686": {
+      "id": "0cc935e75d92d28b8a8e49c37514d686",
+      "updated_at": "2016-04-21T17:12:00Z",
+      "created_at": "2016-04-21T17:11:59Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/0cc935e75d92d28b8a8e49c37514d686",
+      "files": [
+        {
+          "filename": "composable-2.hbs",
+          "size": 238,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "d1e6a0a269622dce30f607545fcb3a77": {
+      "id": "d1e6a0a269622dce30f607545fcb3a77",
+      "updated_at": "2016-04-21T17:11:44Z",
+      "created_at": "2016-04-21T17:11:44Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/d1e6a0a269622dce30f607545fcb3a77",
+      "files": [
+        {
+          "filename": "composable-1.hbs",
+          "size": 142,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "dfa98baa974822731195becf0948845a": {
+      "id": "dfa98baa974822731195becf0948845a",
+      "updated_at": "2016-04-21T16:43:42Z",
+      "created_at": "2016-04-21T16:43:42Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/dfa98baa974822731195becf0948845a",
+      "files": [
+        {
+          "filename": "route-action-5.js",
+          "size": 388,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "83cd8fc23cda758541a4d529d68fa195": {
+      "id": "83cd8fc23cda758541a4d529d68fa195",
+      "updated_at": "2016-04-21T16:43:26Z",
+      "created_at": "2016-04-21T16:43:26Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/83cd8fc23cda758541a4d529d68fa195",
+      "files": [
+        {
+          "filename": "route-action-4.js",
+          "size": 284,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "68dfa335aec11d9224687534c3835e5b": {
+      "id": "68dfa335aec11d9224687534c3835e5b",
+      "updated_at": "2016-04-21T16:43:05Z",
+      "created_at": "2016-04-21T16:43:04Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/68dfa335aec11d9224687534c3835e5b",
+      "files": [
+        {
+          "filename": "route-action-3.js",
+          "size": 190,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "d929304292018f1b08cd12cddc34bf60": {
+      "id": "d929304292018f1b08cd12cddc34bf60",
+      "updated_at": "2016-04-21T16:42:03Z",
+      "created_at": "2016-04-21T16:41:55Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/d929304292018f1b08cd12cddc34bf60",
+      "files": [
+        {
+          "filename": "route-action-2.hbs",
+          "size": 84,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "f76b8c3288cfd74222816057fa16fb87": {
+      "id": "f76b8c3288cfd74222816057fa16fb87",
+      "updated_at": "2016-04-21T16:40:46Z",
+      "created_at": "2016-04-21T16:40:46Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/f76b8c3288cfd74222816057fa16fb87",
+      "files": [
+        {
+          "filename": "route-action-1.hbs",
+          "size": 79,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "872f4a84bfda8499904cb33f6348154d": {
+      "id": "872f4a84bfda8499904cb33f6348154d",
+      "updated_at": "2018-09-14T16:40:55Z",
+      "created_at": "2016-04-19T23:17:41Z",
+      "description": "nuked parent route",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/872f4a84bfda8499904cb33f6348154d",
+      "files": [
+        {
+          "filename": "controllers.application.js",
+          "size": 100,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "router.js",
+          "size": 248,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "routes.index.js",
+          "size": 332,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "routes.page.js",
+          "size": 68,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "routes.page.show.js",
+          "size": 68,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "templates.application.hbs",
+          "size": 171,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.index.hbs",
+          "size": 37,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.page.hbs",
+          "size": 176,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.page.index.hbs",
+          "size": 84,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "templates.page.show.hbs",
+          "size": 81,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 331,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "36c7751b10d6fcd85e96f40ef268b854": {
+      "id": "36c7751b10d6fcd85e96f40ef268b854",
+      "updated_at": "2016-04-19T21:38:49Z",
+      "created_at": "2016-04-19T21:38:48Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/36c7751b10d6fcd85e96f40ef268b854",
+      "files": [
+        {
+          "filename": "keybase.md",
+          "size": 2950,
+          "language": "Markdown",
+          "truncated": false
+        }
+      ]
+    },
+    "3851482c453c0269ce15": {
+      "id": "3851482c453c0269ce15",
+      "updated_at": "2016-03-17T01:52:57Z",
+      "created_at": "2016-03-17T01:52:56Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/3851482c453c0269ce15",
+      "files": [
+        {
+          "filename": "route-action-5.js",
+          "size": 389,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "f2e1c0a3890225aff895": {
+      "id": "f2e1c0a3890225aff895",
+      "updated_at": "2016-03-17T01:52:27Z",
+      "created_at": "2016-03-17T01:52:27Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/f2e1c0a3890225aff895",
+      "files": [
+        {
+          "filename": "route-action-4.js",
+          "size": 282,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "8b42c7bfda52e447c3fc": {
+      "id": "8b42c7bfda52e447c3fc",
+      "updated_at": "2016-03-17T01:51:54Z",
+      "created_at": "2016-03-17T01:51:54Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/8b42c7bfda52e447c3fc",
+      "files": [
+        {
+          "filename": "route-action-3.js",
+          "size": 190,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "0b1b29926b3336b5142c": {
+      "id": "0b1b29926b3336b5142c",
+      "updated_at": "2016-03-17T01:51:06Z",
+      "created_at": "2016-03-17T01:51:05Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/0b1b29926b3336b5142c",
+      "files": [
+        {
+          "filename": "route-action-2.hbs",
+          "size": 84,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "d70a5b7517c0d5814dba": {
+      "id": "d70a5b7517c0d5814dba",
+      "updated_at": "2016-03-17T01:49:47Z",
+      "created_at": "2016-03-17T01:49:47Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/d70a5b7517c0d5814dba",
+      "files": [
+        {
+          "filename": "route-action-1.hbs",
+          "size": 79,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "37b71a01e2ff9d062628": {
+      "id": "37b71a01e2ff9d062628",
+      "updated_at": "2016-04-19T03:28:04Z",
+      "created_at": "2016-03-11T21:30:36Z",
+      "description": "When you don't know what keys to observe for a CP, you can use a macro that determines the keys at runtime.",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/37b71a01e2ff9d062628",
+      "files": [
+        {
+          "filename": "cp-macro.js",
+          "size": 370,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "f857fbc4e65c5f717114": {
+      "id": "f857fbc4e65c5f717114",
+      "updated_at": "2016-02-29T08:32:41Z",
+      "created_at": "2016-02-26T15:26:48Z",
+      "description": "test pipe",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/f857fbc4e65c5f717114",
+      "files": [
+        {
+          "filename": "application.controller.js",
+          "size": 338,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "application.template.hbs",
+          "size": 358,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "helpers.append.js",
+          "size": 310,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "helpers.curry-concat.js",
+          "size": 308,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "helpers.pipe.js",
+          "size": 321,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "helpers.reduce-by.js",
+          "size": 532,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 511,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "aa6660ffdccc0ee7a2d4": {
+      "id": "aa6660ffdccc0ee7a2d4",
+      "updated_at": "2016-02-18T18:21:27Z",
+      "created_at": "2016-02-18T18:19:52Z",
+      "description": "Function composition",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/aa6660ffdccc0ee7a2d4",
+      "files": [
+        {
+          "filename": "application.controller.js",
+          "size": 270,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "application.template.hbs",
+          "size": 143,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "foo-bar.template.hbs",
+          "size": 195,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "helpers.compose.js",
+          "size": 169,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 511,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "a385e0bf774b812b6668": {
+      "id": "a385e0bf774b812b6668",
+      "updated_at": "2016-02-10T16:02:47Z",
+      "created_at": "2016-02-10T16:00:02Z",
+      "description": "ember-toggle-helper",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/a385e0bf774b812b6668",
+      "files": [
+        {
+          "filename": "application.controller.js",
+          "size": 118,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "application.template.hbs",
+          "size": 288,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "helpers.toggle.js",
+          "size": 196,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 511,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "f444c8c8883f7fe75108": {
+      "id": "f444c8c8883f7fe75108",
+      "updated_at": "2016-02-04T20:32:49Z",
+      "created_at": "2016-02-04T20:32:48Z",
+      "description": "test",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/f444c8c8883f7fe75108",
+      "files": [
+        {
+          "filename": "application.controller.js",
+          "size": 111,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "application.template.hbs",
+          "size": 135,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "helpers.not.js",
+          "size": 135,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "twiddle.json",
+          "size": 511,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "c14b1d23405a6eaca312": {
+      "id": "c14b1d23405a6eaca312",
+      "updated_at": "2015-12-08T18:44:36Z",
+      "created_at": "2015-12-08T18:43:44Z",
+      "description": "JSON for usecases",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/c14b1d23405a6eaca312",
+      "files": [
+        {
+          "filename": "uc1.json",
+          "size": 10575,
+          "language": "JSON",
+          "truncated": false
+        },
+        {
+          "filename": "uc2.json",
+          "size": 789,
+          "language": "JSON",
+          "truncated": false
+        },
+        {
+          "filename": "uc3.json",
+          "size": 426,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "0ad6b08e96e1b22813cf": {
+      "id": "0ad6b08e96e1b22813cf",
+      "updated_at": "2016-06-22T20:52:55Z",
+      "created_at": "2015-12-05T21:57:27Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/0ad6b08e96e1b22813cf",
+      "files": [
+        {
+          "filename": "thing.js",
+          "size": 440,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "8c0394e359ed1ae8066b": {
+      "id": "8c0394e359ed1ae8066b",
+      "updated_at": "2015-12-03T05:37:55Z",
+      "created_at": "2015-12-03T05:37:55Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/8c0394e359ed1ae8066b",
+      "files": [
+        {
+          "filename": "sbc-4.hbs",
+          "size": 464,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "5ab05ee63f73d61af2cc": {
+      "id": "5ab05ee63f73d61af2cc",
+      "updated_at": "2015-12-03T05:46:40Z",
+      "created_at": "2015-12-03T05:37:36Z",
+      "description": "",
+      "public": true,
+      "comments": 1,
+      "html_url": "https://gist.github.com/poteto/5ab05ee63f73d61af2cc",
+      "files": [
+        {
+          "filename": "sbc-3.js",
+          "size": 195,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "832411f541ec2b73cdc1": {
+      "id": "832411f541ec2b73cdc1",
+      "updated_at": "2015-12-03T05:37:08Z",
+      "created_at": "2015-12-03T05:37:06Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/832411f541ec2b73cdc1",
+      "files": [
+        {
+          "filename": "sbc-2.js",
+          "size": 476,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "e99f090fbe036fccc385": {
+      "id": "e99f090fbe036fccc385",
+      "updated_at": "2015-12-03T05:36:47Z",
+      "created_at": "2015-12-03T05:36:47Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/e99f090fbe036fccc385",
+      "files": [
+        {
+          "filename": "sbc-1.hbs",
+          "size": 740,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "33c48a0db328dd803ca9": {
+      "id": "33c48a0db328dd803ca9",
+      "updated_at": "2015-12-01T16:20:36Z",
+      "created_at": "2015-12-01T16:20:36Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/33c48a0db328dd803ca9",
+      "files": [
+        {
+          "filename": "click-outside.js",
+          "size": 1157,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "9dc36a3e856ba0ce010d": {
+      "id": "9dc36a3e856ba0ce010d",
+      "updated_at": "2024-05-09T23:48:34Z",
+      "created_at": "2015-11-24T16:14:10Z",
+      "description": "Converts a HTML table with `thead` and `tbody` into an array of objects. You can then use JSON.stringify(json) or copy(json) to your clipboard.",
+      "public": true,
+      "comments": 1,
+      "html_url": "https://gist.github.com/poteto/9dc36a3e856ba0ce010d",
+      "files": [
+        {
+          "filename": "bookmarklet.js",
+          "size": 357,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "table-to-json.js",
+          "size": 613,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "8d13a31a67312c647161": {
+      "id": "8d13a31a67312c647161",
+      "updated_at": "2015-11-17T16:19:01Z",
+      "created_at": "2015-11-12T15:46:40Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/8d13a31a67312c647161",
+      "files": [
+        {
+          "filename": "fp5.hbs",
+          "size": 190,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "8f48ea31674f5f1e79e3": {
+      "id": "8f48ea31674f5f1e79e3",
+      "updated_at": "2015-11-12T15:46:27Z",
+      "created_at": "2015-11-12T15:46:27Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/8f48ea31674f5f1e79e3",
+      "files": [
+        {
+          "filename": "fp5.js",
+          "size": 350,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "e7b9569131286045f679": {
+      "id": "e7b9569131286045f679",
+      "updated_at": "2015-11-17T16:19:17Z",
+      "created_at": "2015-11-12T15:46:05Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/e7b9569131286045f679",
+      "files": [
+        {
+          "filename": "fp4.hbs",
+          "size": 238,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "72d585c4b2f09ee38eae": {
+      "id": "72d585c4b2f09ee38eae",
+      "updated_at": "2015-11-14T01:37:26Z",
+      "created_at": "2015-11-12T15:45:51Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/72d585c4b2f09ee38eae",
+      "files": [
+        {
+          "filename": "fp4.js",
+          "size": 511,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "ce0f7f5dc992a9874a1e": {
+      "id": "ce0f7f5dc992a9874a1e",
+      "updated_at": "2015-11-12T15:44:44Z",
+      "created_at": "2015-11-12T15:44:44Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/ce0f7f5dc992a9874a1e",
+      "files": [
+        {
+          "filename": "fp3-2.hbs",
+          "size": 127,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "63c275604c91b08a77a5": {
+      "id": "63c275604c91b08a77a5",
+      "updated_at": "2015-11-12T15:44:29Z",
+      "created_at": "2015-11-12T15:44:29Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/63c275604c91b08a77a5",
+      "files": [
+        {
+          "filename": "fp3.hbs",
+          "size": 200,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "9eca18320477eaa7c27e": {
+      "id": "9eca18320477eaa7c27e",
+      "updated_at": "2015-11-26T12:45:28Z",
+      "created_at": "2015-11-12T15:43:39Z",
+      "description": "",
+      "public": true,
+      "comments": 1,
+      "html_url": "https://gist.github.com/poteto/9eca18320477eaa7c27e",
+      "files": [
+        {
+          "filename": "fp3.js",
+          "size": 554,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "9006487fb79361992ba5": {
+      "id": "9006487fb79361992ba5",
+      "updated_at": "2015-11-14T01:38:04Z",
+      "created_at": "2015-11-12T15:42:23Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/9006487fb79361992ba5",
+      "files": [
+        {
+          "filename": "fp2.js",
+          "size": 424,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "049e23777c547175a7ca": {
+      "id": "049e23777c547175a7ca",
+      "updated_at": "2015-11-12T15:41:39Z",
+      "created_at": "2015-11-12T15:41:39Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/049e23777c547175a7ca",
+      "files": [
+        {
+          "filename": "fp1.hbs",
+          "size": 182,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "975c6370e6ba6e912c43": {
+      "id": "975c6370e6ba6e912c43",
+      "updated_at": "2015-11-14T01:38:34Z",
+      "created_at": "2015-11-12T15:41:05Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/975c6370e6ba6e912c43",
+      "files": [
+        {
+          "filename": "fp1.js",
+          "size": 794,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "e3d1a713c78af35e96c4": {
+      "id": "e3d1a713c78af35e96c4",
+      "updated_at": "2016-06-10T04:37:12Z",
+      "created_at": "2015-10-23T14:22:51Z",
+      "description": "Upgrading to El Capitan",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/e3d1a713c78af35e96c4",
+      "files": [
+        {
+          "filename": "upgrade.md",
+          "size": 1282,
+          "language": "Markdown",
+          "truncated": false
+        }
+      ]
+    },
+    "416738a54b93a8ee6074": {
+      "id": "416738a54b93a8ee6074",
+      "updated_at": "2016-04-21T06:07:55Z",
+      "created_at": "2015-10-12T01:44:08Z",
+      "description": "https://trello.com/jobs/ecmascript-developer",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/416738a54b93a8ee6074",
+      "files": [
+        {
+          "filename": "trello-puzzle.md",
+          "size": 2875,
+          "language": "Markdown",
+          "truncated": false
+        }
+      ]
+    },
+    "69adca72f56d057bbe2d": {
+      "id": "69adca72f56d057bbe2d",
+      "updated_at": "2015-10-09T19:13:11Z",
+      "created_at": "2015-10-09T18:59:36Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/69adca72f56d057bbe2d",
+      "files": [
+        {
+          "filename": "ember-workshop.md",
+          "size": 1673,
+          "language": "Markdown",
+          "truncated": false
+        }
+      ]
+    },
+    "9b3fed724b8bedd8342b": {
+      "id": "9b3fed724b8bedd8342b",
+      "updated_at": "2015-09-30T23:07:59Z",
+      "created_at": "2015-09-24T21:48:54Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/9b3fed724b8bedd8342b",
+      "files": [
+        {
+          "filename": "use-pojos-not-switch.js",
+          "size": 206,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "6238d2a748bb7ff61bb9": {
+      "id": "6238d2a748bb7ff61bb9",
+      "updated_at": "2015-09-22T20:53:31Z",
+      "created_at": "2015-09-22T20:38:59Z",
+      "description": "Import a global",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/6238d2a748bb7ff61bb9",
+      "files": [
+        {
+          "filename": "shim.js",
+          "size": 138,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "0c8746c5ac53ab0d3656": {
+      "id": "0c8746c5ac53ab0d3656",
+      "updated_at": "2015-09-21T15:21:53Z",
+      "created_at": "2015-09-17T16:04:05Z",
+      "description": "Install PhantomJS 2 for TravisCI",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/0c8746c5ac53ab0d3656",
+      "files": [
+        {
+          "filename": ".travis.yml",
+          "size": 681,
+          "language": "YAML",
+          "truncated": false
+        }
+      ]
+    },
+    "31cc57d461b5ad1902f4": {
+      "id": "31cc57d461b5ad1902f4",
+      "updated_at": "2015-08-29T14:27:15Z",
+      "created_at": "2015-08-12T16:55:41Z",
+      "description": "In Ember-CLI, transforms are located in app/transforms/name.js",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/31cc57d461b5ad1902f4",
+      "files": [
+        {
+          "filename": "array.js",
+          "size": 405,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "object.js",
+          "size": 392,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "46828d8625ccffc10db0": {
+      "id": "46828d8625ccffc10db0",
+      "updated_at": "2015-08-29T14:26:53Z",
+      "created_at": "2015-08-07T17:54:47Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/46828d8625ccffc10db0",
+      "files": [
+        {
+          "filename": "metrics-9-2.js",
+          "size": 321,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "ad4048f95ee29c701167": {
+      "id": "ad4048f95ee29c701167",
+      "updated_at": "2015-08-29T14:26:53Z",
+      "created_at": "2015-08-07T17:49:24Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/ad4048f95ee29c701167",
+      "files": [
+        {
+          "filename": "metrics-13.js",
+          "size": 1725,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "9ad3aa6ab9e30763f930": {
+      "id": "9ad3aa6ab9e30763f930",
+      "updated_at": "2015-08-29T14:26:53Z",
+      "created_at": "2015-08-07T17:47:38Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/9ad3aa6ab9e30763f930",
+      "files": [
+        {
+          "filename": "metrics-12.js",
+          "size": 877,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "7974ee29bfb4b72379f6": {
+      "id": "7974ee29bfb4b72379f6",
+      "updated_at": "2015-08-29T14:26:53Z",
+      "created_at": "2015-08-07T17:43:46Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/7974ee29bfb4b72379f6",
+      "files": [
+        {
+          "filename": "metrics-11.js",
+          "size": 736,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "9eb28c28e419dca58c80": {
+      "id": "9eb28c28e419dca58c80",
+      "updated_at": "2015-08-29T14:26:53Z",
+      "created_at": "2015-08-07T17:13:55Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/9eb28c28e419dca58c80",
+      "files": [
+        {
+          "filename": "metrics-10.js",
+          "size": 478,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "251ac898ca02589fdc2d": {
+      "id": "251ac898ca02589fdc2d",
+      "updated_at": "2015-08-29T14:26:53Z",
+      "created_at": "2015-08-07T17:10:33Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/251ac898ca02589fdc2d",
+      "files": [
+        {
+          "filename": "metrics-9.js",
+          "size": 277,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "e553f03f895e4c068940": {
+      "id": "e553f03f895e4c068940",
+      "updated_at": "2015-08-29T14:26:53Z",
+      "created_at": "2015-08-07T17:08:07Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/e553f03f895e4c068940",
+      "files": [
+        {
+          "filename": "metrics-8.js",
+          "size": 863,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "b8c9209e2f435279f5ba": {
+      "id": "b8c9209e2f435279f5ba",
+      "updated_at": "2015-08-29T14:26:53Z",
+      "created_at": "2015-08-07T17:04:33Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/b8c9209e2f435279f5ba",
+      "files": [
+        {
+          "filename": "metrics-7.js",
+          "size": 359,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "061f1543f823bea41c5f": {
+      "id": "061f1543f823bea41c5f",
+      "updated_at": "2015-08-29T14:26:53Z",
+      "created_at": "2015-08-07T16:12:15Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/061f1543f823bea41c5f",
+      "files": [
+        {
+          "filename": "metrics-6.js",
+          "size": 206,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "8c498756de05e5e4308f": {
+      "id": "8c498756de05e5e4308f",
+      "updated_at": "2015-08-29T14:26:53Z",
+      "created_at": "2015-08-07T16:10:09Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/8c498756de05e5e4308f",
+      "files": [
+        {
+          "filename": "metrics-5.js",
+          "size": 137,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "f0d53ad8a23752aea549": {
+      "id": "f0d53ad8a23752aea549",
+      "updated_at": "2015-08-29T14:26:53Z",
+      "created_at": "2015-08-07T16:06:12Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/f0d53ad8a23752aea549",
+      "files": [
+        {
+          "filename": "metrics-4.js",
+          "size": 355,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "2e4cbaf2a43a93497937": {
+      "id": "2e4cbaf2a43a93497937",
+      "updated_at": "2015-08-29T14:26:53Z",
+      "created_at": "2015-08-07T15:51:19Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/2e4cbaf2a43a93497937",
+      "files": [
+        {
+          "filename": "metrics-3.js",
+          "size": 58,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "58b48677bcf01fc7f90c": {
+      "id": "58b48677bcf01fc7f90c",
+      "updated_at": "2015-08-29T14:26:53Z",
+      "created_at": "2015-08-07T15:48:02Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/58b48677bcf01fc7f90c",
+      "files": [
+        {
+          "filename": "metrics-2.js",
+          "size": 51,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "b699b125d795c166be1e": {
+      "id": "b699b125d795c166be1e",
+      "updated_at": "2015-08-29T14:26:53Z",
+      "created_at": "2015-08-07T15:46:02Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/b699b125d795c166be1e",
+      "files": [
+        {
+          "filename": "metrics-1.js",
+          "size": 170,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "be303cdc146a12cc3d63": {
+      "id": "be303cdc146a12cc3d63",
+      "updated_at": "2021-05-11T09:45:53Z",
+      "created_at": "2015-07-13T20:57:42Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/be303cdc146a12cc3d63",
+      "files": [
+        {
+          "filename": "example-acceptance-test.js",
+          "size": 659,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "onboard.js",
+          "size": 694,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "page-object.js",
+          "size": 2539,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "b1cd5af94bf7ce38045b": {
+      "id": "b1cd5af94bf7ce38045b",
+      "updated_at": "2015-08-29T14:22:20Z",
+      "created_at": "2015-06-01T22:42:01Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/b1cd5af94bf7ce38045b",
+      "files": [
+        {
+          "filename": "crumbly-11.hbs",
+          "size": 459,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "6e4d18b261731102b289": {
+      "id": "6e4d18b261731102b289",
+      "updated_at": "2015-08-29T14:22:20Z",
+      "created_at": "2015-06-01T22:39:51Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/6e4d18b261731102b289",
+      "files": [
+        {
+          "filename": "crumbly-10.js",
+          "size": 105,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "ed4c64bbb886b0314ba2": {
+      "id": "ed4c64bbb886b0314ba2",
+      "updated_at": "2015-08-29T14:22:20Z",
+      "created_at": "2015-06-01T22:36:28Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/ed4c64bbb886b0314ba2",
+      "files": [
+        {
+          "filename": "crumbly-9.js",
+          "size": 471,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "6e95b2e9228126336e7b": {
+      "id": "6e95b2e9228126336e7b",
+      "updated_at": "2015-08-29T14:22:20Z",
+      "created_at": "2015-06-01T22:27:34Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/6e95b2e9228126336e7b",
+      "files": [
+        {
+          "filename": "crumbly-8.js",
+          "size": 230,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "24e2c8ffec76375ecc58": {
+      "id": "24e2c8ffec76375ecc58",
+      "updated_at": "2015-08-29T14:22:20Z",
+      "created_at": "2015-06-01T22:23:17Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/24e2c8ffec76375ecc58",
+      "files": [
+        {
+          "filename": "crumbly-7.js",
+          "size": 212,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "f92c2f7b5c00aa792831": {
+      "id": "f92c2f7b5c00aa792831",
+      "updated_at": "2015-08-29T14:22:20Z",
+      "created_at": "2015-06-01T22:21:27Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/f92c2f7b5c00aa792831",
+      "files": [
+        {
+          "filename": "crumbly-6.js",
+          "size": 942,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "a997d785b2d8a1ffa47d": {
+      "id": "a997d785b2d8a1ffa47d",
+      "updated_at": "2015-08-29T14:22:20Z",
+      "created_at": "2015-06-01T22:17:17Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/a997d785b2d8a1ffa47d",
+      "files": [
+        {
+          "filename": "crumbly-5.js",
+          "size": 212,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "1751beb683521fd60ab7": {
+      "id": "1751beb683521fd60ab7",
+      "updated_at": "2015-08-29T14:22:20Z",
+      "created_at": "2015-06-01T22:10:37Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/1751beb683521fd60ab7",
+      "files": [
+        {
+          "filename": "crumbly-4.js",
+          "size": 609,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "7223c6a2af84fb1d49e5": {
+      "id": "7223c6a2af84fb1d49e5",
+      "updated_at": "2015-08-29T14:22:20Z",
+      "created_at": "2015-06-01T22:00:56Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/7223c6a2af84fb1d49e5",
+      "files": [
+        {
+          "filename": "crumbly-3.js",
+          "size": 271,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "959ded250e28f3d6a202": {
+      "id": "959ded250e28f3d6a202",
+      "updated_at": "2015-08-29T14:22:20Z",
+      "created_at": "2015-06-01T21:55:37Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/959ded250e28f3d6a202",
+      "files": [
+        {
+          "filename": "crumbly-2.js",
+          "size": 365,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "a028c60d04ba688c1aad": {
+      "id": "a028c60d04ba688c1aad",
+      "updated_at": "2015-08-29T14:22:20Z",
+      "created_at": "2015-06-01T21:52:42Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/a028c60d04ba688c1aad",
+      "files": [
+        {
+          "filename": "crumbly-1.js",
+          "size": 207,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "ac77d6f463795da182ba": {
+      "id": "ac77d6f463795da182ba",
+      "updated_at": "2015-08-29T14:20:58Z",
+      "created_at": "2015-05-11T15:29:46Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/ac77d6f463795da182ba",
+      "files": [
+        {
+          "filename": "currying.scss",
+          "size": 530,
+          "language": "SCSS",
+          "truncated": false
+        }
+      ]
+    },
+    "61ee66d808d947cb326a": {
+      "id": "61ee66d808d947cb326a",
+      "updated_at": "2015-08-29T14:19:47Z",
+      "created_at": "2015-04-23T21:32:11Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/61ee66d808d947cb326a",
+      "files": [
+        {
+          "filename": "ember-listings.css",
+          "size": 196124,
+          "language": "CSS",
+          "truncated": false
+        }
+      ]
+    },
+    "cc39d464955c82d82048": {
+      "id": "cc39d464955c82d82048",
+      "updated_at": "2015-08-29T14:19:23Z",
+      "created_at": "2015-04-17T22:22:07Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/cc39d464955c82d82048",
+      "files": [
+        {
+          "filename": "in-viewport-12.js",
+          "size": 1016,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "07955e81c008bd4998a7": {
+      "id": "07955e81c008bd4998a7",
+      "updated_at": "2015-08-29T14:19:23Z",
+      "created_at": "2015-04-17T22:18:37Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/07955e81c008bd4998a7",
+      "files": [
+        {
+          "filename": "in-viewport-11.js",
+          "size": 79,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "728bc5dc95e8342ebca6": {
+      "id": "728bc5dc95e8342ebca6",
+      "updated_at": "2015-08-29T14:19:23Z",
+      "created_at": "2015-04-17T22:14:52Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/728bc5dc95e8342ebca6",
+      "files": [
+        {
+          "filename": "in-viewport-10.js",
+          "size": 517,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "d39fed02ff5274ccb68c": {
+      "id": "d39fed02ff5274ccb68c",
+      "updated_at": "2015-08-29T14:19:22Z",
+      "created_at": "2015-04-17T22:13:05Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/d39fed02ff5274ccb68c",
+      "files": [
+        {
+          "filename": "in-viewport-9.js",
+          "size": 271,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "f680f83cfeed0aebef83": {
+      "id": "f680f83cfeed0aebef83",
+      "updated_at": "2015-08-29T14:19:22Z",
+      "created_at": "2015-04-17T22:09:32Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/f680f83cfeed0aebef83",
+      "files": [
+        {
+          "filename": "in-viewport-8.js",
+          "size": 444,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "e8991ba667fa8380280c": {
+      "id": "e8991ba667fa8380280c",
+      "updated_at": "2015-08-29T14:19:22Z",
+      "created_at": "2015-04-17T22:05:15Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/e8991ba667fa8380280c",
+      "files": [
+        {
+          "filename": "in-viewport-7.js",
+          "size": 459,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "821b6e56f372c72e6bbc": {
+      "id": "821b6e56f372c72e6bbc",
+      "updated_at": "2015-08-29T14:19:22Z",
+      "created_at": "2015-04-17T22:01:54Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/821b6e56f372c72e6bbc",
+      "files": [
+        {
+          "filename": "in-viewport-6.js",
+          "size": 216,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "eadecd5ac366ab068245": {
+      "id": "eadecd5ac366ab068245",
+      "updated_at": "2015-08-29T14:19:22Z",
+      "created_at": "2015-04-17T21:59:11Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/eadecd5ac366ab068245",
+      "files": [
+        {
+          "filename": "in-viewport-5.js",
+          "size": 409,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "161bdaeb82e94f8ec232": {
+      "id": "161bdaeb82e94f8ec232",
+      "updated_at": "2015-08-29T14:19:22Z",
+      "created_at": "2015-04-17T21:57:05Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/161bdaeb82e94f8ec232",
+      "files": [
+        {
+          "filename": "in-viewport-4.js",
+          "size": 50,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "43b93d3ce6ed16d6612e": {
+      "id": "43b93d3ce6ed16d6612e",
+      "updated_at": "2015-08-29T14:19:22Z",
+      "created_at": "2015-04-17T21:50:15Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/43b93d3ce6ed16d6612e",
+      "files": [
+        {
+          "filename": "in-viewport-3.js",
+          "size": 354,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "ee739ab49344fc57c8dc": {
+      "id": "ee739ab49344fc57c8dc",
+      "updated_at": "2015-08-29T14:19:22Z",
+      "created_at": "2015-04-17T21:43:46Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/ee739ab49344fc57c8dc",
+      "files": [
+        {
+          "filename": "in-viewport-2.js",
+          "size": 416,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "5fcf542e8103f41fc094": {
+      "id": "5fcf542e8103f41fc094",
+      "updated_at": "2015-08-29T14:19:22Z",
+      "created_at": "2015-04-17T21:40:57Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/5fcf542e8103f41fc094",
+      "files": [
+        {
+          "filename": "is-in-viewport.js",
+          "size": 685,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "203399f142a65b8044e1": {
+      "id": "203399f142a65b8044e1",
+      "updated_at": "2015-08-29T14:19:22Z",
+      "created_at": "2015-04-17T21:33:01Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/203399f142a65b8044e1",
+      "files": [
+        {
+          "filename": "in-viewport-1.js",
+          "size": 215,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "207e71c2552d9e5e7078": {
+      "id": "207e71c2552d9e5e7078",
+      "updated_at": "2015-08-29T14:19:22Z",
+      "created_at": "2015-04-17T21:13:29Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/207e71c2552d9e5e7078",
+      "files": [
+        {
+          "filename": "package.json",
+          "size": 1257,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "8520d04badf7198104a9": {
+      "id": "8520d04badf7198104a9",
+      "updated_at": "2015-08-29T14:15:08Z",
+      "created_at": "2015-02-10T02:40:33Z",
+      "description": "Mock for `google-maps-infobox` in Jest.js",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/8520d04badf7198104a9",
+      "files": [
+        {
+          "filename": "google-maps-infobox-mock.js",
+          "size": 1722,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "168aecea095e39f9cb0e": {
+      "id": "168aecea095e39f9cb0e",
+      "updated_at": "2015-08-29T14:14:44Z",
+      "created_at": "2015-02-04T10:07:09Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/168aecea095e39f9cb0e",
+      "files": [
+        {
+          "filename": "loading.hbs",
+          "size": 83,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "6bf65d48947cdfb9cd89": {
+      "id": "6bf65d48947cdfb9cd89",
+      "updated_at": "2015-08-29T14:14:44Z",
+      "created_at": "2015-02-04T10:06:33Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/6bf65d48947cdfb9cd89",
+      "files": [
+        {
+          "filename": "loading-message.hbs",
+          "size": 153,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "a3a23caada4b8f24b563": {
+      "id": "a3a23caada4b8f24b563",
+      "updated_at": "2015-08-29T14:14:44Z",
+      "created_at": "2015-02-04T10:05:22Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/a3a23caada4b8f24b563",
+      "files": [
+        {
+          "filename": "loading.scss",
+          "size": 1237,
+          "language": "SCSS",
+          "truncated": false
+        }
+      ]
+    },
+    "bc27bb04d51f408dd48a": {
+      "id": "bc27bb04d51f408dd48a",
+      "updated_at": "2015-08-29T14:14:44Z",
+      "created_at": "2015-02-04T10:03:04Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/bc27bb04d51f408dd48a",
+      "files": [
+        {
+          "filename": "sample.es6",
+          "size": 447,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "e4551686bf2a152da57f": {
+      "id": "e4551686bf2a152da57f",
+      "updated_at": "2015-08-29T14:14:44Z",
+      "created_at": "2015-02-04T09:58:28Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/e4551686bf2a152da57f",
+      "files": [
+        {
+          "filename": "loading-message.es6",
+          "size": 580,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "f5b26831013d37e062e5": {
+      "id": "f5b26831013d37e062e5",
+      "updated_at": "2015-08-29T14:14:44Z",
+      "created_at": "2015-02-04T09:52:13Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/f5b26831013d37e062e5",
+      "files": [
+        {
+          "filename": "draggable.scss",
+          "size": 850,
+          "language": "SCSS",
+          "truncated": false
+        }
+      ]
+    },
+    "37a32fa0978d5286f4a3": {
+      "id": "37a32fa0978d5286f4a3",
+      "updated_at": "2015-08-29T14:14:44Z",
+      "created_at": "2015-02-04T09:49:45Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/37a32fa0978d5286f4a3",
+      "files": [
+        {
+          "filename": "controller.es6",
+          "size": 882,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "31147b9d9a53cddfbf6e": {
+      "id": "31147b9d9a53cddfbf6e",
+      "updated_at": "2015-08-29T14:14:44Z",
+      "created_at": "2015-02-04T09:45:54Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/31147b9d9a53cddfbf6e",
+      "files": [
+        {
+          "filename": "snippet.es6",
+          "size": 60,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "5fcab739360a64a50582": {
+      "id": "5fcab739360a64a50582",
+      "updated_at": "2015-08-29T14:14:44Z",
+      "created_at": "2015-02-04T09:44:37Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/5fcab739360a64a50582",
+      "files": [
+        {
+          "filename": "index.hbs",
+          "size": 419,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "2096423466836d6a6cdd": {
+      "id": "2096423466836d6a6cdd",
+      "updated_at": "2015-08-29T14:14:44Z",
+      "created_at": "2015-02-04T09:40:55Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/2096423466836d6a6cdd",
+      "files": [
+        {
+          "filename": "draggable-item.es6",
+          "size": 307,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "draggable-item.hbs",
+          "size": 9,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "c9615fb696c57b02ab19": {
+      "id": "c9615fb696c57b02ab19",
+      "updated_at": "2015-08-29T14:14:44Z",
+      "created_at": "2015-02-04T09:38:10Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/c9615fb696c57b02ab19",
+      "files": [
+        {
+          "filename": "draggable-dropzone.es6",
+          "size": 576,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "draggable-dropzone.hbs",
+          "size": 9,
+          "language": "Handlebars",
+          "truncated": false
+        }
+      ]
+    },
+    "d789ed3cc6b69bcdf579": {
+      "id": "d789ed3cc6b69bcdf579",
+      "updated_at": "2015-08-29T14:14:31Z",
+      "created_at": "2015-02-01T12:57:38Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/d789ed3cc6b69bcdf579",
+      "files": [
+        {
+          "filename": "flash-message-object-destroy.js",
+          "size": 172,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "762f6356e9d9717e5259": {
+      "id": "762f6356e9d9717e5259",
+      "updated_at": "2015-08-29T14:14:31Z",
+      "created_at": "2015-02-01T12:56:14Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/762f6356e9d9717e5259",
+      "files": [
+        {
+          "filename": "flash-message-object-destroy-later.js",
+          "size": 222,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "8279269cdaa39f59ea75": {
+      "id": "8279269cdaa39f59ea75",
+      "updated_at": "2015-08-29T14:14:31Z",
+      "created_at": "2015-02-01T12:54:48Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/8279269cdaa39f59ea75",
+      "files": [
+        {
+          "filename": "flash-message-object-props.js",
+          "size": 335,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "878bb800268b1dd8f97a": {
+      "id": "878bb800268b1dd8f97a",
+      "updated_at": "2015-08-29T14:14:31Z",
+      "created_at": "2015-02-01T12:53:29Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/878bb800268b1dd8f97a",
+      "files": [
+        {
+          "filename": "add.js",
+          "size": 185,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "a7ac19a8bc4b81a37b07": {
+      "id": "a7ac19a8bc4b81a37b07",
+      "updated_at": "2015-08-29T14:14:31Z",
+      "created_at": "2015-02-01T12:52:41Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/a7ac19a8bc4b81a37b07",
+      "files": [
+        {
+          "filename": "new-flash-message.js",
+          "size": 374,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "79c14ed182f14ef7044a": {
+      "id": "79c14ed182f14ef7044a",
+      "updated_at": "2015-08-29T14:14:31Z",
+      "created_at": "2015-02-01T12:51:56Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/79c14ed182f14ef7044a",
+      "files": [
+        {
+          "filename": "public.js",
+          "size": 214,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "5021b5155c74cfd10c0c": {
+      "id": "5021b5155c74cfd10c0c",
+      "updated_at": "2015-08-29T14:14:31Z",
+      "created_at": "2015-02-01T12:51:18Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/5021b5155c74cfd10c0c",
+      "files": [
+        {
+          "filename": "public.js",
+          "size": 450,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "80ae51d3045f2da00fe0": {
+      "id": "80ae51d3045f2da00fe0",
+      "updated_at": "2015-08-29T14:14:31Z",
+      "created_at": "2015-02-01T12:49:56Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/80ae51d3045f2da00fe0",
+      "files": [
+        {
+          "filename": "props.js",
+          "size": 104,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "5db523d436c6aaa3d02e": {
+      "id": "5db523d436c6aaa3d02e",
+      "updated_at": "2015-08-29T14:14:31Z",
+      "created_at": "2015-02-01T12:46:32Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/5db523d436c6aaa3d02e",
+      "files": [
+        {
+          "filename": "usage.js",
+          "size": 614,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "ad9858dde1e5f962f7bc": {
+      "id": "ad9858dde1e5f962f7bc",
+      "updated_at": "2015-08-29T14:13:35Z",
+      "created_at": "2015-01-16T19:52:34Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/ad9858dde1e5f962f7bc",
+      "files": [
+        {
+          "filename": "coach.js",
+          "size": 234,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "7b997a249d9fb69b6aa0": {
+      "id": "7b997a249d9fb69b6aa0",
+      "updated_at": "2015-08-29T14:13:35Z",
+      "created_at": "2015-01-16T19:20:08Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/7b997a249d9fb69b6aa0",
+      "files": [
+        {
+          "filename": "observer-example-1.js",
+          "size": 670,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "3e8682fe04843cbf208a": {
+      "id": "3e8682fe04843cbf208a",
+      "updated_at": "2015-08-29T14:13:35Z",
+      "created_at": "2015-01-16T18:57:39Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/3e8682fe04843cbf208a",
+      "files": [
+        {
+          "filename": "player.js",
+          "size": 233,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "f1277ab27598b1cbef75": {
+      "id": "f1277ab27598b1cbef75",
+      "updated_at": "2015-10-01T08:49:28Z",
+      "created_at": "2015-01-16T18:55:45Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/f1277ab27598b1cbef75",
+      "files": [
+        {
+          "filename": "team.js",
+          "size": 962,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "17f116d43a03c1331943": {
+      "id": "17f116d43a03c1331943",
+      "updated_at": "2015-08-29T14:13:35Z",
+      "created_at": "2015-01-16T18:43:31Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/17f116d43a03c1331943",
+      "files": [
+        {
+          "filename": "cpm-example-3.js",
+          "size": 296,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "4a9938e3178f7c64370b": {
+      "id": "4a9938e3178f7c64370b",
+      "updated_at": "2015-08-29T14:13:35Z",
+      "created_at": "2015-01-16T18:41:39Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/4a9938e3178f7c64370b",
+      "files": [
+        {
+          "filename": "cpm-example-2.js",
+          "size": 342,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "dffee25dc1746f1c1978": {
+      "id": "dffee25dc1746f1c1978",
+      "updated_at": "2015-08-29T14:13:34Z",
+      "created_at": "2015-01-16T14:26:52Z",
+      "description": "cpm-example-1",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/dffee25dc1746f1c1978",
+      "files": [
+        {
+          "filename": "cpm-example-1.js",
+          "size": 255,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "0db533ab0008562c92d2": {
+      "id": "0db533ab0008562c92d2",
+      "updated_at": "2015-08-29T14:11:57Z",
+      "created_at": "2014-12-22T11:17:06Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/0db533ab0008562c92d2",
+      "files": [
+        {
+          "filename": "textarea.hbs",
+          "size": 65,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "textarea.js",
+          "size": 458,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "cb73b39f8129c73e421e": {
+      "id": "cb73b39f8129c73e421e",
+      "updated_at": "2015-08-29T14:11:22Z",
+      "created_at": "2014-12-14T04:45:58Z",
+      "description": "lazy-video initializer",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/cb73b39f8129c73e421e",
+      "files": [
+        {
+          "filename": "lazy-video.js",
+          "size": 368,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "f50f7adfbe612ddf7c9e": {
+      "id": "f50f7adfbe612ddf7c9e",
+      "updated_at": "2015-08-29T14:11:22Z",
+      "created_at": "2014-12-14T04:45:36Z",
+      "description": "lazy-video component",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/f50f7adfbe612ddf7c9e",
+      "files": [
+        {
+          "filename": "lazy-video.hbs",
+          "size": 1640,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "lazy-video.js",
+          "size": 1141,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "lazy-video.scss",
+          "size": 683,
+          "language": "SCSS",
+          "truncated": false
+        }
+      ]
+    },
+    "4ace93536b9dabf7513f": {
+      "id": "4ace93536b9dabf7513f",
+      "updated_at": "2015-08-29T14:11:22Z",
+      "created_at": "2014-12-14T04:45:22Z",
+      "description": "provider",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/4ace93536b9dabf7513f",
+      "files": [
+        {
+          "filename": "youtube.js",
+          "size": 361,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "541868bb18be3312c0a6": {
+      "id": "541868bb18be3312c0a6",
+      "updated_at": "2015-08-29T14:11:22Z",
+      "created_at": "2014-12-14T04:45:09Z",
+      "description": "provider",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/541868bb18be3312c0a6",
+      "files": [
+        {
+          "filename": "vimeo.js",
+          "size": 485,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "e36e6df542a656878458": {
+      "id": "e36e6df542a656878458",
+      "updated_at": "2015-08-29T14:11:22Z",
+      "created_at": "2014-12-14T04:44:37Z",
+      "description": "lazy-video service",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/e36e6df542a656878458",
+      "files": [
+        {
+          "filename": "lazy-video-providers.js",
+          "size": 468,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "19e269d2af60c1781296": {
+      "id": "19e269d2af60c1781296",
+      "updated_at": "2015-08-29T14:10:33Z",
+      "created_at": "2014-11-30T05:45:36Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/19e269d2af60c1781296",
+      "files": [
+        {
+          "filename": "flash-messages-service.js",
+          "size": 455,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "73d09e4f349616f39672": {
+      "id": "73d09e4f349616f39672",
+      "updated_at": "2015-08-29T14:10:33Z",
+      "created_at": "2014-11-30T05:42:48Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/73d09e4f349616f39672",
+      "files": [
+        {
+          "filename": "flash-message.hbs",
+          "size": 66,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "flash-message.js",
+          "size": 546,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "77f02fc2e1a517a3b6c8": {
+      "id": "77f02fc2e1a517a3b6c8",
+      "updated_at": "2015-08-29T14:10:33Z",
+      "created_at": "2014-11-30T05:41:08Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/77f02fc2e1a517a3b6c8",
+      "files": [
+        {
+          "filename": "object.js",
+          "size": 910,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "366002c9f0ae1c044dad": {
+      "id": "366002c9f0ae1c044dad",
+      "updated_at": "2016-03-07T12:06:23Z",
+      "created_at": "2014-11-30T05:39:23Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/366002c9f0ae1c044dad",
+      "files": [
+        {
+          "filename": "flash-messages-service.js",
+          "size": 1640,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "90f69c615294a0fdc137": {
+      "id": "90f69c615294a0fdc137",
+      "updated_at": "2015-08-29T14:10:06Z",
+      "created_at": "2014-11-21T12:06:05Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/90f69c615294a0fdc137",
+      "files": [
+        {
+          "filename": "in-viewport-api.js",
+          "size": 457,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "95a27c31896b19505b73": {
+      "id": "95a27c31896b19505b73",
+      "updated_at": "2015-08-29T14:10:06Z",
+      "created_at": "2014-11-21T12:05:47Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/95a27c31896b19505b73",
+      "files": [
+        {
+          "filename": "in-viewport-scroll.js",
+          "size": 505,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "feff528caae50f1850e6": {
+      "id": "feff528caae50f1850e6",
+      "updated_at": "2015-08-29T14:10:06Z",
+      "created_at": "2014-11-21T12:05:29Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/feff528caae50f1850e6",
+      "files": [
+        {
+          "filename": "in-viewport-setup.js",
+          "size": 568,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "d88d19dbd23c04b7f9e7": {
+      "id": "d88d19dbd23c04b7f9e7",
+      "updated_at": "2015-08-29T14:10:06Z",
+      "created_at": "2014-11-21T11:59:10Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/d88d19dbd23c04b7f9e7",
+      "files": [
+        {
+          "filename": "in-viewport.js",
+          "size": 1701,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "30729748dba31c1af381": {
+      "id": "30729748dba31c1af381",
+      "updated_at": "2024-08-15T15:15:00Z",
+      "created_at": "2014-11-19T03:35:16Z",
+      "description": "simple text search computed property macro",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/30729748dba31c1af381",
+      "files": [
+        {
+          "filename": "search.js",
+          "size": 787,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "d93d6a8bab314a18e028": {
+      "id": "d93d6a8bab314a18e028",
+      "updated_at": "2015-08-29T14:09:32Z",
+      "created_at": "2014-11-15T05:26:01Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/d93d6a8bab314a18e028",
+      "files": [
+        {
+          "filename": "fndtn-slider.js",
+          "size": 280,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "acb720a6aa3620b262a4": {
+      "id": "acb720a6aa3620b262a4",
+      "updated_at": "2024-08-02T09:51:29Z",
+      "created_at": "2014-11-14T23:28:20Z",
+      "description": "Slack-like loading messages in an Ember app",
+      "public": true,
+      "comments": 1,
+      "html_url": "https://gist.github.com/poteto/acb720a6aa3620b262a4",
+      "files": [
+        {
+          "filename": "computed-properties.js",
+          "size": 367,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "loading-message.hbs",
+          "size": 154,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "loading-message.js",
+          "size": 510,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "loading.hbs",
+          "size": 84,
+          "language": "Handlebars",
+          "truncated": false
+        },
+        {
+          "filename": "loading.scss",
+          "size": 1567,
+          "language": "SCSS",
+          "truncated": false
+        }
+      ]
+    },
+    "cd2bb47e77bf87c94d33": {
+      "id": "cd2bb47e77bf87c94d33",
+      "updated_at": "2024-08-02T09:55:02Z",
+      "created_at": "2014-11-13T14:04:19Z",
+      "description": "Integrating Highcharts.js into Ember",
+      "public": true,
+      "comments": 5,
+      "html_url": "https://gist.github.com/poteto/cd2bb47e77bf87c94d33",
+      "files": [
+        {
+          "filename": "highcharts-component.js",
+          "size": 1636,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "highcharts-theme-mixin.js",
+          "size": 2152,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "1816e69a43e48e530ccd": {
+      "id": "1816e69a43e48e530ccd",
+      "updated_at": "2016-07-25T05:13:47Z",
+      "created_at": "2014-11-06T11:15:29Z",
+      "description": "Sublime Packages",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/1816e69a43e48e530ccd",
+      "files": [
+        {
+          "filename": "Default (OSX).sublime-keymap",
+          "size": 2579,
+          "language": "JSON with Comments",
+          "truncated": false
+        },
+        {
+          "filename": "sublime-packages.json",
+          "size": 1103,
+          "language": "JSON",
+          "truncated": false
+        },
+        {
+          "filename": "sublime-preferences.json",
+          "size": 1642,
+          "language": "JSON",
+          "truncated": false
+        }
+      ]
+    },
+    "94498cc91e804c9883fe": {
+      "id": "94498cc91e804c9883fe",
+      "updated_at": "2015-08-29T14:08:38Z",
+      "created_at": "2014-11-05T01:43:42Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/94498cc91e804c9883fe",
+      "files": [
+        {
+          "filename": "gistfile1.js",
+          "size": 1085,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "ab76e45150061cb8c007": {
+      "id": "ab76e45150061cb8c007",
+      "updated_at": "2016-12-12T14:58:50Z",
+      "created_at": "2014-10-17T06:15:37Z",
+      "description": "Upgrading from Mavericks to Yosemite for Rails Devs",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/ab76e45150061cb8c007",
+      "files": [
+        {
+          "filename": "upgrade-mavericks-yosemite-rails.markdown",
+          "size": 1749,
+          "language": "Markdown",
+          "truncated": false
+        }
+      ]
+    },
+    "1069e1c0f1abac24912d": {
+      "id": "1069e1c0f1abac24912d",
+      "updated_at": "2015-08-29T14:02:13Z",
+      "created_at": "2014-06-05T01:55:58Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/1069e1c0f1abac24912d",
+      "files": [
+        {
+          "filename": "speech_api.js",
+          "size": 223,
+          "language": "JavaScript",
+          "truncated": false
+        }
+      ]
+    },
+    "7255401e7d1022d3fe20": {
+      "id": "7255401e7d1022d3fe20",
+      "updated_at": "2015-08-29T14:01:01Z",
+      "created_at": "2014-05-06T05:53:38Z",
+      "description": "",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/7255401e7d1022d3fe20",
+      "files": [
+        {
+          "filename": "gistfile1.sh",
+          "size": 681,
+          "language": "Shell",
+          "truncated": false
+        }
+      ]
+    },
+    "5997803": {
+      "id": "5997803",
+      "updated_at": "2015-12-19T18:19:04Z",
+      "created_at": "2013-07-15T06:09:24Z",
+      "description": "fix ubuntu weird mysql.sock path ",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/5997803",
+      "files": [
+        {
+          "filename": "gistfile1.txt",
+          "size": 51,
+          "language": "Text",
+          "truncated": false
+        }
+      ]
+    },
+    "3931614": {
+      "id": "3931614",
+      "updated_at": "2020-04-04T10:04:41Z",
+      "created_at": "2012-10-22T13:54:21Z",
+      "description": "Sass media queries",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/3931614",
+      "files": [
+        {
+          "filename": "_media_queries.sass",
+          "size": 2624,
+          "language": "Sass",
+          "truncated": false
+        }
+      ]
+    },
+    "3903885": {
+      "id": "3903885",
+      "updated_at": "2015-10-11T18:48:17Z",
+      "created_at": "2012-10-17T05:41:18Z",
+      "description": "subtle background glow",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/3903885",
+      "files": [
+        {
+          "filename": "gistfile1.scss",
+          "size": 799,
+          "language": "SCSS",
+          "truncated": false
+        }
+      ]
+    },
+    "3890715": {
+      "id": "3890715",
+      "updated_at": "2015-10-11T16:58:07Z",
+      "created_at": "2012-10-15T03:46:13Z",
+      "description": "Web tools directory",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/3890715",
+      "files": [
+        {
+          "filename": "webdev-tools.md",
+          "size": 2181,
+          "language": "Markdown",
+          "truncated": false
+        }
+      ]
+    },
+    "3743679": {
+      "id": "3743679",
+      "updated_at": "2015-10-10T20:08:01Z",
+      "created_at": "2012-09-18T15:13:00Z",
+      "description": "Cooking for Programmers: Spaghetti Carbonara",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/3743679",
+      "files": [
+        {
+          "filename": "spaghetti_carbonara.rb",
+          "size": 3135,
+          "language": "Ruby",
+          "truncated": false
+        }
+      ]
+    },
+    "3728497": {
+      "id": "3728497",
+      "updated_at": "2018-06-07T12:59:02Z",
+      "created_at": "2012-09-15T15:38:09Z",
+      "description": "[rails] using devise and oauth",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/3728497",
+      "files": [
+        {
+          "filename": "devise-oauth.md",
+          "size": 1405,
+          "language": "Markdown",
+          "truncated": false
+        }
+      ]
+    },
+    "3728358": {
+      "id": "3728358",
+      "updated_at": "2016-12-13T12:50:52Z",
+      "created_at": "2012-09-15T14:57:03Z",
+      "description": "[rails] postgres bigint migration",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/3728358",
+      "files": [
+        {
+          "filename": "rails-postgres-bigint-migration.rb",
+          "size": 296,
+          "language": "Ruby",
+          "truncated": false
+        }
+      ]
+    },
+    "3633115": {
+      "id": "3633115",
+      "updated_at": "2015-10-10T04:28:00Z",
+      "created_at": "2012-09-05T08:12:30Z",
+      "description": "Collapsible Blog Posts",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/3633115",
+      "files": [
+        {
+          "filename": "collapse.css",
+          "size": 65,
+          "language": "CSS",
+          "truncated": false
+        },
+        {
+          "filename": "collapse.js",
+          "size": 896,
+          "language": "JavaScript",
+          "truncated": false
+        },
+        {
+          "filename": "example.html",
+          "size": 219,
+          "language": "HTML",
+          "truncated": false
+        }
+      ]
+    },
+    "3447677": {
+      "id": "3447677",
+      "updated_at": "2015-10-09T05:38:21Z",
+      "created_at": "2012-08-24T08:48:33Z",
+      "description": "new postgres db on local machine",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/3447677",
+      "files": [
+        {
+          "filename": "new-pg-db.md",
+          "size": 556,
+          "language": "Markdown",
+          "truncated": false
+        }
+      ]
+    },
+    "2814239": {
+      "id": "2814239",
+      "updated_at": "2024-02-08T13:50:43Z",
+      "created_at": "2012-05-27T13:37:49Z",
+      "description": "Batch IP Geolocation script",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/2814239",
+      "files": [
+        {
+          "filename": "ip_lookup.py",
+          "size": 2262,
+          "language": "Python",
+          "truncated": false
+        }
+      ]
+    },
+    "2720710": {
+      "id": "2720710",
+      "updated_at": "2023-05-02T01:25:24Z",
+      "created_at": "2012-05-17T18:18:09Z",
+      "description": "extract all files of filetype from many zip files",
+      "public": true,
+      "comments": 0,
+      "html_url": "https://gist.github.com/poteto/2720710",
+      "files": [
+        {
+          "filename": "extract_filetype_from_zip.py",
+          "size": 1847,
+          "language": "Python",
+          "truncated": false
+        }
+      ]
+    }
+  },
+  "pstack": {
+    "sig": "35c5838c974e9b30",
+    "files": 85,
+    "source": "https://github.com/poteto/plugins/tree/main/pstack",
+    "synced_at": "2026-12-26 09:32:03 +08:00"
+  }
+}

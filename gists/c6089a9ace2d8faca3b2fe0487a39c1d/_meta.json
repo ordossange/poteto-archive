@@ -1,0 +1,17 @@
+{
+  "id": "c6089a9ace2d8faca3b2fe0487a39c1d",
+  "updated_at": "2016-06-17T23:25:30Z",
+  "created_at": "2016-06-17T23:25:30Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/c6089a9ace2d8faca3b2fe0487a39c1d",
+  "files": [
+    {
+      "filename": "changeset-8.hbs",
+      "size": 62,
+      "language": "Handlebars",
+      "truncated": false
+    }
+  ]
+}

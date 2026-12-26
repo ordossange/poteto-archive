@@ -1,0 +1,9 @@
+{{#my-loader query=query as |loader|}}
+  {{#if loader.isRunning}}
+    <p>Loading...</p>
+  {{else}}
+    {{#each loader.data as |user|}}
+      {{user.fullName}}
+    {{/each}}
+  {{/if}}
+{{/my-loader}}

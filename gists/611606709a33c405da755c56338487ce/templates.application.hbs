@@ -1,0 +1,17 @@
+<h1>Welcome to {{appName}}</h1>
+<br>
+<br>
+{{outlet}}
+
+{{#mobiledoc-editor atoms=atoms on-change=(action "updated") as |editor|}}
+	{{#comment-box editor=editor as |box|}}
+    {{#if box.atomToDisplay}}
+    	{{component box.atomToDisplay atomAction=box.atomAction}}
+    {{/if}}
+    {{box.editor}}
+    <button onclick={{action "submit"}}>Post comment</button>
+	{{/comment-box}}
+{{/mobiledoc-editor}}
+
+<br>
+<br>

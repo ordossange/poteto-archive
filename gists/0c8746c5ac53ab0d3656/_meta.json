@@ -1,0 +1,17 @@
+{
+  "id": "0c8746c5ac53ab0d3656",
+  "updated_at": "2015-09-21T15:21:53Z",
+  "created_at": "2015-09-17T16:04:05Z",
+  "description": "Install PhantomJS 2 for TravisCI",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/0c8746c5ac53ab0d3656",
+  "files": [
+    {
+      "filename": ".travis.yml",
+      "size": 681,
+      "language": "YAML",
+      "truncated": false
+    }
+  ]
+}

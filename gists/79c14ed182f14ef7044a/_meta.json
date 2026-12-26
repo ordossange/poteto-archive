@@ -1,0 +1,17 @@
+{
+  "id": "79c14ed182f14ef7044a",
+  "updated_at": "2015-08-29T14:14:31Z",
+  "created_at": "2015-02-01T12:51:56Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/79c14ed182f14ef7044a",
+  "files": [
+    {
+      "filename": "public.js",
+      "size": 214,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "4a9938e3178f7c64370b",
+  "updated_at": "2015-08-29T14:13:35Z",
+  "created_at": "2015-01-16T18:41:39Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/4a9938e3178f7c64370b",
+  "files": [
+    {
+      "filename": "cpm-example-2.js",
+      "size": 342,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

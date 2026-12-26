@@ -1,0 +1,17 @@
+{
+  "name": "elixir-portal-test",
+  "fork": false,
+  "private": false,
+  "default_branch": "master",
+  "head_sha": "465fb2296718b7c7db64d75009d2526ed1bb13ec",
+  "pushed_at": "2014-11-25T09:17:11Z",
+  "updated_at": "2022-08-26T09:45:01Z",
+  "size_kb": 116,
+  "stars": 1,
+  "language": "Elixir",
+  "license": null,
+  "description": "",
+  "html_url": "https://github.com/poteto/elixir-portal-test",
+  "homepage": "",
+  "created_at": "2014-11-25T08:51:43Z"
+}

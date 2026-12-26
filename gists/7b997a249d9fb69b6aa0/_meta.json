@@ -1,0 +1,17 @@
+{
+  "id": "7b997a249d9fb69b6aa0",
+  "updated_at": "2015-08-29T14:13:35Z",
+  "created_at": "2015-01-16T19:20:08Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/7b997a249d9fb69b6aa0",
+  "files": [
+    {
+      "filename": "observer-example-1.js",
+      "size": 670,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

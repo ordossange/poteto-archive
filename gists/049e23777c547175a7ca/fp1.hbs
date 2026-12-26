@@ -1,0 +1,9 @@
+{{!birth-day/template.hbs}} 
+{{input value=birthDate placeholder="Your birthday"}}
+
+<p>
+  You are currently {{age}} years old.
+  {{#if isBirthday}}
+    Happy birthday!
+  {{/if}}
+</p>

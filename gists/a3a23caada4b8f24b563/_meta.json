@@ -1,0 +1,17 @@
+{
+  "id": "a3a23caada4b8f24b563",
+  "updated_at": "2015-08-29T14:14:44Z",
+  "created_at": "2015-02-04T10:05:22Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/a3a23caada4b8f24b563",
+  "files": [
+    {
+      "filename": "loading.scss",
+      "size": 1237,
+      "language": "SCSS",
+      "truncated": false
+    }
+  ]
+}

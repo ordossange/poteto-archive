@@ -1,0 +1,17 @@
+{
+  "name": "vscode-tinacious-contrast",
+  "fork": false,
+  "private": false,
+  "default_branch": "master",
+  "head_sha": "3c1c91e49a98c56d3cd2e7b9a012930fb15f5f64",
+  "pushed_at": "2020-04-26T21:52:42Z",
+  "updated_at": "2026-12-17T02:00:20Z",
+  "size_kb": 1871,
+  "stars": 7,
+  "language": null,
+  "license": "MIT",
+  "description": "A high contrast version of Tinacious Design Syntax, a theme for VS Code",
+  "html_url": "https://github.com/poteto/vscode-tinacious-contrast",
+  "homepage": "https://github.com/tinacious/vscode-tinacious-design-syntax",
+  "created_at": "2016-12-07T18:10:25Z"
+}

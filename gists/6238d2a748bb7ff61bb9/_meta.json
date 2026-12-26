@@ -1,0 +1,17 @@
+{
+  "id": "6238d2a748bb7ff61bb9",
+  "updated_at": "2015-09-22T20:53:31Z",
+  "created_at": "2015-09-22T20:38:59Z",
+  "description": "Import a global",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/6238d2a748bb7ff61bb9",
+  "files": [
+    {
+      "filename": "shim.js",
+      "size": 138,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

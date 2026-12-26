@@ -1,0 +1,40 @@
+{
+  "ageAtIndex": {
+    "left": 18,
+    "right": "Infinity",
+    "isLeftClosed": true,
+    "isRightClosed": false
+  },
+  "inclusionCriteria": [
+    {
+      "criterionType": "Intersection",
+      "criteria": [
+        {
+          "criterionType": "ConditionOccurrence",
+          "conditions": [
+            4311499
+          ]
+        },
+        {
+          "criterionType": "Union",
+          "criteria": [
+            {
+              "criterionType": "DrugEra",
+              "drugs": [
+                1378382
+              ]
+            },
+            {
+              "criterionType": "ProcedureOccurrence",
+              "procedures": [
+                4305790,
+                2106748
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exclusionCriteria": []
+}

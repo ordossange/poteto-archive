@@ -1,0 +1,17 @@
+{
+  "id": "37b71a01e2ff9d062628",
+  "updated_at": "2016-04-19T03:28:04Z",
+  "created_at": "2016-03-11T21:30:36Z",
+  "description": "When you don't know what keys to observe for a CP, you can use a macro that determines the keys at runtime.",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/37b71a01e2ff9d062628",
+  "files": [
+    {
+      "filename": "cp-macro.js",
+      "size": 370,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "aa6660ffdccc0ee7a2d4",
+  "updated_at": "2016-02-18T18:21:27Z",
+  "created_at": "2016-02-18T18:19:52Z",
+  "description": "Function composition",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/aa6660ffdccc0ee7a2d4",
+  "files": [
+    {
+      "filename": "application.controller.js",
+      "size": 270,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "application.template.hbs",
+      "size": 143,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "foo-bar.template.hbs",
+      "size": 195,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "helpers.compose.js",
+      "size": 169,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "twiddle.json",
+      "size": 511,
+      "language": "JSON",
+      "truncated": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "5ab05ee63f73d61af2cc",
+  "updated_at": "2015-12-03T05:46:40Z",
+  "created_at": "2015-12-03T05:37:36Z",
+  "description": "",
+  "public": true,
+  "comments": 1,
+  "html_url": "https://gist.github.com/poteto/5ab05ee63f73d61af2cc",
+  "files": [
+    {
+      "filename": "sbc-3.js",
+      "size": 195,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

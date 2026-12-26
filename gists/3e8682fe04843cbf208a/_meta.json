@@ -1,0 +1,17 @@
+{
+  "id": "3e8682fe04843cbf208a",
+  "updated_at": "2015-08-29T14:13:35Z",
+  "created_at": "2015-01-16T18:57:39Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/3e8682fe04843cbf208a",
+  "files": [
+    {
+      "filename": "player.js",
+      "size": 233,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

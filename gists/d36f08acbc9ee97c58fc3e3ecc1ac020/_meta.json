@@ -1,0 +1,53 @@
+{
+  "id": "d36f08acbc9ee97c58fc3e3ecc1ac020",
+  "updated_at": "2016-12-07T03:42:14Z",
+  "created_at": "2016-12-07T03:42:14Z",
+  "description": "zach",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/d36f08acbc9ee97c58fc3e3ecc1ac020",
+  "files": [
+    {
+      "filename": "components.environment-modal.js",
+      "size": 72,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "controllers.application.js",
+      "size": 100,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "templates.application.hbs",
+      "size": 306,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "templates.components.environment-modal.hbs",
+      "size": 132,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "templates.components.modal-body.hbs",
+      "size": 10,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "templates.components.modal-header.hbs",
+      "size": 44,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "twiddle.json",
+      "size": 376,
+      "language": "JSON",
+      "truncated": false
+    }
+  ]
+}

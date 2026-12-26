@@ -1,0 +1,17 @@
+{
+  "name": "orion_takehome",
+  "fork": false,
+  "private": false,
+  "default_branch": "master",
+  "head_sha": "2b1f2f9fe0a51bc4d648285d03c01a1f6bbbea16",
+  "pushed_at": "2017-07-28T01:26:51Z",
+  "updated_at": "2023-01-28T08:06:34Z",
+  "size_kb": 14,
+  "stars": 2,
+  "language": "JavaScript",
+  "license": null,
+  "description": "",
+  "html_url": "https://github.com/poteto/orion_takehome",
+  "homepage": "https://orion-takehome.herokuapp.com/",
+  "created_at": "2017-07-28T01:23:29Z"
+}

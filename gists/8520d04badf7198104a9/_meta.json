@@ -1,0 +1,17 @@
+{
+  "id": "8520d04badf7198104a9",
+  "updated_at": "2015-08-29T14:15:08Z",
+  "created_at": "2015-02-10T02:40:33Z",
+  "description": "Mock for `google-maps-infobox` in Jest.js",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/8520d04badf7198104a9",
+  "files": [
+    {
+      "filename": "google-maps-infobox-mock.js",
+      "size": 1722,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

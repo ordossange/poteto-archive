@@ -1,0 +1,17 @@
+{
+  "name": "ember-test-component",
+  "fork": false,
+  "private": false,
+  "default_branch": "master",
+  "head_sha": "c460b8e3da24ca0f4761def2c0b498e7402526dc",
+  "pushed_at": "2018-10-13T18:04:03Z",
+  "updated_at": "2026-12-17T02:00:55Z",
+  "size_kb": 20,
+  "stars": 23,
+  "language": "JavaScript",
+  "license": "MIT",
+  "description": "Test helper for using dependency injected components",
+  "html_url": "https://github.com/poteto/ember-test-component",
+  "homepage": "https://emberway.io/component-dependency-injection-in-ember-js-a46a39a5d30a#.6do6b9t6o",
+  "created_at": "2016-08-28T22:13:34Z"
+}

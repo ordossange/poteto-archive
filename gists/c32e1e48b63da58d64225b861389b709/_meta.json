@@ -1,0 +1,17 @@
+{
+  "id": "c32e1e48b63da58d64225b861389b709",
+  "updated_at": "2017-03-09T00:14:52Z",
+  "created_at": "2017-03-08T22:50:08Z",
+  "description": "Deeply set a value on any Object / Ember.Object, even if the deeply nested objects don't exist yet",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/c32e1e48b63da58d64225b861389b709",
+  "files": [
+    {
+      "filename": "readme.md",
+      "size": 51,
+      "language": "Markdown",
+      "truncated": false
+    }
+  ]
+}

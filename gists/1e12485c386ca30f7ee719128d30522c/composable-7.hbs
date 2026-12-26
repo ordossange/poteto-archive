@@ -1,0 +1,9 @@
+<h2>Active Employees</h2>
+{{#each (filter-by "isActive" employees) as |employee|}}
+  {{employee.name}} is active!
+{{/each}}
+
+<h2>Inactive Employees</h2>
+{{#each (reject-by "isActive" employees) as |employee|}}
+  {{employee.name}} is inactive!
+{{/each}}

@@ -1,0 +1,41 @@
+{
+  "id": "acb720a6aa3620b262a4",
+  "updated_at": "2024-08-02T09:51:29Z",
+  "created_at": "2014-11-14T23:28:20Z",
+  "description": "Slack-like loading messages in an Ember app",
+  "public": true,
+  "comments": 1,
+  "html_url": "https://gist.github.com/poteto/acb720a6aa3620b262a4",
+  "files": [
+    {
+      "filename": "computed-properties.js",
+      "size": 367,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "loading-message.hbs",
+      "size": 154,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "loading-message.js",
+      "size": 510,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "loading.hbs",
+      "size": 84,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "loading.scss",
+      "size": 1567,
+      "language": "SCSS",
+      "truncated": false
+    }
+  ]
+}

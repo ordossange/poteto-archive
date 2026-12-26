@@ -1,0 +1,29 @@
+{
+  "id": "1816e69a43e48e530ccd",
+  "updated_at": "2016-07-25T05:13:47Z",
+  "created_at": "2014-11-06T11:15:29Z",
+  "description": "Sublime Packages",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/1816e69a43e48e530ccd",
+  "files": [
+    {
+      "filename": "Default (OSX).sublime-keymap",
+      "size": 2579,
+      "language": "JSON with Comments",
+      "truncated": false
+    },
+    {
+      "filename": "sublime-packages.json",
+      "size": 1103,
+      "language": "JSON",
+      "truncated": false
+    },
+    {
+      "filename": "sublime-preferences.json",
+      "size": 1642,
+      "language": "JSON",
+      "truncated": false
+    }
+  ]
+}

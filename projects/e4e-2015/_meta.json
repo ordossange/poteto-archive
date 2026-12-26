@@ -1,0 +1,17 @@
+{
+  "name": "e4e-2015",
+  "fork": false,
+  "private": false,
+  "default_branch": "master",
+  "head_sha": "1fe695f4700bf8d4d2117f5ab49bdfd56b7d95bb",
+  "pushed_at": "2015-09-18T19:52:21Z",
+  "updated_at": "2026-05-28T03:30:40Z",
+  "size_kb": 124,
+  "stars": 2,
+  "language": null,
+  "license": null,
+  "description": "Notes from the engineers4engineers conference",
+  "html_url": "https://github.com/poteto/e4e-2015",
+  "homepage": "http://www.engineers4engineers.org/",
+  "created_at": "2015-09-18T13:20:58Z"
+}

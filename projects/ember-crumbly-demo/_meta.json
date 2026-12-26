@@ -1,0 +1,17 @@
+{
+  "name": "ember-crumbly-demo",
+  "fork": false,
+  "private": false,
+  "default_branch": "develop",
+  "head_sha": "e03bb982f6a7213a9981a5d29adf2c5bf77f8a97",
+  "pushed_at": "2015-06-01T21:33:24Z",
+  "updated_at": "2026-05-28T03:30:43Z",
+  "size_kb": 132,
+  "stars": 2,
+  "language": "JavaScript",
+  "license": null,
+  "description": "demo app for ember-crumbly",
+  "html_url": "https://github.com/poteto/ember-crumbly-demo",
+  "homepage": "http://development.ember-crumbly-demo.divshot.io",
+  "created_at": "2015-06-01T18:30:05Z"
+}

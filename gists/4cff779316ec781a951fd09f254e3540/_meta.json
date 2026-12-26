@@ -1,0 +1,17 @@
+{
+  "id": "4cff779316ec781a951fd09f254e3540",
+  "updated_at": "2016-06-17T23:25:46Z",
+  "created_at": "2016-06-17T23:25:46Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/4cff779316ec781a951fd09f254e3540",
+  "files": [
+    {
+      "filename": "changeset-9.hbs",
+      "size": 159,
+      "language": "Handlebars",
+      "truncated": false
+    }
+  ]
+}

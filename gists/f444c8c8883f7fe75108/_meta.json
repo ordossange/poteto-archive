@@ -1,0 +1,35 @@
+{
+  "id": "f444c8c8883f7fe75108",
+  "updated_at": "2016-02-04T20:32:49Z",
+  "created_at": "2016-02-04T20:32:48Z",
+  "description": "test",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/f444c8c8883f7fe75108",
+  "files": [
+    {
+      "filename": "application.controller.js",
+      "size": 111,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "application.template.hbs",
+      "size": 135,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "helpers.not.js",
+      "size": 135,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "twiddle.json",
+      "size": 511,
+      "language": "JSON",
+      "truncated": false
+    }
+  ]
+}

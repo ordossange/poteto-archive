@@ -1,0 +1,17 @@
+{
+  "id": "0b1b29926b3336b5142c",
+  "updated_at": "2016-03-17T01:51:06Z",
+  "created_at": "2016-03-17T01:51:05Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/0b1b29926b3336b5142c",
+  "files": [
+    {
+      "filename": "route-action-2.hbs",
+      "size": 84,
+      "language": "Handlebars",
+      "truncated": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "elixirconf-2016",
+  "fork": false,
+  "private": false,
+  "default_branch": "master",
+  "head_sha": "85b91858d9b809e39abf6197636a9564f7986c11",
+  "pushed_at": "2017-04-05T20:58:33Z",
+  "updated_at": "2026-12-17T02:01:02Z",
+  "size_kb": 56,
+  "stars": 568,
+  "language": null,
+  "license": null,
+  "description": "ElixirConf 2016 summary",
+  "html_url": "https://github.com/poteto/elixirconf-2016",
+  "homepage": "",
+  "created_at": "2016-09-01T13:17:32Z"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "3728358",
+  "updated_at": "2016-12-13T12:50:52Z",
+  "created_at": "2012-09-15T14:57:03Z",
+  "description": "[rails] postgres bigint migration",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/3728358",
+  "files": [
+    {
+      "filename": "rails-postgres-bigint-migration.rb",
+      "size": 296,
+      "language": "Ruby",
+      "truncated": false
+    }
+  ]
+}

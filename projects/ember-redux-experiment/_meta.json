@@ -1,0 +1,17 @@
+{
+  "name": "ember-redux-experiment",
+  "fork": false,
+  "private": false,
+  "default_branch": "master",
+  "head_sha": "83b959c18c3efaddc7d6f317cd07e1620248c392",
+  "pushed_at": "2016-02-15T21:39:58Z",
+  "updated_at": "2024-06-12T16:12:16Z",
+  "size_kb": 7,
+  "stars": 1,
+  "language": "JavaScript",
+  "license": null,
+  "description": "",
+  "html_url": "https://github.com/poteto/ember-redux-experiment",
+  "homepage": "",
+  "created_at": "2016-02-15T21:39:34Z"
+}

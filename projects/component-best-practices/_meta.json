@@ -1,0 +1,17 @@
+{
+  "name": "component-best-practices",
+  "fork": false,
+  "private": false,
+  "default_branch": "master",
+  "head_sha": "883318b85c234cb277364f255dc61519c0338fee",
+  "pushed_at": "2017-03-01T16:54:29Z",
+  "updated_at": "2026-12-17T02:00:42Z",
+  "size_kb": 319,
+  "stars": 131,
+  "language": "HTML",
+  "license": "MIT",
+  "description": "Code samples for Component Best Practices talk",
+  "html_url": "https://github.com/poteto/component-best-practices",
+  "homepage": "https://poteto.github.io/component-best-practices/",
+  "created_at": "2015-11-26T18:38:32Z"
+}

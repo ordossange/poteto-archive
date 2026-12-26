@@ -1,0 +1,10 @@
+<h1>Welcome to {{appName}}</h1>
+<br>
+<br>
+
+{{#with (hash bar=(component "hello-world")) as |foo|}}
+	{{foo.bar name="Jim Bob"}}
+{{/with}}
+
+<br>
+<br>

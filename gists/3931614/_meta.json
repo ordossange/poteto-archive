@@ -1,0 +1,17 @@
+{
+  "id": "3931614",
+  "updated_at": "2020-04-04T10:04:41Z",
+  "created_at": "2012-10-22T13:54:21Z",
+  "description": "Sass media queries",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/3931614",
+  "files": [
+    {
+      "filename": "_media_queries.sass",
+      "size": 2624,
+      "language": "Sass",
+      "truncated": false
+    }
+  ]
+}

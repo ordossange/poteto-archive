@@ -1,0 +1,17 @@
+{
+  "id": "461420f42853486a923aeed36607f850",
+  "updated_at": "2016-06-28T13:18:58Z",
+  "created_at": "2016-06-28T13:18:58Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/461420f42853486a923aeed36607f850",
+  "files": [
+    {
+      "filename": "di-7.hbs",
+      "size": 234,
+      "language": "Handlebars",
+      "truncated": false
+    }
+  ]
+}

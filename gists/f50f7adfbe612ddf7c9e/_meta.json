@@ -1,0 +1,29 @@
+{
+  "id": "f50f7adfbe612ddf7c9e",
+  "updated_at": "2015-08-29T14:11:22Z",
+  "created_at": "2014-12-14T04:45:36Z",
+  "description": "lazy-video component",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/f50f7adfbe612ddf7c9e",
+  "files": [
+    {
+      "filename": "lazy-video.hbs",
+      "size": 1640,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "lazy-video.js",
+      "size": 1141,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "lazy-video.scss",
+      "size": 683,
+      "language": "SCSS",
+      "truncated": false
+    }
+  ]
+}

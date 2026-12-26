@@ -1,0 +1,17 @@
+{
+  "id": "e4551686bf2a152da57f",
+  "updated_at": "2015-08-29T14:14:44Z",
+  "created_at": "2015-02-04T09:58:28Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/e4551686bf2a152da57f",
+  "files": [
+    {
+      "filename": "loading-message.es6",
+      "size": 580,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

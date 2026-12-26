@@ -1,0 +1,17 @@
+{
+  "name": "ember-lazy-video",
+  "fork": false,
+  "private": false,
+  "default_branch": "develop",
+  "head_sha": "bba3753995acc833184d039e4a8d2a07dab3b9dc",
+  "pushed_at": "2018-04-02T03:37:33Z",
+  "updated_at": "2026-12-17T02:00:51Z",
+  "size_kb": 72,
+  "stars": 46,
+  "language": "JavaScript",
+  "license": "MIT",
+  "description": "Lazy load videos in an Ember app",
+  "html_url": "https://github.com/poteto/ember-lazy-video",
+  "homepage": "http://emberjs.jsbin.com/qaribi",
+  "created_at": "2014-12-14T02:58:32Z"
+}

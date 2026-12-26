@@ -1,0 +1,17 @@
+{
+  "id": "19e269d2af60c1781296",
+  "updated_at": "2015-08-29T14:10:33Z",
+  "created_at": "2014-11-30T05:45:36Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/19e269d2af60c1781296",
+  "files": [
+    {
+      "filename": "flash-messages-service.js",
+      "size": 455,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

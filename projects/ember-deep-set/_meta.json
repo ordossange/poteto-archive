@@ -1,0 +1,17 @@
+{
+  "name": "ember-deep-set",
+  "fork": false,
+  "private": false,
+  "default_branch": "master",
+  "head_sha": "294529a2eb486166b6b26cebf3a4d0865889b2d4",
+  "pushed_at": "2021-12-05T23:41:55Z",
+  "updated_at": "2026-12-17T01:59:48Z",
+  "size_kb": 600,
+  "stars": 35,
+  "language": "JavaScript",
+  "license": "MIT",
+  "description": "Deeply set values on an Ember Object or POJO",
+  "html_url": "https://github.com/poteto/ember-deep-set",
+  "homepage": "",
+  "created_at": "2017-03-09T00:02:27Z"
+}

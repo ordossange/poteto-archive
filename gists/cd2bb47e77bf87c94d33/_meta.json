@@ -1,0 +1,23 @@
+{
+  "id": "cd2bb47e77bf87c94d33",
+  "updated_at": "2024-08-02T09:55:02Z",
+  "created_at": "2014-11-13T14:04:19Z",
+  "description": "Integrating Highcharts.js into Ember",
+  "public": true,
+  "comments": 5,
+  "html_url": "https://gist.github.com/poteto/cd2bb47e77bf87c94d33",
+  "files": [
+    {
+      "filename": "highcharts-component.js",
+      "size": 1636,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "highcharts-theme-mixin.js",
+      "size": 2152,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

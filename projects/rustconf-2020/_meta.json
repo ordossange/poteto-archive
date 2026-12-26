@@ -1,0 +1,17 @@
+{
+  "name": "rustconf-2020",
+  "fork": false,
+  "private": false,
+  "default_branch": "master",
+  "head_sha": "f1f4fbf72a3b01e919c796d785ff7c14d4c26d91",
+  "pushed_at": "2020-08-31T17:38:18Z",
+  "updated_at": "2026-12-23T13:11:21Z",
+  "size_kb": 28,
+  "stars": 357,
+  "language": null,
+  "license": "MIT",
+  "description": "An aggregation of links that summarize RustConf 2020. Pull requests welcome!",
+  "html_url": "https://github.com/poteto/rustconf-2020",
+  "homepage": "",
+  "created_at": "2020-08-20T16:37:19Z"
+}

@@ -1,0 +1,31 @@
+# Route handled by Terraform
+$ siege -c 255 -r 40 -b http://localhost:4000/v1/hello-world
+
+Transactions:             10200 hits
+Availability:             100.00 %
+Elapsed time:             13.59 secs
+Data transferred:         0.11 MB
+Response time:            0.32 secs
+Transaction rate:         750.55 trans/sec
+Throughput:               0.01 MB/sec
+Concurrency:              241.40
+Successful transactions:  10200
+Failed transactions:      0
+Longest transaction:      0.79
+Shortest transaction:     0.03
+
+# Route handled by FooController
+$ siege -c 255 -r 40 -b http://localhost:4000/v1/foo
+
+Transactions:             10137 hits
+Availability:             99.38 %
+Elapsed time:             16.85 secs
+Data transferred:         0.03 MB
+Response time:            0.39 secs
+Transaction rate:         601.60 trans/sec
+Throughput:               0.00 MB/sec
+Concurrency:              235.74
+Successful transactions:  10137
+Failed transactions:      63
+Longest transaction:      1.03
+Shortest transaction:     0.04

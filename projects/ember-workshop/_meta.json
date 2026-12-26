@@ -1,0 +1,17 @@
+{
+  "name": "ember-workshop",
+  "fork": false,
+  "private": false,
+  "default_branch": "master",
+  "head_sha": "d837819c6db2082b0e467affadb020d7a80d3cac",
+  "pushed_at": "2017-05-08T17:13:12Z",
+  "updated_at": "2026-12-17T02:00:50Z",
+  "size_kb": 21,
+  "stars": 46,
+  "language": null,
+  "license": null,
+  "description": "This is a workshop designed for intermediate developers who have worked on at least one large Ember app. The goal is to teach functional programming basics and to be able to use these ideas in your app.",
+  "html_url": "https://github.com/poteto/ember-workshop",
+  "homepage": "",
+  "created_at": "2016-11-29T05:45:10Z"
+}

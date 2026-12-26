@@ -1,0 +1,10 @@
+<h1>{{greeting}}, welcome to my app!</h1>
+<br>
+<br>
+{{outlet}}
+<br>
+<br>
+
+Change greeting: 
+
+<input type="text" value={{greeting}} oninput={{action (mut greeting) value="target.value" placeholder="Change greeting"}}>

@@ -1,0 +1,17 @@
+{
+  "id": "3743679",
+  "updated_at": "2015-10-10T20:08:01Z",
+  "created_at": "2012-09-18T15:13:00Z",
+  "description": "Cooking for Programmers: Spaghetti Carbonara",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/3743679",
+  "files": [
+    {
+      "filename": "spaghetti_carbonara.rb",
+      "size": 3135,
+      "language": "Ruby",
+      "truncated": false
+    }
+  ]
+}

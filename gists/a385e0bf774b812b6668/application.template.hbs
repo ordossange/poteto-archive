@@ -1,0 +1,18 @@
+<h3>Install the <code>ember-toggle-helper</code> addon:</h3>
+
+<pre>
+<code>
+ember install ember-toggle-helper
+</code>
+</pre>
+
+<hr>
+<h1>Usage</h1>
+
+<p>isExpanded: {{isExpanded}}</p>
+
+<button {{action (toggle this "isExpanded")}}>
+	{{if isExpanded "Collapse" "Expand"}}
+</button>
+
+{{outlet}}

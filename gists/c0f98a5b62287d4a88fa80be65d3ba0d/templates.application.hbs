@@ -1,0 +1,35 @@
+<h1>Hello EmberFest!</h1>
+<p>"Skeleton loading" with <code>ember-parachute</code> and <code>ember-concurrency</code>.</p>
+
+<div class="search">
+  <form>
+    <input
+      class="u-full-width"
+      type="text"
+      value={{query}}
+      oninput={{action (mut query) value="target.value"
+      placeholder="Search giphy"}}
+    >
+  </form>
+</div>
+
+{{#giphy-loader query=query as |loader|}}
+	<div class="results">
+    <strong>Results:</strong>
+    {{#if loader.isRunning}}
+    	<ul>
+    		{{#each (repeat 10) as |empty|}}
+        	<li class="loading animated-background">{{empty}}</li>
+      	{{/each}}
+      </ul>
+    {{else}}
+    	<ul>
+      	{{#each loader.data as |d|}}
+        	<li>
+            <img src="https://media.giphy.com/media/{{d.id}}/giphy.gif" width="300px">
+          </li>
+      	{{/each}}
+    	</ul>
+  	{{/if}}
+  </div>
+{{/giphy-loader}}

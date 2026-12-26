@@ -1,0 +1,12 @@
+#content {
+  width: 800px;
+  margin: auto;
+  padding: 100px;
+  padding-bottom: 60px;
+  background: -moz-radial-gradient(center,ellipse cover,rgba(255, 255, 255, 0.5) 0,rgba(255, 255, 255, 0) 70%);
+  background: -webkit-gradient(radial,center center,0px,center center,100%,color-stop(0%,rgba(255, 255, 255, 0.5)),color-stop(70%,rgba(255, 255, 255, 0)));
+  background: -webkit-radial-gradient(center,ellipse cover,rgba(255, 255, 255, 0.5) 0,rgba(255, 255, 255, 0)   70%);
+  background: -o-radial-gradient(center,ellipse cover,rgba(255, 255, 255, 0.5) 0,rgba(255, 255, 255, 0) 70%);
+  background: -ms-radial-gradient(center,ellipse cover,rgba(255, 255, 255, 0.5) 0,rgba(255, 255, 255, 0) 70%);
+  background: radial-gradient(center,ellipse cover,rgba(255, 255, 255, 0.5) 0,rgba(255, 255, 255, 0) 70%);
+}

@@ -1,0 +1,17 @@
+{
+  "name": "repro-32440",
+  "fork": false,
+  "private": false,
+  "default_branch": "main",
+  "head_sha": "e49f65756aeade8ec2a81563a69bb9533c8140b6",
+  "pushed_at": "2025-02-21T17:59:05Z",
+  "updated_at": "2026-12-17T01:59:26Z",
+  "size_kb": 420,
+  "stars": 6,
+  "language": "TypeScript",
+  "license": null,
+  "description": "Repro for https://github.com/facebook/react/issues/32440",
+  "html_url": "https://github.com/poteto/repro-32440",
+  "homepage": "",
+  "created_at": "2025-02-21T17:01:49Z"
+}

@@ -1,0 +1,9 @@
+<!-- application.hbs -->
+
+{{edit-location 
+    location=location
+    ui=(hash
+      location-map=(component "google-map")
+      location-form=(component "edit-location-form")
+      location-activity=(component "location-activity"))
+}}

@@ -1,0 +1,17 @@
+{
+  "id": "e5068020fea38f3594acf1e15cee89fb",
+  "updated_at": "2018-04-20T16:52:00Z",
+  "created_at": "2016-08-14T02:55:54Z",
+  "description": "Flatten deeply nested Map in Elixir",
+  "public": true,
+  "comments": 1,
+  "html_url": "https://gist.github.com/poteto/e5068020fea38f3594acf1e15cee89fb",
+  "files": [
+    {
+      "filename": "flatten_nested_json.ex",
+      "size": 518,
+      "language": "Elixir",
+      "truncated": false
+    }
+  ]
+}

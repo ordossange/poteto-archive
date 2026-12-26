@@ -1,0 +1,4 @@
+/* CSS for Collapsible Blog Posts */
+[id^=_] {
+  display: none;
+}

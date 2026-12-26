@@ -1,0 +1,83 @@
+{
+  "id": "e5eaa7bee6ed76257f5a62e618c315e8",
+  "updated_at": "2025-03-12T04:27:55Z",
+  "created_at": "2016-07-01T12:36:52Z",
+  "description": "ember-changeset-validations demo",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/e5eaa7bee6ed76257f5a62e618c315e8",
+  "files": [
+    {
+      "filename": "controllers.application.js",
+      "size": 911,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "models.user.js",
+      "size": 329,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "routes.application.js",
+      "size": 207,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "templates.application.hbs",
+      "size": 320,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "templates.components.edit-user.hbs",
+      "size": 1191,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "templates.components.marketing-copy.hbs",
+      "size": 909,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "templates.components.validated-field.hbs",
+      "size": 492,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "twiddle.json",
+      "size": 558,
+      "language": "JSON",
+      "truncated": false
+    },
+    {
+      "filename": "validations.adult.js",
+      "size": 249,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "validations.child.js",
+      "size": 248,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "validations.user.js",
+      "size": 460,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "validators.uniqueness.js",
+      "size": 350,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

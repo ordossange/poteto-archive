@@ -1,0 +1,17 @@
+{
+  "name": "verification-skill-example",
+  "fork": false,
+  "private": false,
+  "default_branch": "main",
+  "head_sha": "d5abe70d0d8c671672b6cef4069363f26c488feb",
+  "pushed_at": "2026-07-30T20:07:51Z",
+  "updated_at": "2026-12-25T14:35:14Z",
+  "size_kb": 29,
+  "stars": 352,
+  "language": null,
+  "license": null,
+  "description": "Example: project-local verification skill + large-app feature map (fictional Atlas / Harbor Labs)",
+  "html_url": "https://github.com/poteto/verification-skill-example",
+  "homepage": "",
+  "created_at": "2026-07-30T20:07:47Z"
+}

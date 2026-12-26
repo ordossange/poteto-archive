@@ -1,0 +1,35 @@
+{
+  "id": "717d4c5f774d0b2822e853d67ef7c3a9",
+  "updated_at": "2016-07-09T21:32:11Z",
+  "created_at": "2016-07-09T21:32:11Z",
+  "description": "helpers should be pure",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/717d4c5f774d0b2822e853d67ef7c3a9",
+  "files": [
+    {
+      "filename": "controllers.application.js",
+      "size": 126,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "helpers.sort.js",
+      "size": 304,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "templates.application.hbs",
+      "size": 111,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "twiddle.json",
+      "size": 346,
+      "language": "JSON",
+      "truncated": false
+    }
+  ]
+}

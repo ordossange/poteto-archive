@@ -1,0 +1,17 @@
+{
+  "name": "styleguides",
+  "fork": false,
+  "private": false,
+  "default_branch": "master",
+  "head_sha": "1428f156e80b0db8d732bd34b65aa681530053d4",
+  "pushed_at": "2016-05-13T18:38:46Z",
+  "updated_at": "2026-12-25T04:09:39Z",
+  "size_kb": 300,
+  "stars": 2,
+  "language": null,
+  "license": null,
+  "description": "Styleguides for DockYard",
+  "html_url": "https://github.com/poteto/styleguides",
+  "homepage": "",
+  "created_at": "2015-04-20T21:44:24Z"
+}

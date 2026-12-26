@@ -1,0 +1,17 @@
+{
+  "id": "1e12485c386ca30f7ee719128d30522c",
+  "updated_at": "2016-04-21T17:24:22Z",
+  "created_at": "2016-04-21T17:15:40Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/1e12485c386ca30f7ee719128d30522c",
+  "files": [
+    {
+      "filename": "composable-7.hbs",
+      "size": 252,
+      "language": "Handlebars",
+      "truncated": false
+    }
+  ]
+}

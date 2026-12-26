@@ -1,0 +1,20 @@
+<h1>Warning: Contrived Example</h1>
+
+Cart value: {{totalPrice}}
+
+<ul>
+	{{#each cart as |product|}}
+    <li>{{product.name}} - $ {{product.price}}</li>
+	{{/each}}
+</ul>
+
+
+<button {{action 
+	(pipe 
+  	(append cart) 
+    (reduceBy "price") 
+    (curry-concat "$") 
+    (action (mut totalPrice))
+  ) item}}>
+  Add {{item.name}} - {{item.price}} to Cart
+</button>

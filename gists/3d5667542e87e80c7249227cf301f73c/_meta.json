@@ -1,0 +1,17 @@
+{
+  "id": "3d5667542e87e80c7249227cf301f73c",
+  "updated_at": "2018-03-30T00:20:43Z",
+  "created_at": "2018-03-29T22:05:23Z",
+  "description": "Treat a Google Sheet like a JSON API",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/3d5667542e87e80c7249227cf301f73c",
+  "files": [
+    {
+      "filename": "gas_sheet_as_json.js",
+      "size": 2473,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "steamcircle",
+  "fork": false,
+  "private": false,
+  "default_branch": "develop",
+  "head_sha": "6e60a7c372279a1b955ff879ff27cf5d04257c02",
+  "pushed_at": "2014-12-28T11:45:53Z",
+  "updated_at": "2026-05-28T03:30:48Z",
+  "size_kb": 664,
+  "stars": 2,
+  "language": "JavaScript",
+  "license": null,
+  "description": "Expand your gaming circle",
+  "html_url": "https://github.com/poteto/steamcircle",
+  "homepage": "http://www.steamcircle.com",
+  "created_at": "2014-12-05T08:33:43Z"
+}

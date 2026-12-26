@@ -1,0 +1,17 @@
+{
+  "name": "emberconf-2016",
+  "fork": false,
+  "private": false,
+  "default_branch": "master",
+  "head_sha": "c641532ca9f7de5fa8c666abf8eec7e2e41c3f8b",
+  "pushed_at": "2016-04-22T05:04:48Z",
+  "updated_at": "2026-12-17T02:00:38Z",
+  "size_kb": 42,
+  "stars": 271,
+  "language": null,
+  "license": null,
+  "description": "A collection of links that cover what happened during EmberConf 2016",
+  "html_url": "https://github.com/poteto/emberconf-2016",
+  "homepage": "",
+  "created_at": "2016-03-29T16:57:41Z"
+}

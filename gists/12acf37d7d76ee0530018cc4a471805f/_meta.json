@@ -1,0 +1,17 @@
+{
+  "id": "12acf37d7d76ee0530018cc4a471805f",
+  "updated_at": "2017-10-11T18:09:54Z",
+  "created_at": "2017-10-11T18:08:56Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/12acf37d7d76ee0530018cc4a471805f",
+  "files": [
+    {
+      "filename": "skeleton-2.js",
+      "size": 538,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

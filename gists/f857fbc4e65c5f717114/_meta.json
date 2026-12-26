@@ -1,0 +1,53 @@
+{
+  "id": "f857fbc4e65c5f717114",
+  "updated_at": "2016-02-29T08:32:41Z",
+  "created_at": "2016-02-26T15:26:48Z",
+  "description": "test pipe",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/f857fbc4e65c5f717114",
+  "files": [
+    {
+      "filename": "application.controller.js",
+      "size": 338,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "application.template.hbs",
+      "size": 358,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "helpers.append.js",
+      "size": 310,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "helpers.curry-concat.js",
+      "size": 308,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "helpers.pipe.js",
+      "size": 321,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "helpers.reduce-by.js",
+      "size": 532,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "twiddle.json",
+      "size": 511,
+      "language": "JSON",
+      "truncated": false
+    }
+  ]
+}

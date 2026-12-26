@@ -1,0 +1,53 @@
+{
+  "id": "c0f98a5b62287d4a88fa80be65d3ba0d",
+  "updated_at": "2020-03-26T05:30:49Z",
+  "created_at": "2017-10-06T21:58:49Z",
+  "description": "data loader components",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/c0f98a5b62287d4a88fa80be65d3ba0d",
+  "files": [
+    {
+      "filename": "components.giphy-loader.js",
+      "size": 822,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "controllers.application.js",
+      "size": 367,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "lib.giphy-client.js",
+      "size": 412,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "styles.app.css",
+      "size": 781,
+      "language": "CSS",
+      "truncated": false
+    },
+    {
+      "filename": "templates.application.hbs",
+      "size": 853,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "templates.components.giphy-loader.hbs",
+      "size": 69,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "twiddle.json",
+      "size": 610,
+      "language": "JSON",
+      "truncated": false
+    }
+  ]
+}

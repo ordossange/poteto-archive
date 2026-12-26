@@ -1,0 +1,17 @@
+{
+  "id": "ab76e45150061cb8c007",
+  "updated_at": "2016-12-12T14:58:50Z",
+  "created_at": "2014-10-17T06:15:37Z",
+  "description": "Upgrading from Mavericks to Yosemite for Rails Devs",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/ab76e45150061cb8c007",
+  "files": [
+    {
+      "filename": "upgrade-mavericks-yosemite-rails.markdown",
+      "size": 1749,
+      "language": "Markdown",
+      "truncated": false
+    }
+  ]
+}

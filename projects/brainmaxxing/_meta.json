@@ -1,0 +1,17 @@
+{
+  "name": "brainmaxxing",
+  "fork": false,
+  "private": false,
+  "default_branch": "main",
+  "head_sha": "ec4d8e43dee639d6f5d94aed3ca16af7b298ecfc",
+  "pushed_at": "2026-02-27T19:47:29Z",
+  "updated_at": "2026-12-25T21:15:48Z",
+  "size_kb": 126,
+  "stars": 580,
+  "language": "Python",
+  "license": "MIT",
+  "description": "stupid simple persistent memory and skill improvement",
+  "html_url": "https://github.com/poteto/brainmaxxing",
+  "homepage": "",
+  "created_at": "2026-02-27T06:34:07Z"
+}

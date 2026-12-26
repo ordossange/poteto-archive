@@ -1,0 +1,35 @@
+{
+  "id": "93c638edfbea9b8bd948d881edb64d20",
+  "updated_at": "2026-11-18T21:22:34Z",
+  "created_at": "2017-03-08T22:53:35Z",
+  "description": "deeply set an object",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/93c638edfbea9b8bd948d881edb64d20",
+  "files": [
+    {
+      "filename": "controllers.application.js",
+      "size": 510,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "templates.application.hbs",
+      "size": 215,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "twiddle.json",
+      "size": 380,
+      "language": "JSON",
+      "truncated": false
+    },
+    {
+      "filename": "utils.deeply-set.js",
+      "size": 436,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "73d09e4f349616f39672",
+  "updated_at": "2015-08-29T14:10:33Z",
+  "created_at": "2014-11-30T05:42:48Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/73d09e4f349616f39672",
+  "files": [
+    {
+      "filename": "flash-message.hbs",
+      "size": 66,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "flash-message.js",
+      "size": 546,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

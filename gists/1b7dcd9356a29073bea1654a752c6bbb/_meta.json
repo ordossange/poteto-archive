@@ -1,0 +1,23 @@
+{
+  "id": "1b7dcd9356a29073bea1654a752c6bbb",
+  "updated_at": "2026-05-08T02:25:40Z",
+  "created_at": "2026-05-08T02:25:36Z",
+  "description": "PR #113294 expanded",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/1b7dcd9356a29073bea1654a752c6bbb",
+  "files": [
+    {
+      "filename": "expanded.png",
+      "size": 232906,
+      "language": null,
+      "truncated": false
+    },
+    {
+      "filename": "gist-placeholder.png",
+      "size": 11,
+      "language": null,
+      "truncated": false
+    }
+  ]
+}

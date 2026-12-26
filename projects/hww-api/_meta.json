@@ -1,0 +1,17 @@
+{
+  "name": "hww-api",
+  "fork": false,
+  "private": false,
+  "default_branch": "master",
+  "head_sha": "0dab2af6766f810d617751bfb24aed51c116fcda",
+  "pushed_at": "2017-03-21T04:48:48Z",
+  "updated_at": "2026-12-19T13:27:44Z",
+  "size_kb": 283,
+  "stars": 21,
+  "language": "JavaScript",
+  "license": null,
+  "description": "Small API to process additions to https://github.com/poteto/hiring-without-whiteboards and push them into an Airtable",
+  "html_url": "https://github.com/poteto/hww-api",
+  "homepage": "",
+  "created_at": "2017-03-17T05:28:14Z"
+}

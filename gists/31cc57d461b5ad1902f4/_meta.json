@@ -1,0 +1,23 @@
+{
+  "id": "31cc57d461b5ad1902f4",
+  "updated_at": "2015-08-29T14:27:15Z",
+  "created_at": "2015-08-12T16:55:41Z",
+  "description": "In Ember-CLI, transforms are located in app/transforms/name.js",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/31cc57d461b5ad1902f4",
+  "files": [
+    {
+      "filename": "array.js",
+      "size": 405,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "object.js",
+      "size": 392,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

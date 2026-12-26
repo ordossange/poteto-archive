@@ -1,0 +1,17 @@
+{
+  "id": "a2b36bc8b21e8967b03dd6f1b2203a0f",
+  "updated_at": "2016-04-21T17:15:22Z",
+  "created_at": "2016-04-21T17:15:21Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/a2b36bc8b21e8967b03dd6f1b2203a0f",
+  "files": [
+    {
+      "filename": "composable-6.js",
+      "size": 258,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

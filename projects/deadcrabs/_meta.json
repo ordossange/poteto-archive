@@ -1,0 +1,17 @@
+{
+  "name": "deadcrabs",
+  "fork": false,
+  "private": false,
+  "default_branch": "main",
+  "head_sha": "2b1103d25c571dfe1edaaff68f12360f378227a9",
+  "pushed_at": "2022-07-27T17:58:56Z",
+  "updated_at": "2026-12-17T01:59:37Z",
+  "size_kb": 24,
+  "stars": 4,
+  "language": "JavaScript",
+  "license": null,
+  "description": "",
+  "html_url": "https://github.com/poteto/deadcrabs",
+  "homepage": "",
+  "created_at": "2022-07-27T17:49:28Z"
+}

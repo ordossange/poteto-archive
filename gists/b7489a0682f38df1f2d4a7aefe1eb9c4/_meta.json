@@ -1,0 +1,41 @@
+{
+  "id": "b7489a0682f38df1f2d4a7aefe1eb9c4",
+  "updated_at": "2018-08-22T17:07:59Z",
+  "created_at": "2017-10-11T17:47:26Z",
+  "description": "route loading jank",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/b7489a0682f38df1f2d4a7aefe1eb9c4",
+  "files": [
+    {
+      "filename": "controllers.application.js",
+      "size": 122,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "routes.application.js",
+      "size": 283,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "templates.application-loading.hbs",
+      "size": 22,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "templates.application.hbs",
+      "size": 216,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "twiddle.json",
+      "size": 382,
+      "language": "JSON",
+      "truncated": false
+    }
+  ]
+}

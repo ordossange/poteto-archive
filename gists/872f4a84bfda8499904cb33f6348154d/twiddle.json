@@ -1,0 +1,16 @@
+{
+  "version": "0.7.2",
+  "EmberENV": {
+    "FEATURES": {}
+  },
+  "options": {
+    "use_pods": false,
+    "enable-testing": false
+  },
+  "dependencies": {
+    "jquery": "https://cdnjs.cloudflare.com/ajax/libs/jquery/1.11.3/jquery.js",
+    "ember": "canary",
+    "ember-data": "canary",
+    "ember-template-compiler": "canary"
+  }
+}

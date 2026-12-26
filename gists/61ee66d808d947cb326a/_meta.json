@@ -1,0 +1,17 @@
+{
+  "id": "61ee66d808d947cb326a",
+  "updated_at": "2015-08-29T14:19:47Z",
+  "created_at": "2015-04-23T21:32:11Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/61ee66d808d947cb326a",
+  "files": [
+    {
+      "filename": "ember-listings.css",
+      "size": 196124,
+      "language": "CSS",
+      "truncated": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+<h1>Welcome to {{appName}}</h1>
+<br>
+<br>
+{{outlet}}
+
+{{#environment-modal as |modal|}}
+	{{#modal.header}}
+  	<h1>I am the {{modal.environment}} modal</h1>
+  {{/modal.header}}
+  
+  {{#modal.body}}
+  	<button {{action modal.state.close}}>Close me</button>
+  {{/modal.body}}
+{{/environment-modal}}
+
+<br>
+<br>

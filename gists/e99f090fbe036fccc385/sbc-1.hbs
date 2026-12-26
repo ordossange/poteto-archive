@@ -1,0 +1,35 @@
+{{! animals/index.hbs }}
+<div class="row">
+  <div class="col-md-3">
+    <h2>Select Animals</h2>
+
+    {{checkbox-group
+        group=animals
+        selectedItems=checkboxGroup.selectedItems
+        check=(action "check")
+    }}
+  </div>
+
+  <div class="col-md-9">
+    <h3>Selected Animals</h3>
+    <table class="table table-bordered">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Species</th>
+          <th>Name</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        {{#each checkboxGroup.selectedItems as |animal|}}
+          <tr>
+            <td>{{animal.id}}</td>
+            <td>{{animal.species}}</td>
+            <td>{{animal.name}}</td>
+          </tr>
+        {{/each}}
+      </tbody>
+    </table>
+  </div>
+</div>

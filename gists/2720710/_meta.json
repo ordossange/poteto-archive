@@ -1,0 +1,17 @@
+{
+  "id": "2720710",
+  "updated_at": "2023-05-02T01:25:24Z",
+  "created_at": "2012-05-17T18:18:09Z",
+  "description": "extract all files of filetype from many zip files",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/2720710",
+  "files": [
+    {
+      "filename": "extract_filetype_from_zip.py",
+      "size": 1847,
+      "language": "Python",
+      "truncated": false
+    }
+  ]
+}

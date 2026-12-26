@@ -1,0 +1,17 @@
+{
+  "name": "remark-lint-hiring-without-whiteboards-links",
+  "fork": false,
+  "private": false,
+  "default_branch": "master",
+  "head_sha": "5148f4c6fef6e03c48f19e533a40ba2482fca38d",
+  "pushed_at": "2017-03-23T22:56:24Z",
+  "updated_at": "2024-06-12T16:11:47Z",
+  "size_kb": 36,
+  "stars": 1,
+  "language": "JavaScript",
+  "license": null,
+  "description": "",
+  "html_url": "https://github.com/poteto/remark-lint-hiring-without-whiteboards-links",
+  "homepage": "",
+  "created_at": "2017-03-23T22:09:10Z"
+}

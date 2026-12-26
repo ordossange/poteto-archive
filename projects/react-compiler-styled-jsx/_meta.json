@@ -1,0 +1,17 @@
+{
+  "name": "react-compiler-styled-jsx",
+  "fork": false,
+  "private": false,
+  "default_branch": "main",
+  "head_sha": "59823742864c6a087cf689fa5ee3db06c8bc0bdb",
+  "pushed_at": "2025-07-29T20:27:42Z",
+  "updated_at": "2026-12-17T01:59:25Z",
+  "size_kb": 121,
+  "stars": 6,
+  "language": "TypeScript",
+  "license": null,
+  "description": "",
+  "html_url": "https://github.com/poteto/react-compiler-styled-jsx",
+  "homepage": "",
+  "created_at": "2025-07-29T20:26:56Z"
+}

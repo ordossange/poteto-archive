@@ -1,0 +1,17 @@
+{
+  "id": "b163125c384ae06506a1f402302c7f39",
+  "updated_at": "2016-06-17T23:21:53Z",
+  "created_at": "2016-06-17T23:21:53Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/b163125c384ae06506a1f402302c7f39",
+  "files": [
+    {
+      "filename": "changeset-1.js",
+      "size": 244,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

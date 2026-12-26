@@ -1,0 +1,17 @@
+{
+  "name": "ember-hypersearch",
+  "fork": false,
+  "private": false,
+  "default_branch": "master",
+  "head_sha": "80672ecf1666a725ba654e0cbf0bce0e489e27d7",
+  "pushed_at": "2018-10-23T06:27:09Z",
+  "updated_at": "2026-12-17T09:12:22Z",
+  "size_kb": 38,
+  "stars": 58,
+  "language": "JavaScript",
+  "license": "MIT",
+  "description": "Hyperspeed real-time search with caching",
+  "html_url": "https://github.com/poteto/ember-hypersearch",
+  "homepage": "",
+  "created_at": "2015-09-04T13:25:32Z"
+}

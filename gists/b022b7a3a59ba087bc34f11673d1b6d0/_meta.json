@@ -1,0 +1,29 @@
+{
+  "id": "b022b7a3a59ba087bc34f11673d1b6d0",
+  "updated_at": "2016-06-14T22:33:49Z",
+  "created_at": "2016-06-14T22:33:49Z",
+  "description": "freeze-it",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/b022b7a3a59ba087bc34f11673d1b6d0",
+  "files": [
+    {
+      "filename": "controllers.application.js",
+      "size": 382,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "templates.application.hbs",
+      "size": 111,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "twiddle.json",
+      "size": 329,
+      "language": "JSON",
+      "truncated": false
+    }
+  ]
+}

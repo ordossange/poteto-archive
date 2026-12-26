@@ -1,0 +1,7 @@
+{{!index/template.hbs}} 
+{{one-way-input 
+    value=user.birthDate 
+    update=(action (mut user.birthDate)) 
+    placeholder="Your birthday"
+}}
+{{happy-birthday today=today birthDate=user.birthDate}}

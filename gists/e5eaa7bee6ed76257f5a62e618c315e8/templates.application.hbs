@@ -1,0 +1,14 @@
+{{marketing-copy reservedEmails=reservedEmails}}
+<hr>
+
+{{!-- 
+  Try changing `type` to `child` and `validations` to `ChildValidations` 
+--}}
+{{edit-user 
+		user=model
+    validations=AdultValidations
+    type="adult"
+    save=(action "save")
+    reset=(action "reset")
+    validateProperty=(action "validateProperty")
+}}

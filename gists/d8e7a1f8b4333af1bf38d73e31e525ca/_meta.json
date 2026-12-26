@@ -1,0 +1,23 @@
+{
+  "id": "d8e7a1f8b4333af1bf38d73e31e525ca",
+  "updated_at": "2026-05-08T02:25:23Z",
+  "created_at": "2026-05-08T02:25:19Z",
+  "description": "PR #112792 streaming",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/d8e7a1f8b4333af1bf38d73e31e525ca",
+  "files": [
+    {
+      "filename": "gist-placeholder.png",
+      "size": 11,
+      "language": null,
+      "truncated": false
+    },
+    {
+      "filename": "streaming.png",
+      "size": 467182,
+      "language": null,
+      "truncated": false
+    }
+  ]
+}

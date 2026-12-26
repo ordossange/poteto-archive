@@ -1,0 +1,17 @@
+{
+  "id": "f3186ef2409446b90b7993643693332e",
+  "updated_at": "2019-02-24T05:40:13Z",
+  "created_at": "2019-02-24T05:40:13Z",
+  "description": "WIP: Create busy placeholders in GCal",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/f3186ef2409446b90b7993643693332e",
+  "files": [
+    {
+      "filename": "mark-empty-as-busy.js",
+      "size": 929,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

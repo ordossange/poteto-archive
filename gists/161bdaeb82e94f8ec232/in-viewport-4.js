@@ -1,0 +1,1 @@
+viewportExited: not('viewportEntered').readOnly(),

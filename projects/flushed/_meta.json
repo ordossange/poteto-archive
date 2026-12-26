@@ -1,0 +1,17 @@
+{
+  "name": "flushed",
+  "fork": false,
+  "private": false,
+  "default_branch": "develop",
+  "head_sha": "35db0da67cbc57043b7221209781b7b66f835356",
+  "pushed_at": "2014-08-02T09:54:16Z",
+  "updated_at": "2026-05-28T03:30:51Z",
+  "size_kb": 948,
+  "stars": 3,
+  "language": "JavaScript",
+  "license": "MIT",
+  "description": "flushed-app",
+  "html_url": "https://github.com/poteto/flushed",
+  "homepage": "http://www.flushed.co",
+  "created_at": "2014-05-16T23:22:23Z"
+}

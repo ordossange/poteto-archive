@@ -1,0 +1,17 @@
+{
+  "id": "ac77d6f463795da182ba",
+  "updated_at": "2015-08-29T14:20:58Z",
+  "created_at": "2015-05-11T15:29:46Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/ac77d6f463795da182ba",
+  "files": [
+    {
+      "filename": "currying.scss",
+      "size": 530,
+      "language": "SCSS",
+      "truncated": false
+    }
+  ]
+}

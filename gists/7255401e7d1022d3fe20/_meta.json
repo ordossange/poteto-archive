@@ -1,0 +1,17 @@
+{
+  "id": "7255401e7d1022d3fe20",
+  "updated_at": "2015-08-29T14:01:01Z",
+  "created_at": "2014-05-06T05:53:38Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/7255401e7d1022d3fe20",
+  "files": [
+    {
+      "filename": "gistfile1.sh",
+      "size": 681,
+      "language": "Shell",
+      "truncated": false
+    }
+  ]
+}

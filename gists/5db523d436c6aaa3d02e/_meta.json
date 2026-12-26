@@ -1,0 +1,17 @@
+{
+  "id": "5db523d436c6aaa3d02e",
+  "updated_at": "2015-08-29T14:14:31Z",
+  "created_at": "2015-02-01T12:46:32Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/5db523d436c6aaa3d02e",
+  "files": [
+    {
+      "filename": "usage.js",
+      "size": 614,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

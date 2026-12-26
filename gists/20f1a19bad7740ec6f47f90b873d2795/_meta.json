@@ -1,0 +1,17 @@
+{
+  "id": "20f1a19bad7740ec6f47f90b873d2795",
+  "updated_at": "2019-02-18T23:28:23Z",
+  "created_at": "2019-02-18T23:24:51Z",
+  "description": "Quick and dirty script to generate some random dates. Copy/paste into your console, it will copy those dates into your clipboard.",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/20f1a19bad7740ec6f47f90b873d2795",
+  "files": [
+    {
+      "filename": "generate-random-dates.js",
+      "size": 333,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

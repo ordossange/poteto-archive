@@ -1,0 +1,17 @@
+{
+  "name": "monkers",
+  "fork": false,
+  "private": false,
+  "default_branch": "main",
+  "head_sha": "5414c8968de12bf734651eb51a8114a259fa7f06",
+  "pushed_at": "2023-05-24T12:41:42Z",
+  "updated_at": "2026-12-17T01:59:30Z",
+  "size_kb": 188,
+  "stars": 53,
+  "language": "Rust",
+  "license": "MIT",
+  "description": "Bytecode compiler and VM for the Monkeylang language, written in Rust",
+  "html_url": "https://github.com/poteto/monkers",
+  "homepage": "",
+  "created_at": "2020-03-17T05:16:43Z"
+}

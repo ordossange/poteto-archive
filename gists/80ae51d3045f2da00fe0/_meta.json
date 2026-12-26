@@ -1,0 +1,17 @@
+{
+  "id": "80ae51d3045f2da00fe0",
+  "updated_at": "2015-08-29T14:14:31Z",
+  "created_at": "2015-02-01T12:49:56Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/80ae51d3045f2da00fe0",
+  "files": [
+    {
+      "filename": "props.js",
+      "size": 104,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

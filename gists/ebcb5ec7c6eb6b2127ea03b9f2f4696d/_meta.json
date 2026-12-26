@@ -1,0 +1,65 @@
+{
+  "id": "ebcb5ec7c6eb6b2127ea03b9f2f4696d",
+  "updated_at": "2016-09-23T01:23:01Z",
+  "created_at": "2016-09-22T22:12:17Z",
+  "description": "each-in contextual components",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/ebcb5ec7c6eb6b2127ea03b9f2f4696d",
+  "files": [
+    {
+      "filename": "controllers.application.js",
+      "size": 100,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "templates.application.hbs",
+      "size": 601,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "templates.components.x-bar.hbs",
+      "size": 3,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "templates.components.x-baz.hbs",
+      "size": 3,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "templates.components.x-foo.hbs",
+      "size": 3,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "templates.components.x-pluggable-each.hbs",
+      "size": 86,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "templates.components.x-pluggable-no-each.hbs",
+      "size": 56,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "templates.components.x-pluggable-string.hbs",
+      "size": 96,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "twiddle.json",
+      "size": 376,
+      "language": "JSON",
+      "truncated": false
+    }
+  ]
+}

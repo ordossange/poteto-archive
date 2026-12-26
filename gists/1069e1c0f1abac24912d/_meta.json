@@ -1,0 +1,17 @@
+{
+  "id": "1069e1c0f1abac24912d",
+  "updated_at": "2015-08-29T14:02:13Z",
+  "created_at": "2014-06-05T01:55:58Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/1069e1c0f1abac24912d",
+  "files": [
+    {
+      "filename": "speech_api.js",
+      "size": 223,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

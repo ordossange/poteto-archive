@@ -1,0 +1,17 @@
+{
+  "id": "8f48ea31674f5f1e79e3",
+  "updated_at": "2015-11-12T15:46:27Z",
+  "created_at": "2015-11-12T15:46:27Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/8f48ea31674f5f1e79e3",
+  "files": [
+    {
+      "filename": "fp5.js",
+      "size": 350,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

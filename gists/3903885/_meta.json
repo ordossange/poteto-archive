@@ -1,0 +1,17 @@
+{
+  "id": "3903885",
+  "updated_at": "2015-10-11T18:48:17Z",
+  "created_at": "2012-10-17T05:41:18Z",
+  "description": "subtle background glow",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/3903885",
+  "files": [
+    {
+      "filename": "gistfile1.scss",
+      "size": 799,
+      "language": "SCSS",
+      "truncated": false
+    }
+  ]
+}

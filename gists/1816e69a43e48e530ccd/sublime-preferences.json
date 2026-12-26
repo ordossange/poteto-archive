@@ -1,0 +1,96 @@
+{
+	"added_words":
+	[
+		"prototypal",
+		"mixin",
+		"screenshot",
+		"app",
+		"pagebreak",
+		"–",
+		"js",
+		"hbs",
+		"cli",
+		"lang=\"sh",
+		"init",
+		"lang=\"js",
+		"lang=\"hbs",
+		"const",
+		"templating",
+		"composable",
+		"addon",
+		"javascript",
+		"github",
+		"poteto",
+		"composability",
+		"changeset",
+		"changesets",
+		"validator",
+		"Ecto",
+		"blog",
+		"addons",
+		"validators"
+	],
+	"bold_folder_labels": true,
+	"caret_extra_bottom": 0,
+	"caret_extra_top": 0,
+	"caret_extra_width": 8,
+	"caret_style": "phase",
+	"color_scheme": "Packages/User/SublimeLinter/darkside-contrast (SL).tmTheme",
+	"detect_slow_plugins": false,
+	"draw_minimap_border": true,
+	"draw_white_space": "all",
+	"ensure_newline_at_eof_on_save": true,
+	"folder_exclude_patterns":
+	[
+		".sass-cache",
+		"public/assets/source_maps",
+		"node_modules",
+		"bower_components",
+		"_build",
+		"deps",
+		"tmp",
+		".svn",
+		".git",
+		".hg",
+		"CVS",
+		".idea",
+		".svg",
+		".ttf",
+		".otf",
+		"tmp/*",
+		"dist",
+		"dist/*",
+		".divshot-cache"
+	],
+	"font_size": 14,
+	"highlight_line": true,
+	"highlight_modified_tabs": true,
+	"ignored_packages":
+	[
+		"JavaScript",
+		"Markdown",
+		"Theme - amCoder",
+		"Vintage"
+	],
+	"indent_guide_options":
+	[
+		"draw_normal",
+		"draw_active"
+	],
+	"line_padding_bottom": 2,
+	"line_padding_top": 2,
+	"material_theme_accent_pink": true,
+	"material_theme_compact_sidebar": true,
+	"material_theme_small_tab": true,
+	"rulers":
+	[
+		80
+	],
+	"show_full_path": true,
+	"tab_size": 2,
+	"tabs_border": true,
+	"theme": "Material-Theme-Darker.sublime-theme",
+	"translate_tabs_to_spaces": true,
+	"trim_trailing_white_space_on_save": true,
+	"word_wrap": true
+}

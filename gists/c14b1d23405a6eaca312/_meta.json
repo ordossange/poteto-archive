@@ -1,0 +1,29 @@
+{
+  "id": "c14b1d23405a6eaca312",
+  "updated_at": "2015-12-08T18:44:36Z",
+  "created_at": "2015-12-08T18:43:44Z",
+  "description": "JSON for usecases",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/c14b1d23405a6eaca312",
+  "files": [
+    {
+      "filename": "uc1.json",
+      "size": 10575,
+      "language": "JSON",
+      "truncated": false
+    },
+    {
+      "filename": "uc2.json",
+      "size": 789,
+      "language": "JSON",
+      "truncated": false
+    },
+    {
+      "filename": "uc3.json",
+      "size": 426,
+      "language": "JSON",
+      "truncated": false
+    }
+  ]
+}

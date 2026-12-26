@@ -1,0 +1,35 @@
+{
+  "id": "a385e0bf774b812b6668",
+  "updated_at": "2016-02-10T16:02:47Z",
+  "created_at": "2016-02-10T16:00:02Z",
+  "description": "ember-toggle-helper",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/a385e0bf774b812b6668",
+  "files": [
+    {
+      "filename": "application.controller.js",
+      "size": 118,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "application.template.hbs",
+      "size": 288,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "helpers.toggle.js",
+      "size": 196,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "twiddle.json",
+      "size": 511,
+      "language": "JSON",
+      "truncated": false
+    }
+  ]
+}

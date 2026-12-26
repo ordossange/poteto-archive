@@ -1,0 +1,77 @@
+{
+  "id": "872f4a84bfda8499904cb33f6348154d",
+  "updated_at": "2018-09-14T16:40:55Z",
+  "created_at": "2016-04-19T23:17:41Z",
+  "description": "nuked parent route",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/872f4a84bfda8499904cb33f6348154d",
+  "files": [
+    {
+      "filename": "controllers.application.js",
+      "size": 100,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "router.js",
+      "size": 248,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "routes.index.js",
+      "size": 332,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "routes.page.js",
+      "size": 68,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "routes.page.show.js",
+      "size": 68,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "templates.application.hbs",
+      "size": 171,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "templates.index.hbs",
+      "size": 37,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "templates.page.hbs",
+      "size": 176,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "templates.page.index.hbs",
+      "size": 84,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "templates.page.show.hbs",
+      "size": 81,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "twiddle.json",
+      "size": 331,
+      "language": "JSON",
+      "truncated": false
+    }
+  ]
+}

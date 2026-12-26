@@ -1,0 +1,17 @@
+{
+  "name": "bitburner-scripts",
+  "fork": false,
+  "private": false,
+  "default_branch": "main",
+  "head_sha": "583d791ef81b89b4aa04a3a361a08f3aeef593b6",
+  "pushed_at": "2022-01-27T04:59:18Z",
+  "updated_at": "2026-12-17T01:59:45Z",
+  "size_kb": 720,
+  "stars": 10,
+  "language": "JavaScript",
+  "license": "MIT",
+  "description": "Personal scripts for bitburner",
+  "html_url": "https://github.com/poteto/bitburner-scripts",
+  "homepage": "",
+  "created_at": "2021-12-20T17:33:33Z"
+}

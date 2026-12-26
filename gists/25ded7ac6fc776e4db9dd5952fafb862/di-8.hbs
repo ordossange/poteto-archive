@@ -1,0 +1,10 @@
+<!-- components/edit-location.hbs -->
+
+{{ui.location-map 
+    lat=location.lat 
+    lng=location.lng 
+    setLatLng=(action "setLatLng")
+    setMarkerRadius=(action "setMarkerRadius")
+}}
+{{ui.location-form location=location}}
+{{ui.location-activity location=location}}

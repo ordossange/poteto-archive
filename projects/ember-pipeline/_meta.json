@@ -1,0 +1,17 @@
+{
+  "name": "ember-pipeline",
+  "fork": false,
+  "private": false,
+  "default_branch": "master",
+  "head_sha": "e7f4c7b012466423ee8313e5e2b050a3ae5a2ca3",
+  "pushed_at": "2018-01-12T01:01:35Z",
+  "updated_at": "2026-12-17T02:00:56Z",
+  "size_kb": 102,
+  "stars": 20,
+  "language": "JavaScript",
+  "license": "MIT",
+  "description": "Railway oriented programming in Ember",
+  "html_url": "https://github.com/poteto/ember-pipeline",
+  "homepage": "http://bit.ly/ember-pipeline-demo",
+  "created_at": "2017-04-14T03:22:06Z"
+}

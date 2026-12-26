@@ -1,0 +1,17 @@
+{
+  "id": "e82c8591f7859b2eaa70cb1206fc33f4",
+  "updated_at": "2017-10-11T18:17:35Z",
+  "created_at": "2017-10-11T18:17:16Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/e82c8591f7859b2eaa70cb1206fc33f4",
+  "files": [
+    {
+      "filename": "skeleton-4.hbs",
+      "size": 197,
+      "language": "Handlebars",
+      "truncated": false
+    }
+  ]
+}

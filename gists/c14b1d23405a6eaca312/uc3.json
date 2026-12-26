@@ -1,0 +1,26 @@
+{
+  "sequence": "First",
+  "ageAtIndex": {
+    "left": 40,
+    "right": "Infinity",
+    "isLeftClosed": true,
+    "isRightClosed": false
+  },
+  "inclusionCriteria": [
+    {
+      "criterionType": "ConditionOccurrence",
+      "conditions": [
+        255573,
+        37219804
+      ]
+    }
+  ],
+  "exclusionCriteria": [
+    {
+      "criterionType": "ConditionOccurrence",
+      "conditions": [
+        441267
+      ]
+    }
+  ]
+}

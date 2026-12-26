@@ -1,0 +1,17 @@
+{
+  "id": "cb73b39f8129c73e421e",
+  "updated_at": "2015-08-29T14:11:22Z",
+  "created_at": "2014-12-14T04:45:58Z",
+  "description": "lazy-video initializer",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/cb73b39f8129c73e421e",
+  "files": [
+    {
+      "filename": "lazy-video.js",
+      "size": 368,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}

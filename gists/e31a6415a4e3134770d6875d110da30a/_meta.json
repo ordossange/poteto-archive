@@ -1,0 +1,35 @@
+{
+  "id": "e31a6415a4e3134770d6875d110da30a",
+  "updated_at": "2016-07-06T01:02:39Z",
+  "created_at": "2016-07-06T01:02:39Z",
+  "description": "New Twiddle",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/e31a6415a4e3134770d6875d110da30a",
+  "files": [
+    {
+      "filename": "controllers.application.js",
+      "size": 122,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "routes.application.js",
+      "size": 98,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "templates.application.hbs",
+      "size": 257,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "twiddle.json",
+      "size": 381,
+      "language": "JSON",
+      "truncated": false
+    }
+  ]
+}

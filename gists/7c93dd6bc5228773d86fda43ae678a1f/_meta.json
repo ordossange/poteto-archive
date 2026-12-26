@@ -1,0 +1,41 @@
+{
+  "id": "7c93dd6bc5228773d86fda43ae678a1f",
+  "updated_at": "2017-05-23T17:52:16Z",
+  "created_at": "2017-05-19T18:15:20Z",
+  "description": "debounced-input",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/7c93dd6bc5228773d86fda43ae678a1f",
+  "files": [
+    {
+      "filename": "components.debounced-input.js",
+      "size": 435,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "controllers.application.js",
+      "size": 256,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "templates.application.hbs",
+      "size": 199,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "templates.components.debounced-input.hbs",
+      "size": 77,
+      "language": "Handlebars",
+      "truncated": false
+    },
+    {
+      "filename": "twiddle.json",
+      "size": 416,
+      "language": "JSON",
+      "truncated": false
+    }
+  ]
+}

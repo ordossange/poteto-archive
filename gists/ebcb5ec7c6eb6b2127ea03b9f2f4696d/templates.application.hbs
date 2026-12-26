@@ -1,0 +1,33 @@
+<ol>
+	<li>Pass in a hash of components</li> 
+	<li>Use each-in to iterate over hash to render each closure component</li>
+	<li>Should this work?</li>
+</ol>
+
+<br>
+<br>
+
+This doesn't:
+{{x-pluggable-each children=(hash 
+		x-foo=(component "x-foo")
+  	x-bar=(component "x-bar")
+  	x-baz=(component "x-baz"))
+}}
+
+<hr>
+
+This works fine as expected:
+{{x-pluggable-string children=(hash 
+		x-foo="x-foo"
+  	x-bar="x-bar"
+  	x-baz="x-baz")
+}}
+
+<hr>
+
+This also works fine as expected:
+{{x-pluggable-no-each children=(hash 
+		x-foo=(component "x-foo")
+  	x-bar=(component "x-bar")
+  	x-baz=(component "x-baz"))
+}}

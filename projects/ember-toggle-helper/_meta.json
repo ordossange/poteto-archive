@@ -1,0 +1,17 @@
+{
+  "name": "ember-toggle-helper",
+  "fork": false,
+  "private": false,
+  "default_branch": "master",
+  "head_sha": "1745543bda4d55ec9a63216a43d4772363e94af5",
+  "pushed_at": "2016-02-24T02:28:01Z",
+  "updated_at": "2023-01-28T08:06:34Z",
+  "size_kb": 15,
+  "stars": 16,
+  "language": "JavaScript",
+  "license": "MIT",
+  "description": "Dead simple toggle helper",
+  "html_url": "https://github.com/poteto/ember-toggle-helper",
+  "homepage": "https://ember-twiddle.com/a385e0bf774b812b6668",
+  "created_at": "2016-02-10T15:22:38Z"
+}

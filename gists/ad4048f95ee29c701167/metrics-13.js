@@ -1,0 +1,58 @@
+import Ember from 'ember';
+import canUseDOM from '../utils/can-use-dom';
+import objectTransforms from '../utils/object-transforms';
+import BaseAdapter from './base';
+
+export default BaseAdapter.extend({
+  toStringExtension() {
+    return 'GoogleAnalytics';
+  },
+
+  init() {
+    const config = Ember.get(this, 'config');
+    const { id } = config;
+
+    Ember.assert(`[ember-metrics] You must pass a valid \`id\` to the ${this.toString()} adapter`, id);
+
+    if (canUseDOM) {
+      /* jshint ignore:start */
+      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+        (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+        m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+      })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+      window.ga('create', id, 'auto');
+      /* jshint ignore:end */
+    }
+  },
+
+  trackEvent(options = {}) {
+    const compactedOptions = objectTransforms.compact(options);
+    const sendEvent = { hitType: 'event' };
+    let gaEvent = {};
+
+    for (let key in compactedOptions) {
+      const capitalizedKey = Ember.String.capitalize(key);
+      gaEvent[`event${capitalizedKey}`] = compactedOptions[key];
+    }
+
+    const event = Ember.merge(sendEvent, gaEvent);
+    window.ga('send', event);
+
+    return event;
+  },
+
+  trackPage(options = {}) {
+    const compactedOptions = objectTransforms.compact(options);
+    const sendEvent = { hitType: 'pageview' };
+
+    const event = Ember.merge(sendEvent, compactedOptions);
+    window.ga('send', event);
+
+    return event;
+  },
+
+  willDestroy() {
+    Ember.$('script[src*="google-analytics"]').remove();
+    delete window.ga;
+  }
+});

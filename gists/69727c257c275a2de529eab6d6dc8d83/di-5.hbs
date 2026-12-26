@@ -1,0 +1,10 @@
+<!-- components/edit-location.hbs -->
+
+{{google-map 
+    lat=location.lat 
+    lng=location.lng 
+    setLatLng=(action "setLatLng")
+    setMarkerRadius=(action "setMarkerRadius")
+}}
+{{edit-location-form location=location}}
+{{location-activity location=location}}

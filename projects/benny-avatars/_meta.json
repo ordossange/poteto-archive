@@ -1,0 +1,17 @@
+{
+  "name": "benny-avatars",
+  "fork": false,
+  "private": false,
+  "default_branch": "main",
+  "head_sha": "9895fc9d850d03ec27b55602e5f3aa4f5b2fff4a",
+  "pushed_at": "2026-08-04T00:53:35Z",
+  "updated_at": "2026-12-17T01:59:11Z",
+  "size_kb": 2192,
+  "stars": 6,
+  "language": null,
+  "license": null,
+  "description": "Public mirror of the Benny avatar PNGs used by the orchestrate skill Slack bot in anysphere/everysphere.",
+  "html_url": "https://github.com/poteto/benny-avatars",
+  "homepage": "",
+  "created_at": "2026-05-01T06:21:58Z"
+}

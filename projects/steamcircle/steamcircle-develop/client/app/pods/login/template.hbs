@@ -1,0 +1,10 @@
+<div class="row">
+  {{#if session.isWorking}}
+    One sec while we get you signed in...
+  {{else}}
+    {{error}}
+    <a href="#" {{action 'signInViaGithub'}}>
+      Sign In with Github
+    </a>
+  {{/if}}
+</div>

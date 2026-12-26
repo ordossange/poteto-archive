@@ -1,0 +1,17 @@
+{
+  "name": "peedy",
+  "fork": false,
+  "private": false,
+  "default_branch": "master",
+  "head_sha": "df9d5ee7fcbceb30b5939b36224a257249a180ea",
+  "pushed_at": "2017-05-29T18:44:17Z",
+  "updated_at": "2026-12-17T02:00:52Z",
+  "size_kb": 9488,
+  "stars": 36,
+  "language": "Elixir",
+  "license": "NOASSERTION",
+  "description": "PDF watermarking microservice written in Elixir. For educational purposes only - not meant for production",
+  "html_url": "https://github.com/poteto/peedy",
+  "homepage": "",
+  "created_at": "2017-05-07T06:16:36Z"
+}

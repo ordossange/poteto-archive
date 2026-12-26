@@ -1,0 +1,17 @@
+{
+  "id": "e99f090fbe036fccc385",
+  "updated_at": "2015-12-03T05:36:47Z",
+  "created_at": "2015-12-03T05:36:47Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/e99f090fbe036fccc385",
+  "files": [
+    {
+      "filename": "sbc-1.hbs",
+      "size": 740,
+      "language": "Handlebars",
+      "truncated": false
+    }
+  ]
+}

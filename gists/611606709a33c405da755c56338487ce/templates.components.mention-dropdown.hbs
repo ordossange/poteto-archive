@@ -1,0 +1,8 @@
+<ul>
+	<input type="text" placeholder="Search for someone" />
+  {{#each users as |user|}}
+  	<li onclick={{action atomAction "mention" user}}>
+      {{user.fullName}}
+    </li>
+  {{/each}}
+</ul>

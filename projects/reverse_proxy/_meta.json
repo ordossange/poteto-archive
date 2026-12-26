@@ -1,0 +1,17 @@
+{
+  "name": "reverse_proxy",
+  "fork": false,
+  "private": false,
+  "default_branch": "master",
+  "head_sha": "337ff2e8b36cdc6bf3440edbbed81eb396e2bde3",
+  "pushed_at": "2017-06-05T17:03:15Z",
+  "updated_at": "2026-12-17T02:00:49Z",
+  "size_kb": 83,
+  "stars": 54,
+  "language": "JavaScript",
+  "license": null,
+  "description": "Terraform demo - incrementally replace your API with Phoenix",
+  "html_url": "https://github.com/poteto/reverse_proxy",
+  "homepage": "https://github.com/poteto/terraform",
+  "created_at": "2016-08-07T00:53:21Z"
+}

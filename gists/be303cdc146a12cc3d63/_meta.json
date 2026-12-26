@@ -1,0 +1,29 @@
+{
+  "id": "be303cdc146a12cc3d63",
+  "updated_at": "2021-05-11T09:45:53Z",
+  "created_at": "2015-07-13T20:57:42Z",
+  "description": "",
+  "public": true,
+  "comments": 0,
+  "html_url": "https://gist.github.com/poteto/be303cdc146a12cc3d63",
+  "files": [
+    {
+      "filename": "example-acceptance-test.js",
+      "size": 659,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "onboard.js",
+      "size": 694,
+      "language": "JavaScript",
+      "truncated": false
+    },
+    {
+      "filename": "page-object.js",
+      "size": 2539,
+      "language": "JavaScript",
+      "truncated": false
+    }
+  ]
+}
