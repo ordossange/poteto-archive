@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-27 06:45:26 +08:00",
+  "last_sync": "2026-12-27 06:50:00 +08:00",
   "upstream_user": {
     "login": "poteto",
     "name": "lauren",
@@ -22,9 +22,9 @@
       "default_branch": "main",
       "head_sha": "085b4af65775b386a2dc434a1774a98ba03a9949",
       "pushed_at": "2026-12-26T22:10:18Z",
-      "updated_at": "2026-12-26T21:58:19Z",
+      "updated_at": "2026-12-26T22:43:52Z",
       "size_kb": 3799,
-      "stars": 54603,
+      "stars": 54604,
       "language": "JavaScript",
       "license": "MIT",
       "description": "⭐️  Companies that don't have a broken hiring process",
@@ -6264,6 +6264,6 @@
     "sig": "35c5838c974e9b30",
     "files": 85,
     "source": "https://github.com/poteto/plugins/tree/main/pstack",
-    "synced_at": "2026-12-26 09:32:03 +08:00"
+    "synced_at": "2026-12-27 06:50:00 +08:00"
   }
 }

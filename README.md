@@ -14,13 +14,13 @@
 
 **上游账号**：lauren（@poteto）· Software Engineer @xai-org & React Compiler core team · Grok Bot 核心工程师、`hiring-without-whiteboards` / `pstack` 作者
 
-**最近同步**：2026-12-27 06:45:26 +08:00；同步报告见 [sync_report.md](./sync_report.md)。
+**最近同步**：2026-12-27 06:50:00 +08:00；同步报告见 [sync_report.md](./sync_report.md)。
 
 ## 原创项目清单（按最近活跃降序，全部为本仓库内副本）
 
 | 项目名称（点击进入仓库内副本） | 仓库内目录 | 最近活跃 | Stars | 语言 | 版本/授权状态 | 说明 |
 |---|---|---|---:|---|---|---|
-| [hiring-without-whiteboards](./projects/hiring-without-whiteboards/) | [`projects/hiring-without-whiteboards/`](./projects/hiring-without-whiteboards/) | 2026-12-26 | 54603 | JavaScript | MIT | ⭐️  Companies that don't have a broken hiring process |
+| [hiring-without-whiteboards](./projects/hiring-without-whiteboards/) | [`projects/hiring-without-whiteboards/`](./projects/hiring-without-whiteboards/) | 2026-12-26 | 54604 | JavaScript | MIT | ⭐️  Companies that don't have a broken hiring process |
 | [poteto.github.io](./projects/poteto.github.io/) | [`projects/poteto.github.io/`](./projects/poteto.github.io/) | 2026-09-19 | 19 | 未找到 | 未声明 | 未找到 |
 | [-_-](./projects/-_-/) | [`projects/-_-/`](./projects/-_-/) | 2026-09-05 | 31 | 未找到 | 未声明 | :shit: |
 | [benny-avatars](./projects/benny-avatars/) | [`projects/benny-avatars/`](./projects/benny-avatars/) | 2026-08-04 | 6 | 未找到 | 未声明 | Public mirror of the Benny avatar PNGs used by the orchestrate skill Slack bot in anysp... |
