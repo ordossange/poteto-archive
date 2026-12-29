@@ -1,4 +1,4 @@
-# Lauren Tan（@poteto）内容与项目归档（2026-12-27）
+# Lauren Tan（@poteto）内容与项目归档（2026-12-29）
 
 > **全部内容已落盘到本仓库**：59 个项目的实际源码文件分别保存在 [`projects/`](./projects/) 下对应文件夹内，230 个 Gist 保存在 [`gists/`](./gists/)，pstack 插件保存在 [`pstack/`](./pstack/)。所有入口均为本仓库内相对链接，无需跳转任何外部仓库；即使上游 `github.com/poteto` 失效，本仓库内的副本仍可完整查阅。上游地址仅作为纯文本元数据记录在 [manifest.json](./manifest.json) 中用于溯源。
 > 原内容版权归 Lauren Tan 及相应贡献者所有。
@@ -14,24 +14,24 @@
 
 **上游账号**：lauren（@poteto）· Software Engineer @xai-org & React Compiler core team · Grok Bot 核心工程师、`hiring-without-whiteboards` / `pstack` 作者
 
-**最近同步**：2026-12-27 06:50:00 +08:00；同步报告见 [sync_report.md](./sync_report.md)。
+**最近同步**：2026-12-29 08:43:31 +08:00；同步报告见 [sync_report.md](./sync_report.md)。
 
 ## 原创项目清单（按最近活跃降序，全部为本仓库内副本）
 
 | 项目名称（点击进入仓库内副本） | 仓库内目录 | 最近活跃 | Stars | 语言 | 版本/授权状态 | 说明 |
 |---|---|---|---:|---|---|---|
-| [hiring-without-whiteboards](./projects/hiring-without-whiteboards/) | [`projects/hiring-without-whiteboards/`](./projects/hiring-without-whiteboards/) | 2026-12-26 | 54604 | JavaScript | MIT | ⭐️  Companies that don't have a broken hiring process |
+| [hiring-without-whiteboards](./projects/hiring-without-whiteboards/) | [`projects/hiring-without-whiteboards/`](./projects/hiring-without-whiteboards/) | 2026-12-26 | 54701 | JavaScript | MIT | ⭐️  Companies that don't have a broken hiring process |
 | [poteto.github.io](./projects/poteto.github.io/) | [`projects/poteto.github.io/`](./projects/poteto.github.io/) | 2026-09-19 | 19 | 未找到 | 未声明 | 未找到 |
-| [-_-](./projects/-_-/) | [`projects/-_-/`](./projects/-_-/) | 2026-09-05 | 31 | 未找到 | 未声明 | :shit: |
+| [-_-](./projects/-_-/) | [`projects/-_-/`](./projects/-_-/) | 2026-09-05 | 33 | 未找到 | 未声明 | :shit: |
 | [benny-avatars](./projects/benny-avatars/) | [`projects/benny-avatars/`](./projects/benny-avatars/) | 2026-08-04 | 6 | 未找到 | 未声明 | Public mirror of the Benny avatar PNGs used by the orchestrate skill Slack bot in anysp... |
-| [verification-skill-example](./projects/verification-skill-example/) | [`projects/verification-skill-example/`](./projects/verification-skill-example/) | 2026-07-30 | 354 | 未找到 | 未声明 | Example: project-local verification skill + large-app feature map (fictional Atlas / Ha... |
-| [how](./projects/how/) | [`projects/how/`](./projects/how/) | 2026-04-14 | 1260 | 未找到 | MIT | skill for explaining architecture |
-| [noodle](./projects/noodle/) | [`projects/noodle/`](./projects/noodle/) | 2026-03-19 | 1112 | Go | MIT | Orchestrate agents using skills |
+| [verification-skill-example](./projects/verification-skill-example/) | [`projects/verification-skill-example/`](./projects/verification-skill-example/) | 2026-07-30 | 375 | 未找到 | 未声明 | Example: project-local verification skill + large-app feature map (fictional Atlas / Ha... |
+| [how](./projects/how/) | [`projects/how/`](./projects/how/) | 2026-04-14 | 1284 | 未找到 | MIT | skill for explaining architecture |
+| [noodle](./projects/noodle/) | [`projects/noodle/`](./projects/noodle/) | 2026-03-19 | 1156 | Go | MIT | Orchestrate agents using skills |
 | [homebrew-tap](./projects/homebrew-tap/) | [`projects/homebrew-tap/`](./projects/homebrew-tap/) | 2026-03-03 | 3 | Ruby | 未声明 | 未找到 |
-| [brainmaxxing](./projects/brainmaxxing/) | [`projects/brainmaxxing/`](./projects/brainmaxxing/) | 2026-02-27 | 588 | Python | MIT | stupid simple persistent memory and skill improvement |
+| [brainmaxxing](./projects/brainmaxxing/) | [`projects/brainmaxxing/`](./projects/brainmaxxing/) | 2026-02-27 | 607 | Python | MIT | stupid simple persistent memory and skill improvement |
 | [react-compiler-styled-jsx](./projects/react-compiler-styled-jsx/) | [`projects/react-compiler-styled-jsx/`](./projects/react-compiler-styled-jsx/) | 2025-07-29 | 6 | TypeScript | 未声明 | 未找到 |
 | [repro-32440](./projects/repro-32440/) | [`projects/repro-32440/`](./projects/repro-32440/) | 2025-02-21 | 6 | TypeScript | 未声明 | Repro for https://github.com/facebook/react/issues/32440 |
-| [monkers](./projects/monkers/) | [`projects/monkers/`](./projects/monkers/) | 2023-05-24 | 53 | Rust | MIT | Bytecode compiler and VM for the Monkeylang language, written in Rust |
+| [monkers](./projects/monkers/) | [`projects/monkers/`](./projects/monkers/) | 2023-05-24 | 54 | Rust | MIT | Bytecode compiler and VM for the Monkeylang language, written in Rust |
 | [boba-js](./projects/boba-js/) | [`projects/boba-js/`](./projects/boba-js/) | 2023-03-04 | 38 | TypeScript | MIT | Toy programming language. Now being reimplemented in Rust: https://github.com/poteto/mo... |
 | [deadcrabs](./projects/deadcrabs/) | [`projects/deadcrabs/`](./projects/deadcrabs/) | 2022-07-27 | 4 | JavaScript | 未声明 | 未找到 |
 | [bitburner-scripts](./projects/bitburner-scripts/) | [`projects/bitburner-scripts/`](./projects/bitburner-scripts/) | 2022-01-27 | 10 | JavaScript | MIT | Personal scripts for bitburner |
@@ -39,7 +39,7 @@
 | [ember-crumbly](./projects/ember-crumbly/) | [`projects/ember-crumbly/`](./projects/ember-crumbly/) | 2021-11-08 | 172 | JavaScript | MIT | Declarative breadcrumb navigation for Ember apps |
 | [terraform](./projects/terraform/) | [`projects/terraform/`](./projects/terraform/) | 2021-02-25 | 429 | Elixir | MIT | A simple plug for incrementally transforming an API into Phoenix. Check out the blog post: |
 | [rustconf-2020](./projects/rustconf-2020/) | [`projects/rustconf-2020/`](./projects/rustconf-2020/) | 2020-08-31 | 357 | 未找到 | MIT | An aggregation of links that summarize RustConf 2020. Pull requests welcome! |
-| [poteto](./projects/poteto/) | [`projects/poteto/`](./projects/poteto/) | 2020-08-06 | 169 | 未找到 | 未声明 | 未找到 |
+| [poteto](./projects/poteto/) | [`projects/poteto/`](./projects/poteto/) | 2020-08-06 | 179 | 未找到 | 未声明 | 未找到 |
 | [vscode-tinacious-contrast](./projects/vscode-tinacious-contrast/) | [`projects/vscode-tinacious-contrast/`](./projects/vscode-tinacious-contrast/) | 2020-04-26 | 7 | 未找到 | MIT | A high contrast version of Tinacious Design Syntax, a theme for VS Code |
 | [rustic](./projects/rustic/) | [`projects/rustic/`](./projects/rustic/) | 2019-04-22 | 4 | Rust | MIT | 未找到 |
 | [validated-proxy](./projects/validated-proxy/) | [`projects/validated-proxy/`](./projects/validated-proxy/) | 2019-02-03 | 11 | TypeScript | MIT | Typesafe, validated ES2015 proxies |
